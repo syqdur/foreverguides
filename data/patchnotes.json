@@ -1,8 +1,20 @@
 {
   "source": "https://foreverchanges.pro/de/patch-notes",
   "feed": "https://foreverchanges.pro/de/patch-notes/feed.xml",
-  "last_build": "Wed, 25 Nov 2026 12:00:00 GMT",
+  "last_build": "Tue, 01 Dec 2026 12:00:00 GMT",
   "items": [
+    {
+      "id": "foreverchanges-hotfix-2026-12-01",
+      "title": "Hotfix, 1. Dezember 2026",
+      "date": "2026-12-01",
+      "kind": "hotfix",
+      "summary": "Blizzards Notizen vom 1. Dezember, um 21:58 Uhr UTC veröffentlicht: Ausdauer gibt 15 Gesundheit pro Punkt statt 10, Verbände, Essen und Heiltränke heilen 25 % mehr und Getränke geben 25 % mehr Mana, und Gegner verursachen im Freien 20 % mehr Schaden und in hochstufigen Dungeons 10 % mehr. Die Spieldaten hatten das schon um 21:43 Uhr UTC.",
+      "source_summary": "Blizzards Notizen vom 1. Dezember, um 21:58 Uhr UTC veröffentlicht: Ausdauer gibt 15 Gesundheit pro Punkt statt 10, Verbände, Essen und Heiltränke heilen 25 % mehr und Getränke geben 25 % mehr Mana, und Gegner verursachen im Freien 20 % mehr Schaden und in hochstufigen Dungeons 10 % mehr. Die Spieldaten hatten das schon um 21:43 Uhr UTC.",
+      "translated": false,
+      "engine": null,
+      "link": "https://foreverchanges.pro/de/patch-notes#hotfix-2026-12-01",
+      "changes": []
+    },
     {
       "id": "foreverchanges-1.60.1.71139",
       "title": "Build 1.60.1.71139, 25. November 2026",
@@ -132,7 +144,7 @@
       "source_summary": "Hotfixes für den Client vom 17. November, zuerst am 18. November zwischen 20:47 und 20:54 Uhr UTC in den Caches gesehen, die die Realms zum Start senden. Blizzard hat dazu keine Notizen veröffentlicht. Ruzzgots Lieferung für „The Big Payback“ fällt jetzt für jedes Gruppenmitglied.",
       "translated": false,
       "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes#hotfix-2026-11-18",
+      "link": "https://foreverchanges.pro/de/patch-notes/page/2#hotfix-2026-11-18",
       "changes": []
     },
     {
@@ -264,7 +276,7 @@
       "source_summary": "Ein Hotfix für den Client vom 7. November, zuerst am 9. November zwischen 19:26 und 21:43 Uhr UTC im Cache gesehen, den die Realms zum Start senden. Blizzards Notes vom 9. November, veröffentlicht am 10. November, beschreiben ihn. Im Client bringt er die Tooltip-Korrektur von Rasche Heilung, die Blizzards Notes vom 6. November nannten.",
       "translated": false,
       "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes/page/2#hotfix-2026-11-09",
+      "link": "https://foreverchanges.pro/de/patch-notes/page/3#hotfix-2026-11-09",
       "changes": []
     },
     {
@@ -350,19 +362,7 @@
       "engine": null,
       "link": "https://foreverchanges.pro/de/patch-notes/page/3#1.60.1.70790",
       "changes": []
-    },
-    {
-      "id": "foreverchanges-1.60.1.70755",
-      "title": "Build 1.60.1.70755, 3. November 2026",
-      "date": "2026-11-03",
-      "kind": "build",
-      "summary": "Ein technischer Build: Seine Spieldaten sind die gleichen wie die des Builds vom 02.11.2026 (1.60.1.70753). Talente, Zauber und Gegenstände haben sich nicht geändert.",
-      "source_summary": "A technical build: its game data is the same as the 2026-11-02 build's (1.60.1.70753). Talents, spells and items did not change.",
-      "translated": true,
-      "engine": "google",
-      "link": "https://foreverchanges.pro/de/patch-notes/page/3#1.60.1.70755",
-      "changes": []
     }
   ],
-  "fetched_at": "2026-11-26T02:48:27+00:00"
+  "fetched_at": "2026-12-02T04:22:03+00:00"
 }
