@@ -8,8 +8,8 @@
       "title": "Hotfix, 4. Dezember 2026",
       "date": "2026-12-04",
       "kind": "hotfix",
-      "summary": "Hotfixes für den Client vom 25. November, in Raidbots’ Kopie der Hotfixes der Realms vom 4. Dezember um 01:13 Uhr UTC, nachdem der Cache eines Spielers aus Taiwan sie am 3. Dezember um 23:57 Uhr UTC hatte. Blizzard hat dazu noch keine Notizen veröffentlicht. Neun Tier-1-Setboni für Krieger, Magier, Jäger, Schamanen und Druiden sind neu gestaltet.",
-      "source_summary": "Hotfixes für den Client vom 25. November, in Raidbots’ Kopie der Hotfixes der Realms vom 4. Dezember um 01:13 Uhr UTC, nachdem der Cache eines Spielers aus Taiwan sie am 3. Dezember um 23:57 Uhr UTC hatte. Blizzard hat dazu noch keine Notizen veröffentlicht. Neun Tier-1-Setboni für Krieger, Magier, Jäger, Schamanen und Druiden sind neu gestaltet.",
+      "summary": "Blizzards Beitrag zum Klassen-Tuning vom 4. Dezember, 19:36 Uhr UTC: Hotfixes heute und am Montag, dem 7. Dezember, bringen die Klassen, die am weitesten von den anderen entfernt sind, näher an sie heran. Die Änderungen am Jäger waren schon um 18:57 Uhr UTC in den Spieldaten; die Änderungen an Druide, Paladin, Priester, Schurke und Schamane sind angekündigt und noch nicht im Spiel. Außerdem wurden neun Tier-1-Setboni neu gestaltet, in Raidbots’ Kopie der Hotfixes der Realms von 01:13 Uhr UTC.",
+      "source_summary": "Blizzards Beitrag zum Klassen-Tuning vom 4. Dezember, 19:36 Uhr UTC: Hotfixes heute und am Montag, dem 7. Dezember, bringen die Klassen, die am weitesten von den anderen entfernt sind, näher an sie heran. Die Änderungen am Jäger waren schon um 18:57 Uhr UTC in den Spieldaten; die Änderungen an Druide, Paladin, Priester, Schurke und Schamane sind angekündigt und noch nicht im Spiel. Außerdem wurden neun Tier-1-Setboni neu gestaltet, in Raidbots’ Kopie der Hotfixes der Realms von 01:13 Uhr UTC.",
       "translated": false,
       "engine": null,
       "link": "https://foreverchanges.pro/de/patch-notes#hotfix-2026-12-04",
@@ -364,5 +364,5 @@
       "changes": []
     }
   ],
-  "fetched_at": "2026-12-04T05:53:43+00:00"
+  "fetched_at": "2026-12-04T22:28:36+00:00"
 }
