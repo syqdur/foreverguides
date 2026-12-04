@@ -1,8 +1,32 @@
 {
   "source": "https://foreverchanges.pro/de/patch-notes",
   "feed": "https://foreverchanges.pro/de/patch-notes/feed.xml",
-  "last_build": "Tue, 01 Dec 2026 12:00:00 GMT",
+  "last_build": "Fri, 04 Dec 2026 12:00:00 GMT",
   "items": [
+    {
+      "id": "foreverchanges-hotfix-2026-12-04",
+      "title": "Hotfix, 4. Dezember 2026",
+      "date": "2026-12-04",
+      "kind": "hotfix",
+      "summary": "Hotfixes für den Client vom 25. November, in Raidbots’ Kopie der Hotfixes der Realms vom 4. Dezember um 01:13 Uhr UTC, nachdem der Cache eines Spielers aus Taiwan sie am 3. Dezember um 23:57 Uhr UTC hatte. Blizzard hat dazu noch keine Notizen veröffentlicht. Neun Tier-1-Setboni für Krieger, Magier, Jäger, Schamanen und Druiden sind neu gestaltet.",
+      "source_summary": "Hotfixes für den Client vom 25. November, in Raidbots’ Kopie der Hotfixes der Realms vom 4. Dezember um 01:13 Uhr UTC, nachdem der Cache eines Spielers aus Taiwan sie am 3. Dezember um 23:57 Uhr UTC hatte. Blizzard hat dazu noch keine Notizen veröffentlicht. Neun Tier-1-Setboni für Krieger, Magier, Jäger, Schamanen und Druiden sind neu gestaltet.",
+      "translated": false,
+      "engine": null,
+      "link": "https://foreverchanges.pro/de/patch-notes#hotfix-2026-12-04",
+      "changes": []
+    },
+    {
+      "id": "foreverchanges-hotfix-2026-12-03",
+      "title": "Hotfix, 3. Dezember 2026",
+      "date": "2026-12-03",
+      "kind": "hotfix",
+      "summary": "Blizzards Notizen vom 3. Dezember, veröffentlicht am 4. Dezember um 00:06 Uhr UTC: Die Tribut-Stärkungseffekte von Düsterbruch enden, wenn du stirbst, der Diskombobulatorstrahl wirft sein Ziel vom Reittier, und es gibt Korrekturen für Paladine, Schurken und Hexenmeister. Die Spieldaten hatten die ersten Änderungen am 3. Dezember um 20:51 Uhr UTC.",
+      "source_summary": "Blizzards Notizen vom 3. Dezember, veröffentlicht am 4. Dezember um 00:06 Uhr UTC: Die Tribut-Stärkungseffekte von Düsterbruch enden, wenn du stirbst, der Diskombobulatorstrahl wirft sein Ziel vom Reittier, und es gibt Korrekturen für Paladine, Schurken und Hexenmeister. Die Spieldaten hatten die ersten Änderungen am 3. Dezember um 20:51 Uhr UTC.",
+      "translated": false,
+      "engine": null,
+      "link": "https://foreverchanges.pro/de/patch-notes#hotfix-2026-12-03",
+      "changes": []
+    },
     {
       "id": "foreverchanges-hotfix-2026-12-01",
       "title": "Hotfix, 1. Dezember 2026",
@@ -120,7 +144,7 @@
       "source_summary": "Der Client vom 20. November, aus seinen Dateien gelesen: Blizzard hat keine Patchnotes dazu veröffentlicht. Er schreibt die Server-Hotfixes bis zum 17. November in den Client selbst, und kein Talent, Klassenzauber, Volksbonus oder Gegenstand liest sich anders.",
       "translated": false,
       "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes#1.60.1.71037",
+      "link": "https://foreverchanges.pro/de/patch-notes/page/2#1.60.1.71037",
       "changes": []
     },
     {
@@ -132,7 +156,7 @@
       "source_summary": "Blizzards Notizen vom 19. November, veröffentlicht am 20. November um 04:00 Uhr UTC: Der Saatenkreuzer ist wieder aktiv, mit einer Chance auf Fehlschlag, Zweihandwaffen-Spezialisierung erhöht allen Heiligschaden, Vitrix’ Giftschock verursacht weniger Schaden, Instabile Magiepartikel sind seelengebunden, und es gibt Korrekturen für Grüner Daumen, den Reitrabatt der Himmelsgeborenen und mehrere Quests. Die Spieldaten zeigen außerdem, dass Entbeinen Effekte auslöst, Ti'iks Kopf für die ganze Gruppe fällt und Squall-breakers Potion nach 5 Minuten verschwindet.",
       "translated": false,
       "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes#hotfix-2026-11-19",
+      "link": "https://foreverchanges.pro/de/patch-notes/page/2#hotfix-2026-11-19",
       "changes": []
     },
     {
@@ -252,7 +276,7 @@
       "source_summary": "Hotfixes für den Client vom 10. November, gesendet ab 16:51 Uhr UTC am 10. November bis in die Nacht. Blizzards Notes vom 10. November, veröffentlicht am 11. November um 03:27 Uhr UTC, beschreiben sie. Wut des Sturms gibt jetzt Stärke, Zermürben beschleunigt jetzt Verderbnis, Lebensentzug und Omen der Pein, solange du es kanalisierst, Begleiter von Jägern sinken auf 115 % Gesundheit, während Dämonen von Hexenmeistern etwa 15 % mehr bekommen, und die meisten Quests ab Stufe 48 geben jetzt Gold. Die Notes kündigen außerdem Änderungen an, die noch nicht im Spiel sind: Verstärkungsschamanen rücken wieder näher an Windzorn (Sturmschlag, Geistige Gewandtheit und Waffe des Mahlstroms geben weniger), und die Änderungen am Auktionshaus kommen mit den Wartungsarbeiten am 17. November.",
       "translated": false,
       "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes/page/2#hotfix-2026-11-10",
+      "link": "https://foreverchanges.pro/de/patch-notes/page/3#hotfix-2026-11-10",
       "changes": []
     },
     {
@@ -264,7 +288,7 @@
       "source_summary": "Der Client vom 10. November. Er enthält die Server-Hotfixes vom 7. bis 9. November und eine Änderung, die Spieler sehen: Furchtzauberschutz kann jetzt in Schattengestalt gewirkt werden. Die von Blizzard für den 10. November angekündigten Klassenanpassungen sind nicht darin.",
       "translated": false,
       "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes/page/2#1.60.1.70888",
+      "link": "https://foreverchanges.pro/de/patch-notes/page/3#1.60.1.70888",
       "changes": []
     },
     {
@@ -338,31 +362,7 @@
       "engine": null,
       "link": "https://foreverchanges.pro/de/patch-notes/page/3#hotfix-2026-11-05",
       "changes": []
-    },
-    {
-      "id": "foreverchanges-hotfix-2026-11-04",
-      "title": "Hotfix, 4. November 2026",
-      "date": "2026-11-04",
-      "kind": "hotfix",
-      "summary": "Ein Hotfix für den Client zum Start, zuerst am 4. November im Cache gesehen, den die Realms zum Start senden. Er bringt zwei Zeilen aus Blizzards Patchnotes zum Start, die die Client-Dateien nicht enthalten: Trotz und Verteidigungshaltung entsprechen jetzt den Notes. Kettenblitzschlag behält die 2,5 Sek. Zauberzeit des Clients: Die Realms zum Start senden die 2 Sek. der Notes nicht.",
-      "source_summary": "Ein Hotfix für den Client zum Start, zuerst am 4. November im Cache gesehen, den die Realms zum Start senden. Er bringt zwei Zeilen aus Blizzards Patchnotes zum Start, die die Client-Dateien nicht enthalten: Trotz und Verteidigungshaltung entsprechen jetzt den Notes. Kettenblitzschlag behält die 2,5 Sek. Zauberzeit des Clients: Die Realms zum Start senden die 2 Sek. der Notes nicht.",
-      "translated": false,
-      "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes/page/3#hotfix-2026-11-04",
-      "changes": []
-    },
-    {
-      "id": "foreverchanges-1.60.1.70790",
-      "title": "Build 1.60.1.70790, 4. November 2026",
-      "date": "2026-11-04",
-      "kind": "build",
-      "summary": "Der Client zum Start, erschienen am 4. November. Er schreibt die Hotfixes vom 3. November in die Client-Dateien: Die Klassenänderungen aus Blizzards Patchnotes zum Start kommen jetzt in jeder Sprache aus dem Client. Gegenstände haben sich nicht geändert.",
-      "source_summary": "Der Client zum Start, erschienen am 4. November. Er schreibt die Hotfixes vom 3. November in die Client-Dateien: Die Klassenänderungen aus Blizzards Patchnotes zum Start kommen jetzt in jeder Sprache aus dem Client. Gegenstände haben sich nicht geändert.",
-      "translated": false,
-      "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes/page/3#1.60.1.70790",
-      "changes": []
     }
   ],
-  "fetched_at": "2026-12-02T04:22:03+00:00"
+  "fetched_at": "2026-12-04T05:53:43+00:00"
 }
