@@ -1,8 +1,20 @@
 {
   "source": "https://foreverchanges.pro/de/patch-notes",
   "feed": "https://foreverchanges.pro/de/patch-notes/feed.xml",
-  "last_build": "Fri, 04 Dec 2026 12:00:00 GMT",
+  "last_build": "Sat, 05 Dec 2026 12:00:00 GMT",
   "items": [
+    {
+      "id": "foreverchanges-1.60.1.71309",
+      "title": "Build 1.60.1.71309, 5. Dezember 2026",
+      "date": "2026-12-05",
+      "kind": "build",
+      "summary": "Der Client vom 5. Dezember, aus seinen Dateien gelesen: Blizzard hat keine Patchnotes dazu veröffentlicht. Er schreibt einen Teil der jüngsten Server-Hotfixes in den Client selbst, etwa die Setboni der Tier-1-Sets, und kein Talent, Klassenzauber, Volksbonus oder Gegenstand liest sich anders.",
+      "source_summary": "Der Client vom 5. Dezember, aus seinen Dateien gelesen: Blizzard hat keine Patchnotes dazu veröffentlicht. Er schreibt einen Teil der jüngsten Server-Hotfixes in den Client selbst, etwa die Setboni der Tier-1-Sets, und kein Talent, Klassenzauber, Volksbonus oder Gegenstand liest sich anders.",
+      "translated": false,
+      "engine": null,
+      "link": "https://foreverchanges.pro/de/patch-notes#1.60.1.71309",
+      "changes": []
+    },
     {
       "id": "foreverchanges-hotfix-2026-12-04",
       "title": "Hotfix, 4. Dezember 2026",
@@ -132,7 +144,7 @@
       "source_summary": "Blizzards Notizen vom 20. November, veröffentlicht am 21. November um 00:18 Uhr UTC: Klingenwirbel lässt Entbeinen jetzt ein weiteres Ziel treffen, Dämonische Ägide bleibt nicht mehr bestehen, wenn du sie verlernst, jeder Dungeon kann 5-mal pro Stunde betreten werden (vorher 10), der 3-Teile-Bonus von Sturmschleier stellt weniger Energie wieder her, und es gibt Korrekturen an der Blackrockspitze, an Toron Rockhoofs Schmiede und an mehreren Quests. Die Spieldaten zeigen außerdem, dass Züchtigung in Schattengestalt funktioniert, dass die Energierückgabe von Ungezähmtes Herz wirklich Energie wiederherstellt, dass Filcher’s Cowl nicht mehr Stufe 50 erfordert und dass 10 Teile der hergestellten Tier-1-Sets für Schamanen und Druiden neue Werte haben.",
       "translated": false,
       "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes#hotfix-2026-11-20",
+      "link": "https://foreverchanges.pro/de/patch-notes/page/2#hotfix-2026-11-20",
       "changes": []
     },
     {
@@ -264,7 +276,7 @@
       "source_summary": "Hotfixes für den Client vom 10. November, gesendet am 11. November. Blizzards Notizen vom 11. November, veröffentlicht am 12. November um 00:48 Uhr UTC, beschreiben die meisten davon: Korrekturen für fünf Klassen, Richturteil als Distanzangriff, fünf größere Schneiderei-Taschen und leichtere Gegner im Gebiet Flusslande. Die Hotfix-Daten zeigen mehr, als die Notizen nennen, zum ersten Mal am 11. und 12. November gesehen: Zwei Zauberstäbe erhalten ihren Schaden, Siegel der Dämmerung und Rune der Dämmerung ermöglichen das Einsammeln von Geißelsteinen, und Lagerrezepte bringen früher keine Fertigkeitspunkte mehr.",
       "translated": false,
       "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes/page/2#hotfix-2026-11-11",
+      "link": "https://foreverchanges.pro/de/patch-notes/page/3#hotfix-2026-11-11",
       "changes": []
     },
     {
@@ -350,19 +362,7 @@
       "engine": null,
       "link": "https://foreverchanges.pro/de/patch-notes/page/3#hotfix-2026-11-06",
       "changes": []
-    },
-    {
-      "id": "foreverchanges-hotfix-2026-11-05",
-      "title": "Hotfix, 5. November 2026",
-      "date": "2026-11-05",
-      "kind": "hotfix",
-      "summary": "Blizzards Hotfixes vom 5. November: das Erscheinen einiger Kreaturen, ein Druidenlehrer und Berufstaschen auf der Insel Zephras, der Verkaufspreis von Milde Gewürze, Ebenenlaufen auf Schlachtfeldern und zwei Quests.",
-      "source_summary": "Blizzards Hotfixes vom 5. November: das Erscheinen einiger Kreaturen, ein Druidenlehrer und Berufstaschen auf der Insel Zephras, der Verkaufspreis von Milde Gewürze, Ebenenlaufen auf Schlachtfeldern und zwei Quests.",
-      "translated": false,
-      "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes/page/3#hotfix-2026-11-05",
-      "changes": []
     }
   ],
-  "fetched_at": "2026-12-04T22:28:36+00:00"
+  "fetched_at": "2026-12-05T04:17:15+00:00"
 }
