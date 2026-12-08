@@ -1,8 +1,20 @@
 {
   "source": "https://foreverchanges.pro/de/patch-notes",
   "feed": "https://foreverchanges.pro/de/patch-notes/feed.xml",
-  "last_build": "Sat, 05 Dec 2026 12:00:00 GMT",
+  "last_build": "Mon, 07 Dec 2026 12:00:00 GMT",
   "items": [
+    {
+      "id": "foreverchanges-hotfix-2026-12-07",
+      "title": "Hotfix, 7. Dezember 2026",
+      "date": "2026-12-07",
+      "kind": "hotfix",
+      "summary": "Blizzards Notizen vom 7. Dezember, veröffentlicht am 8. Dezember um 01:19 Uhr UTC: Beim Aufheben gebundene Bossbeute geht jetzt nur an Spieler, die dabei waren, einige Priester- und Jägertalente aus der frühen Entwicklung wurden entfernt und erstattet, dazu Fehlerbehebungen für Gegenstände, ein Schneidereimuster und zwei Quests. Die Spieldaten hatten die ersten davon am 7. Dezember um 19:46 Uhr UTC. Außerdem bringen sechs Handwerksreagenzien beim Händler weniger ein, und fünf Schätze werden jetzt beim Aufheben gebunden.",
+      "source_summary": "Blizzards Notizen vom 7. Dezember, veröffentlicht am 8. Dezember um 01:19 Uhr UTC: Beim Aufheben gebundene Bossbeute geht jetzt nur an Spieler, die dabei waren, einige Priester- und Jägertalente aus der frühen Entwicklung wurden entfernt und erstattet, dazu Fehlerbehebungen für Gegenstände, ein Schneidereimuster und zwei Quests. Die Spieldaten hatten die ersten davon am 7. Dezember um 19:46 Uhr UTC. Außerdem bringen sechs Handwerksreagenzien beim Händler weniger ein, und fünf Schätze werden jetzt beim Aufheben gebunden.",
+      "translated": false,
+      "engine": null,
+      "link": "https://foreverchanges.pro/de/patch-notes#hotfix-2026-12-07",
+      "changes": []
+    },
     {
       "id": "foreverchanges-1.60.1.71309",
       "title": "Build 1.60.1.71309, 5. Dezember 2026",
@@ -132,7 +144,7 @@
       "source_summary": "Hotfixes für den Client vom 20. November, zuerst am 22. November um 03:29 Uhr UTC in den Caches gesehen, die die Realms zum Start senden. Blizzard hat dazu keine Notizen veröffentlicht. Böenbeerensaft kostet beim Händler jetzt 1 Silber 25 Kupfer (vorher 25 Kupfer).",
       "translated": false,
       "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes#hotfix-2026-11-21",
+      "link": "https://foreverchanges.pro/de/patch-notes/page/2#hotfix-2026-11-21",
       "changes": []
     },
     {
@@ -264,7 +276,7 @@
       "source_summary": "Die Schamanen-Änderungen aus Blizzards Patchnotes vom 10. November kamen verspätet. Laut Blizzard sind sie seit dem 12. November um 18:45 UTC in allen Regionen live.",
       "translated": false,
       "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes/page/2#hotfix-2026-11-12",
+      "link": "https://foreverchanges.pro/de/patch-notes/page/3#hotfix-2026-11-12",
       "changes": []
     },
     {
@@ -350,19 +362,7 @@
       "engine": null,
       "link": "https://foreverchanges.pro/de/patch-notes/page/3#1.60.1.70862",
       "changes": []
-    },
-    {
-      "id": "foreverchanges-hotfix-2026-11-06",
-      "title": "Hotfix, 6. November 2026",
-      "date": "2026-11-06",
-      "kind": "hotfix",
-      "summary": "Ein Hotfix für den Launch-Client, den Blizzards Patchnotes vom 6. November beschreiben. Im Client korrigiert er drei Tooltips: Blutgier nennt Tollkühne Schwünge, Bärengestalt gibt die Gesundheit von Classic an, und Verheeren zeigt seinen echten Bonusschaden. Was die Zauber tun, hat sich nicht geändert.",
-      "source_summary": "Ein Hotfix für den Launch-Client, den Blizzards Patchnotes vom 6. November beschreiben. Im Client korrigiert er drei Tooltips: Blutgier nennt Tollkühne Schwünge, Bärengestalt gibt die Gesundheit von Classic an, und Verheeren zeigt seinen echten Bonusschaden. Was die Zauber tun, hat sich nicht geändert.",
-      "translated": false,
-      "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes/page/3#hotfix-2026-11-06",
-      "changes": []
     }
   ],
-  "fetched_at": "2026-12-05T14:16:28+00:00"
+  "fetched_at": "2026-12-08T02:57:29+00:00"
 }
