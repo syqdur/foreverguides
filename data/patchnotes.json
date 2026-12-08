@@ -8,8 +8,8 @@
       "title": "Hotfix, 7. Dezember 2026",
       "date": "2026-12-07",
       "kind": "hotfix",
-      "summary": "Blizzards Notizen vom 7. Dezember, veröffentlicht am 8. Dezember um 01:19 Uhr UTC: Beim Aufheben gebundene Bossbeute geht jetzt nur an Spieler, die dabei waren, einige Priester- und Jägertalente aus der frühen Entwicklung wurden entfernt und erstattet, dazu Fehlerbehebungen für Gegenstände, ein Schneidereimuster und zwei Quests. Die Spieldaten hatten die ersten davon am 7. Dezember um 19:46 Uhr UTC. Außerdem bringen sechs Handwerksreagenzien beim Händler weniger ein, und fünf Schätze werden jetzt beim Aufheben gebunden.",
-      "source_summary": "Blizzards Notizen vom 7. Dezember, veröffentlicht am 8. Dezember um 01:19 Uhr UTC: Beim Aufheben gebundene Bossbeute geht jetzt nur an Spieler, die dabei waren, einige Priester- und Jägertalente aus der frühen Entwicklung wurden entfernt und erstattet, dazu Fehlerbehebungen für Gegenstände, ein Schneidereimuster und zwei Quests. Die Spieldaten hatten die ersten davon am 7. Dezember um 19:46 Uhr UTC. Außerdem bringen sechs Handwerksreagenzien beim Händler weniger ein, und fünf Schätze werden jetzt beim Aufheben gebunden.",
+      "summary": "Blizzards Notizen vom 7. Dezember, veröffentlicht am 8. Dezember um 01:19 Uhr UTC: Beim Aufheben gebundene Bossbeute geht jetzt nur an Spieler, die dabei waren, einige Priester- und Jägertalente aus der frühen Entwicklung wurden entfernt und erstattet, dazu Fehlerbehebungen für Gegenstände, ein Schneidereimuster und zwei Quests. Die Spieldaten hatten die ersten davon am 7. Dezember um 19:46 Uhr UTC. Außerdem bringen sechs Handwerksreagenzien beim Händler weniger ein, und fünf Schätze werden jetzt beim Aufheben gebunden. Außerdem wurde Onyxia in den Spieldaten neu abgestimmt und hat einen neuen Berserker-Timer von 10 Minuten; Blizzards Notizen erwähnen das nicht.",
+      "source_summary": "Blizzards Notizen vom 7. Dezember, veröffentlicht am 8. Dezember um 01:19 Uhr UTC: Beim Aufheben gebundene Bossbeute geht jetzt nur an Spieler, die dabei waren, einige Priester- und Jägertalente aus der frühen Entwicklung wurden entfernt und erstattet, dazu Fehlerbehebungen für Gegenstände, ein Schneidereimuster und zwei Quests. Die Spieldaten hatten die ersten davon am 7. Dezember um 19:46 Uhr UTC. Außerdem bringen sechs Handwerksreagenzien beim Händler weniger ein, und fünf Schätze werden jetzt beim Aufheben gebunden. Außerdem wurde Onyxia in den Spieldaten neu abgestimmt und hat einen neuen Berserker-Timer von 10 Minuten; Blizzards Notizen erwähnen das nicht.",
       "translated": false,
       "engine": null,
       "link": "https://foreverchanges.pro/de/patch-notes#hotfix-2026-12-07",
@@ -364,5 +364,5 @@
       "changes": []
     }
   ],
-  "fetched_at": "2026-12-08T02:57:29+00:00"
+  "fetched_at": "2026-12-08T14:16:23+00:00"
 }
