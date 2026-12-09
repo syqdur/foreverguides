@@ -1,8 +1,73 @@
 {
   "source": "https://foreverchanges.pro/de/patch-notes",
   "feed": "https://foreverchanges.pro/de/patch-notes/feed.xml",
-  "last_build": "Mon, 07 Dec 2026 12:00:00 GMT",
+  "last_build": "Wed, 09 Dec 2026 12:00:00 GMT",
   "items": [
+    {
+      "id": "foreverchanges-1.60.1.71346",
+      "title": "Build 1.60.1.71346, 9. Dezember 2026",
+      "date": "2026-12-09",
+      "kind": "build",
+      "summary": "Der Client vom 9. Dezember, aus seinen Dateien gelesen: Blizzard hat keine Notizen dazu veröffentlicht. Er schreibt die Hotfixes des Servers vom 4. bis 8. Dezember in den Client selbst, etwa die Klassenabstimmung, Tier heilen, Lebenslinie und die Gesundheitssteine, und kein Talent, kein Klassenzauber, kein Volksbonus und kein Gegenstand liest sich anders als in den Hotfixes, die schon auf der Seite sind.",
+      "source_summary": "Der Client vom 9. Dezember, aus seinen Dateien gelesen: Blizzard hat keine Notizen dazu veröffentlicht. Er schreibt die Hotfixes des Servers vom 4. bis 8. Dezember in den Client selbst, etwa die Klassenabstimmung, Tier heilen, Lebenslinie und die Gesundheitssteine, und kein Talent, kein Klassenzauber, kein Volksbonus und kein Gegenstand liest sich anders als in den Hotfixes, die schon auf der Seite sind.",
+      "translated": false,
+      "engine": null,
+      "link": "https://foreverchanges.pro/de/patch-notes#1.60.1.71346",
+      "changes": []
+    },
+    {
+      "id": "foreverchanges-hotfix-2026-12-08",
+      "title": "Hotfix, 8. Dezember 2026",
+      "date": "2026-12-08",
+      "kind": "hotfix",
+      "summary": "Blizzards Notizen vom 8. Dezember, veröffentlicht am 9. Dezember um 01:09 Uhr UTC: Begleiter von Jägern und Hexenmeistern haben 25 % mehr Gesundheit und verursachen mit automatischen Angriffen 20 % weniger Schaden, und Gesundheitssteine, Tier heilen, Lebenslinie und viele Heil- und Absorptionsgegenstände heilen 25 % mehr, passend zur früheren Erhöhung der Ausdauer der Spieler. Handwerksverfügungen geben mehr Ruf und sind jetzt einmalige Quests, und zwei neue Quests belohnen mit Ruf. Die Spieldaten hatten die ersten davon am 8. Dezember gegen 18:17 Uhr UTC. Ein späterer Schub, bis 21:15 Uhr UTC in den Caches der Spieler, verbessert außerdem die 5-Teile-Boni von zwei Tier-1-Sets, Finsternis des Hainhüters und Rüstung des Wildpirschers; Blizzards Notizen erwähnen das nicht.",
+      "source_summary": "Blizzards Notizen vom 8. Dezember, veröffentlicht am 9. Dezember um 01:09 Uhr UTC: Begleiter von Jägern und Hexenmeistern haben 25 % mehr Gesundheit und verursachen mit automatischen Angriffen 20 % weniger Schaden, und Gesundheitssteine, Tier heilen, Lebenslinie und viele Heil- und Absorptionsgegenstände heilen 25 % mehr, passend zur früheren Erhöhung der Ausdauer der Spieler. Handwerksverfügungen geben mehr Ruf und sind jetzt einmalige Quests, und zwei neue Quests belohnen mit Ruf. Die Spieldaten hatten die ersten davon am 8. Dezember gegen 18:17 Uhr UTC. Ein späterer Schub, bis 21:15 Uhr UTC in den Caches der Spieler, verbessert außerdem die 5-Teile-Boni von zwei Tier-1-Sets, Finsternis des Hainhüters und Rüstung des Wildpirschers; Blizzards Notizen erwähnen das nicht.",
+      "translated": false,
+      "engine": null,
+      "link": "https://foreverchanges.pro/de/patch-notes#hotfix-2026-12-08",
+      "changes": [
+        {
+          "group": "hunter",
+          "group_de": "Jäger",
+          "spec": "Tierherrschaft",
+          "type": "buff",
+          "spell": "Tier heilen",
+          "source": "Heilt dein Tier um 25 % mehr: 306.25 Gesundheit pro Sekunde auf Rang 7 statt 245, und 25 statt 20 auf Rang 1. Sein Zaubermachtbonus beträgt 25 % statt 20 % (17.5 % statt 14 % auf Rang 1).",
+          "text": "Heilt dein Tier um 25 % mehr: 306.25 Gesundheit pro Sekunde auf Rang 7 statt 245, und 25 statt 20 auf Rang 1. Sein Zaubermachtbonus beträgt 25 % statt 20 % (17.5 % statt 14 % auf Rang 1).",
+          "translated": false
+        },
+        {
+          "group": "warlock",
+          "group_de": "Hexenmeister",
+          "spec": "Dämonologie",
+          "type": "buff",
+          "spell": "Lebenslinie",
+          "source": "Gibt deinem Begleiter 25 % mehr Gesundheit: 191.25 pro Sekunde auf Rang 7 statt 153, und 15 statt 12 auf Rang 1.",
+          "text": "Gibt deinem Begleiter 25 % mehr Gesundheit: 191.25 pro Sekunde auf Rang 7 statt 153, und 15 statt 12 auf Rang 1.",
+          "translated": false
+        },
+        {
+          "group": "warlock",
+          "group_de": "Hexenmeister",
+          "spec": "Dämonologie",
+          "type": "buff",
+          "spell": "Gesundheitsstein herstellen",
+          "source": "Seine Gesundheitssteine stellen 25 % mehr Gesundheit wieder her: 1800 beim erheblichen Gesundheitsstein statt 1440, 1200 beim großen Gesundheitsstein statt 960, 750 beim einfachen Gesundheitsstein statt 600, 375 beim geringen Gesundheitsstein statt 300 und 150 beim schwachen Gesundheitsstein statt 120.",
+          "text": "Seine Gesundheitssteine stellen 25 % mehr Gesundheit wieder her: 1800 beim erheblichen Gesundheitsstein statt 1440, 1200 beim großen Gesundheitsstein statt 960, 750 beim einfachen Gesundheitsstein statt 600, 375 beim geringen Gesundheitsstein statt 300 und 150 beim schwachen Gesundheitsstein statt 120.",
+          "translated": false
+        },
+        {
+          "group": "undead",
+          "group_de": "Untot",
+          "spec": "Allgemein",
+          "type": "nerf",
+          "spell": "Berührung des Grabes",
+          "source": "Entzieht bis zu 4 % deiner maximalen Gesundheit statt 5 %, bei derselben Auslösechance von 20 % (30 % für Priester, Magier und Hexenmeister).",
+          "text": "Entzieht bis zu 4 % deiner maximalen Gesundheit statt 5 %, bei derselben Auslösechance von 20 % (30 % für Priester, Magier und Hexenmeister).",
+          "translated": false
+        }
+      ]
+    },
     {
       "id": "foreverchanges-hotfix-2026-12-07",
       "title": "Hotfix, 7. Dezember 2026",
@@ -120,7 +185,7 @@
       "source_summary": "Blizzards Notizen vom 23. November, veröffentlicht am 24. November um 02:06 Uhr UTC: Welt-Stärkungseffekte verschwinden beim Gebietswechsel nicht mehr, Fengus' Wildheit und die Stärkungseffekte des Dunkelmond-Jahrmarkts geben nicht mehr doppelt so viel wie vorgesehen, Krieger können Tödlicher Stoß ohne das Talent nicht mehr einsetzen, Obsidian Sentinel lässt wieder Beute fallen, die Muschelgerichte und Murlocflossensuppe geben bessere Satt-Boni, und es gibt Korrekturen für Priester, das Set Ungezähmtes Herz, Ingenieurskunst, Lederverarbeitung und Quests im Sumpfland. Die Korrekturen an Ungezähmtes Herz, Züchtigung, Intensität und Filcher’s Cowl waren schon am 20. November in den Spieldaten. Die Spieldaten zeigen außerdem, dass die blauen Gegenstände von Obsidian Sentinel nur noch die Hälfte bringen und Explosiver Runensplitter das Angriffstempo um 1 % verlangsamt (vorher 100 %).",
       "translated": false,
       "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes#hotfix-2026-11-23",
+      "link": "https://foreverchanges.pro/de/patch-notes/page/2#hotfix-2026-11-23",
       "changes": []
     },
     {
@@ -132,7 +197,7 @@
       "source_summary": "Hotfixes für den Client vom 20. November, am 22. November um 9:55 Uhr PST eingespielt, zuerst um 18:03 Uhr UTC in den Caches gesehen, die die Realms zum Start senden, und am 23. November von Blizzard bestätigt. Schließkassetten, Plunderkisten und andere Behälter legen ihren Inhalt beim Öffnen jetzt direkt in deine Taschen, eine vorübergehende Maßnahme, bis Blizzard das Hineinschauen in Schließkassetten wieder erlaubt.",
       "translated": false,
       "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes#hotfix-2026-11-22",
+      "link": "https://foreverchanges.pro/de/patch-notes/page/2#hotfix-2026-11-22",
       "changes": []
     },
     {
@@ -252,7 +317,7 @@
       "source_summary": "Blizzards Patchnotes vom 13. November, veröffentlicht am 14. November um 1:54 Uhr UTC, beschreiben die Hotfixes dieses Tages: Fehlerbehebungen für acht Klassen, abnehmende Wirkung bei Betäubungen zwischen Spielern und Kreaturen, Richturteil des Befehls wieder als Nahkampfangriff, korrigierte Gegenstandswerte, keine Erfahrung mehr für triviale Gegner in Dungeons und viele Questkorrekturen. Die Hotfix-Daten zeigen zwei weitere Änderungen, die in den Patchnotes fehlen: Die drei Ränge von Wildwuchs teilen sich eine Abklingzeit, und der Bonus der Rüstung des Wildpirschers wirkt jetzt auf Mehrfachschuss.",
       "translated": false,
       "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes/page/2#hotfix-2026-11-13",
+      "link": "https://foreverchanges.pro/de/patch-notes/page/3#hotfix-2026-11-13",
       "changes": []
     },
     {
@@ -264,7 +329,7 @@
       "source_summary": "Der Client vom 13. November, aus seinen Dateien gelesen: Blizzard hat keine Notizen dazu veröffentlicht. Er schreibt die Hotfixes des Servers vom 10. und 11. November in den Client selbst, und kein Talent, Klassenzauber, Volksfähigkeit oder Gegenstand liest sich anders. Eine Zahl unterscheidet sich zwischen Client und Server: der Heilungsbonus von Wildwuchs.",
       "translated": false,
       "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes/page/2#1.60.1.70938",
+      "link": "https://foreverchanges.pro/de/patch-notes/page/3#1.60.1.70938",
       "changes": []
     },
     {
@@ -338,31 +403,7 @@
       "engine": null,
       "link": "https://foreverchanges.pro/de/patch-notes/page/3#hotfix-2026-11-08",
       "changes": []
-    },
-    {
-      "id": "foreverchanges-hotfix-2026-11-07",
-      "title": "Hotfix, 7. November 2026",
-      "date": "2026-11-07",
-      "kind": "hotfix",
-      "summary": "Ein Hotfix für den Client vom 7. November, zuerst am 7. November gegen 22:17 Uhr UTC im Cache gesehen, den die Realms zum Start senden. Er machte Furchtzauberschutz nur in Schattengestalt nutzbar, und Blizzard hat das gleich wieder rückgängig gemacht.",
-      "source_summary": "Ein Hotfix für den Client vom 7. November, zuerst am 7. November gegen 22:17 Uhr UTC im Cache gesehen, den die Realms zum Start senden. Er machte Furchtzauberschutz nur in Schattengestalt nutzbar, und Blizzard hat das gleich wieder rückgängig gemacht.",
-      "translated": false,
-      "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes/page/3#hotfix-2026-11-07",
-      "changes": []
-    },
-    {
-      "id": "foreverchanges-1.60.1.70862",
-      "title": "Build 1.60.1.70862, 7. November 2026",
-      "date": "2026-11-07",
-      "kind": "build",
-      "summary": "Der Client vom 7. November, aus seinen Dateien gelesen: Blizzard hat keine Notizen dazu veröffentlicht. Das Abenteurerzelt gibt wieder Ruhebonus, Rock on Stick und Bigger Rock on Bigger Stick zeigen ihre Blutung, vier Questgegenstände bekommen eine Benutzen-Zeile, und der Client enthält jetzt fünf der neuen Dungeons mit ihren Begegnungen. Der Rest holt die Hotfixes des Servers nach, die die Seite schon zeigt, darunter Blutgier, Bärengestalt, Verheeren und die Fläschchen für Hyjal.",
-      "source_summary": "Der Client vom 7. November, aus seinen Dateien gelesen: Blizzard hat keine Notizen dazu veröffentlicht. Das Abenteurerzelt gibt wieder Ruhebonus, Rock on Stick und Bigger Rock on Bigger Stick zeigen ihre Blutung, vier Questgegenstände bekommen eine Benutzen-Zeile, und der Client enthält jetzt fünf der neuen Dungeons mit ihren Begegnungen. Der Rest holt die Hotfixes des Servers nach, die die Seite schon zeigt, darunter Blutgier, Bärengestalt, Verheeren und die Fläschchen für Hyjal.",
-      "translated": false,
-      "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes/page/3#1.60.1.70862",
-      "changes": []
     }
   ],
-  "fetched_at": "2026-12-08T14:16:23+00:00"
+  "fetched_at": "2026-12-09T12:42:46+00:00"
 }
