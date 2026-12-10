@@ -1,8 +1,32 @@
 {
   "source": "https://foreverchanges.pro/de/patch-notes",
   "feed": "https://foreverchanges.pro/de/patch-notes/feed.xml",
-  "last_build": "Wed, 09 Dec 2026 12:00:00 GMT",
+  "last_build": "Thu, 10 Dec 2026 12:00:00 GMT",
   "items": [
+    {
+      "id": "foreverchanges-hotfix-2026-12-10",
+      "title": "Hotfix, 10. Dezember 2026",
+      "date": "2026-12-10",
+      "kind": "hotfix",
+      "summary": "Hotfixes für den Client vom 9. Dezember, in Raidbots’ Kopie der Hotfixes der Realms vom 10. Dezember um 00:53 Uhr UTC. Blizzard hat dazu keine Notizen veröffentlicht. Elf Tier-1-Sets erhalten einen zweiten 4-Teile-Bonus, +24 Angriffskraft oder bis zu 14 Zauberschaden und Heilung, die Begleiter von Jägern und Hexenmeistern verlieren 17 % statt 20 % ihres Schadens mit automatischen Angriffen, und Onyxias Berserker-Timer beträgt jetzt 12 Minuten.",
+      "source_summary": "Hotfixes für den Client vom 9. Dezember, in Raidbots’ Kopie der Hotfixes der Realms vom 10. Dezember um 00:53 Uhr UTC. Blizzard hat dazu keine Notizen veröffentlicht. Elf Tier-1-Sets erhalten einen zweiten 4-Teile-Bonus, +24 Angriffskraft oder bis zu 14 Zauberschaden und Heilung, die Begleiter von Jägern und Hexenmeistern verlieren 17 % statt 20 % ihres Schadens mit automatischen Angriffen, und Onyxias Berserker-Timer beträgt jetzt 12 Minuten.",
+      "translated": false,
+      "engine": null,
+      "link": "https://foreverchanges.pro/de/patch-notes#hotfix-2026-12-10",
+      "changes": []
+    },
+    {
+      "id": "foreverchanges-hotfix-2026-12-09",
+      "title": "Hotfix, 9. Dezember 2026",
+      "date": "2026-12-09",
+      "kind": "hotfix",
+      "summary": "Blizzards Notizen vom 9. Dezember, veröffentlicht um 21:48 Uhr UTC: Die Weltbuffs Segen des Kriegshäuptlings, Macht von Stormwind und Schlachtruf der Drachentöter wirken jetzt auf Spieler in allen sechs Hauptstädten und nicht mehr in den niedrigstufigen Gebieten der Orcs und Menschen, die Kartendecks des Dunkelmond-Jahrmarkts funktionieren, die Abwehr-Verzauberungen geben die angegebenen +5 Verteidigung, dazu Korrekturen für Stratholme und fünf Quests. Laut den Spieldaten wirkt außerdem der 5-Teile-Bonus des Tier-1-Sets der Priester, Gewandung der Überzeugung, jetzt auf Schattenwort: Tod statt auf Verschlingende Seuche; Blizzards Notizen erwähnen das nicht.",
+      "source_summary": "Blizzards Notizen vom 9. Dezember, veröffentlicht um 21:48 Uhr UTC: Die Weltbuffs Segen des Kriegshäuptlings, Macht von Stormwind und Schlachtruf der Drachentöter wirken jetzt auf Spieler in allen sechs Hauptstädten und nicht mehr in den niedrigstufigen Gebieten der Orcs und Menschen, die Kartendecks des Dunkelmond-Jahrmarkts funktionieren, die Abwehr-Verzauberungen geben die angegebenen +5 Verteidigung, dazu Korrekturen für Stratholme und fünf Quests. Laut den Spieldaten wirkt außerdem der 5-Teile-Bonus des Tier-1-Sets der Priester, Gewandung der Überzeugung, jetzt auf Schattenwort: Tod statt auf Verschlingende Seuche; Blizzards Notizen erwähnen das nicht.",
+      "translated": false,
+      "engine": null,
+      "link": "https://foreverchanges.pro/de/patch-notes#hotfix-2026-12-09",
+      "changes": []
+    },
     {
       "id": "foreverchanges-1.60.1.71346",
       "title": "Build 1.60.1.71346, 9. Dezember 2026",
@@ -161,7 +185,7 @@
       "source_summary": "Hotfixes für den Client vom 24. November, zuerst am 24. November um 20:30 Uhr UTC in den Caches gesehen, die die Realms zum Start senden. Blizzard hat dazu keine Notizen veröffentlicht. Die epischen Klassenreittiere von Hexenmeister und Paladin bringen dir jetzt beim Erlernen auch Geübtes Reiten bei.",
       "translated": false,
       "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes#hotfix-2026-11-24",
+      "link": "https://foreverchanges.pro/de/patch-notes/page/2#hotfix-2026-11-24",
       "changes": []
     },
     {
@@ -173,7 +197,7 @@
       "source_summary": "Der Client vom 24. November, aus seinen Dateien gelesen: Blizzard hat keine Patchnotes dazu veröffentlicht. Er schreibt einen Teil der jüngsten Server-Hotfixes in den Client selbst, und kein Talent, Klassenzauber, Volksbonus oder Gegenstand liest sich anders.",
       "translated": false,
       "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes#1.60.1.71091",
+      "link": "https://foreverchanges.pro/de/patch-notes/page/2#1.60.1.71091",
       "changes": []
     },
     {
@@ -293,7 +317,7 @@
       "source_summary": "Blizzards Patchnotes vom 16. November, veröffentlicht am 17. November um 02:17 Uhr UTC, beschreiben die Hotfixes dieses Tages: Köder für alle vom Angelständer, Korrekturen am Totem des Windzorns, Spalten und Heldenhafter Stoß für Entfesselter Zorn, Schlaghagel und Tollkühne Schwünge, Korrekturen in Die Versunkene Stadt und im Versunkenen Tempel sowie Questkorrekturen. Vampirumarmung ändert sich mit der wöchentlichen Wartung am 17. November. Die Hotfix-Daten zeigen weitere Änderungen, die die Patchnotes nicht erwähnen: Weltbuffs gehen beim Tod verloren, und drei Dunkelmond-Karten, der Talisman mit Onyxiablut, die Schlachtrüstung von Krol'Dok, die Grimmstichrüstung und Escape Plan ändern sich.",
       "translated": false,
       "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes/page/2#hotfix-2026-11-16",
+      "link": "https://foreverchanges.pro/de/patch-notes/page/3#hotfix-2026-11-16",
       "changes": []
     },
     {
@@ -305,7 +329,7 @@
       "source_summary": "Blizzards Hotfix vom 14. November, veröffentlicht am 15. November um 1:18 Uhr UTC: Gegner in Dungeons geben erst dann keine Erfahrung mehr, wenn ein Gruppenmitglied mehr als 12 Stufen über ihnen ist, statt schon, wenn sie für eines trivial sind.",
       "translated": false,
       "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes/page/2#hotfix-2026-11-14",
+      "link": "https://foreverchanges.pro/de/patch-notes/page/3#hotfix-2026-11-14",
       "changes": []
     },
     {
@@ -379,31 +403,7 @@
       "engine": null,
       "link": "https://foreverchanges.pro/de/patch-notes/page/3#1.60.1.70888",
       "changes": []
-    },
-    {
-      "id": "foreverchanges-hotfix-2026-11-09",
-      "title": "Hotfix, 9. November 2026",
-      "date": "2026-11-09",
-      "kind": "hotfix",
-      "summary": "Ein Hotfix für den Client vom 7. November, zuerst am 9. November zwischen 19:26 und 21:43 Uhr UTC im Cache gesehen, den die Realms zum Start senden. Blizzards Notes vom 9. November, veröffentlicht am 10. November, beschreiben ihn. Im Client bringt er die Tooltip-Korrektur von Rasche Heilung, die Blizzards Notes vom 6. November nannten.",
-      "source_summary": "Ein Hotfix für den Client vom 7. November, zuerst am 9. November zwischen 19:26 und 21:43 Uhr UTC im Cache gesehen, den die Realms zum Start senden. Blizzards Notes vom 9. November, veröffentlicht am 10. November, beschreiben ihn. Im Client bringt er die Tooltip-Korrektur von Rasche Heilung, die Blizzards Notes vom 6. November nannten.",
-      "translated": false,
-      "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes/page/3#hotfix-2026-11-09",
-      "changes": []
-    },
-    {
-      "id": "foreverchanges-hotfix-2026-11-08",
-      "title": "Hotfix, 8. November 2026",
-      "date": "2026-11-08",
-      "kind": "hotfix",
-      "summary": "Blizzards Hotfix vom 8. November, live seit etwa 19:05 Uhr UTC: Gegner in Dungeons geben 50 % mehr Erfahrung, wenn du sie tötest.",
-      "source_summary": "Blizzards Hotfix vom 8. November, live seit etwa 19:05 Uhr UTC: Gegner in Dungeons geben 50 % mehr Erfahrung, wenn du sie tötest.",
-      "translated": false,
-      "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes/page/3#hotfix-2026-11-08",
-      "changes": []
     }
   ],
-  "fetched_at": "2026-12-09T12:42:46+00:00"
+  "fetched_at": "2026-12-10T04:06:32+00:00"
 }
