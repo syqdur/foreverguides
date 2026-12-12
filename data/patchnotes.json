@@ -184,7 +184,7 @@
       "source_summary": "Der Client vom 25. November, aus seinen Dateien gelesen: Blizzard hat keine Patchnotes dazu veröffentlicht. Er schreibt einen Teil der jüngsten Server-Hotfixes in den Client selbst, und kein Talent, Klassenzauber, Volksbonus oder Gegenstand liest sich anders.",
       "translated": false,
       "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes#1.60.1.71139",
+      "link": "https://foreverchanges.pro/de/patch-notes/page/2#1.60.1.71139",
       "changes": []
     },
     {
@@ -316,7 +316,7 @@
       "source_summary": "Blizzards Notizen vom 17. November, veröffentlicht am 18. November um 03:24 Uhr UTC: Die Obere Blackrockspitze hat wieder ihre vorgesehene Schwierigkeit, die Rüstung der Seelenschmiede hat Zaubermacht statt Stärke, die Quests der Schlacht um das Alteractal verlangen Stufe 58, Bronzener Streitkolben wird beim Anlegen gebunden, und es gibt Korrekturen am Gemütlichen Schlafsack, an Weltbuffs, Schlaghagel, Berufen und vielen Quests.",
       "translated": false,
       "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes/page/2#hotfix-2026-11-17",
+      "link": "https://foreverchanges.pro/de/patch-notes/page/3#hotfix-2026-11-17",
       "changes": []
     },
     {
@@ -416,5 +416,5 @@
       "changes": []
     }
   ],
-  "fetched_at": "2026-12-12T03:19:04+00:00"
+  "fetched_at": "2026-12-12T19:33:57+00:00"
 }
