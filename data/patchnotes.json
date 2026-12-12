@@ -1,15 +1,38 @@
 {
   "source": "https://foreverchanges.pro/de/patch-notes",
   "feed": "https://foreverchanges.pro/de/patch-notes/feed.xml",
-  "last_build": "Thu, 10 Dec 2026 12:00:00 GMT",
+  "last_build": "Fri, 11 Dec 2026 12:00:00 GMT",
   "items": [
+    {
+      "id": "foreverchanges-hotfix-2026-12-11",
+      "title": "Hotfix, 11. Dezember 2026",
+      "date": "2026-12-11",
+      "kind": "hotfix",
+      "summary": "Blizzards Notizen vom 11. Dezember, veröffentlicht am 12. Dezember um 01:07 UTC: Die niedrigeren Ränge von Eisbarriere, Manaschild, Feuerzauberschutz, Frostzauberschutz, Machtwort: Schild und Blutsauger absorbieren oder entziehen mehr, Singularity, Starfall und Lunar Venting von Anara Chillwind verursachen 35 % weniger Schaden, Werte-Elixiere, die 30 Minuten hielten, halten jetzt 1 Stunde, die vier Schlachtzugsfläschchen und 22 weitere Elixiere und Tränke brauchen weniger Kräuter oder eine Kristallphiole statt einer Magieerfüllten Phiole, die Beschädigte Vorratskiste aus Undermine gibt viel mehr Schlachtzugsmaterial, und das Entzaubern hergestellter Schlachtzugsgegenstände gibt keine Formbare Essenz der Natur mehr. Laut Spieldaten wenden die Ränge von Frostblitz mit kürzerer Zauberzeit außerdem seltener Winterkälte an.",
+      "source_summary": "Blizzards Notizen vom 11. Dezember, veröffentlicht am 12. Dezember um 01:07 UTC: Die niedrigeren Ränge von Eisbarriere, Manaschild, Feuerzauberschutz, Frostzauberschutz, Machtwort: Schild und Blutsauger absorbieren oder entziehen mehr, Singularity, Starfall und Lunar Venting von Anara Chillwind verursachen 35 % weniger Schaden, Werte-Elixiere, die 30 Minuten hielten, halten jetzt 1 Stunde, die vier Schlachtzugsfläschchen und 22 weitere Elixiere und Tränke brauchen weniger Kräuter oder eine Kristallphiole statt einer Magieerfüllten Phiole, die Beschädigte Vorratskiste aus Undermine gibt viel mehr Schlachtzugsmaterial, und das Entzaubern hergestellter Schlachtzugsgegenstände gibt keine Formbare Essenz der Natur mehr. Laut Spieldaten wenden die Ränge von Frostblitz mit kürzerer Zauberzeit außerdem seltener Winterkälte an.",
+      "translated": false,
+      "engine": null,
+      "link": "https://foreverchanges.pro/de/patch-notes#hotfix-2026-12-11",
+      "changes": [
+        {
+          "group": "mage",
+          "group_de": "Magier",
+          "spec": "Frost",
+          "type": "nerf",
+          "spell": "Winterkälte",
+          "source": "Die Chance von Frostblitz, Winterkälte auszulösen, ist jetzt für Ränge mit kürzerer Grundzauberzeit verringert. Die Chance pro Talentrang bleibt unverändert: 20 % bis 100 %.",
+          "text": "Die Chance von Frostblitz, Winterkälte auszulösen, ist jetzt für Ränge mit kürzerer Grundzauberzeit verringert. Die Chance pro Talentrang bleibt unverändert: 20 % bis 100 %.",
+          "translated": false
+        }
+      ]
+    },
     {
       "id": "foreverchanges-hotfix-2026-12-10",
       "title": "Hotfix, 10. Dezember 2026",
       "date": "2026-12-10",
       "kind": "hotfix",
-      "summary": "Hotfixes für den Client vom 9. Dezember, in Raidbots’ Kopie der Hotfixes der Realms vom 10. Dezember um 00:53 Uhr UTC. Blizzard hat dazu keine Notizen veröffentlicht. Elf Tier-1-Sets erhalten einen zweiten 4-Teile-Bonus, +24 Angriffskraft oder bis zu 14 Zauberschaden und Heilung, die Begleiter von Jägern und Hexenmeistern verlieren 17 % statt 20 % ihres Schadens mit automatischen Angriffen, und Onyxias Berserker-Timer beträgt jetzt 12 Minuten.",
-      "source_summary": "Hotfixes für den Client vom 9. Dezember, in Raidbots’ Kopie der Hotfixes der Realms vom 10. Dezember um 00:53 Uhr UTC. Blizzard hat dazu keine Notizen veröffentlicht. Elf Tier-1-Sets erhalten einen zweiten 4-Teile-Bonus, +24 Angriffskraft oder bis zu 14 Zauberschaden und Heilung, die Begleiter von Jägern und Hexenmeistern verlieren 17 % statt 20 % ihres Schadens mit automatischen Angriffen, und Onyxias Berserker-Timer beträgt jetzt 12 Minuten.",
+      "summary": "Blizzards Notizen vom 10. Dezember, veröffentlicht am 11. Dezember um 02:13 Uhr UTC: Alle Gegner in den Tiefengrabhügeln und auf dem Hyjalgipfel verursachen 25 % weniger Nahkampfschaden, und viele ihrer Bosse haben weniger Gesundheit oder verursachen weniger Schaden, Rend Blackhand, Feuerwache Glutseher und Lord Valthalak sind jetzt Elite, die Chromatic Elite Guards erscheinen mit General Drakkisath neu, Sprengfalle und Frostfalle sind behoben, und eine Flaggeneroberung in der Warsongschlucht bringt 180 Ehre. Laut den Spieldaten erhalten außerdem elf Tier-1-Sets einen zweiten 4-Teile-Bonus, die Werte von 108 weiteren Tier-1-Teilen werden sichtbar, der Schaden automatischer Angriffe von Begleitern sinkt um 17 % statt um 20 %, und Onyxias Berserker-Timer beträgt 12 Minuten.",
+      "source_summary": "Blizzards Notizen vom 10. Dezember, veröffentlicht am 11. Dezember um 02:13 Uhr UTC: Alle Gegner in den Tiefengrabhügeln und auf dem Hyjalgipfel verursachen 25 % weniger Nahkampfschaden, und viele ihrer Bosse haben weniger Gesundheit oder verursachen weniger Schaden, Rend Blackhand, Feuerwache Glutseher und Lord Valthalak sind jetzt Elite, die Chromatic Elite Guards erscheinen mit General Drakkisath neu, Sprengfalle und Frostfalle sind behoben, und eine Flaggeneroberung in der Warsongschlucht bringt 180 Ehre. Laut den Spieldaten erhalten außerdem elf Tier-1-Sets einen zweiten 4-Teile-Bonus, die Werte von 108 weiteren Tier-1-Teilen werden sichtbar, der Schaden automatischer Angriffe von Begleitern sinkt um 17 % statt um 20 %, und Onyxias Berserker-Timer beträgt 12 Minuten.",
       "translated": false,
       "engine": null,
       "link": "https://foreverchanges.pro/de/patch-notes#hotfix-2026-12-10",
@@ -173,7 +196,7 @@
       "source_summary": "Blizzards Notizen vom 25. November, um 23:25 Uhr UTC veröffentlicht: Gleichgewichtsdruiden brauchen weniger Talentpunkte für Sternenfeuer, das Alteractal belohnt seine Ziele mehr als das Töten des feindlichen Generals, Begleiter von Jägern und Hexenmeistern können im Nahkampf wieder kritisch treffen, und Paladine und Hexenmeister erhalten Geübtes Reiten über ihre Reittierquests. Das meiste war schon im Lauf des Tages live, und die Fackel des Nachtwächters kann wieder auf einem Reittier benutzt werden.",
       "translated": false,
       "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes#hotfix-2026-11-25",
+      "link": "https://foreverchanges.pro/de/patch-notes/page/2#hotfix-2026-11-25",
       "changes": []
     },
     {
@@ -305,7 +328,7 @@
       "source_summary": "Der Client vom 17. November, aus seinen Dateien gelesen: Blizzard hat keine Patchnotes dazu veröffentlicht. Er schreibt die Server-Hotfixes vom 13. und 16. November in den Client selbst, und kein Talent, Klassenzauber, Volksbonus oder Gegenstand liest sich anders.",
       "translated": false,
       "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes/page/2#1.60.1.70959",
+      "link": "https://foreverchanges.pro/de/patch-notes/page/3#1.60.1.70959",
       "changes": []
     },
     {
@@ -391,19 +414,7 @@
       "engine": null,
       "link": "https://foreverchanges.pro/de/patch-notes/page/3#hotfix-2026-11-10",
       "changes": []
-    },
-    {
-      "id": "foreverchanges-1.60.1.70888",
-      "title": "Build 1.60.1.70888, 10. November 2026",
-      "date": "2026-11-10",
-      "kind": "build",
-      "summary": "Der Client vom 10. November. Er enthält die Server-Hotfixes vom 7. bis 9. November und eine Änderung, die Spieler sehen: Furchtzauberschutz kann jetzt in Schattengestalt gewirkt werden. Die von Blizzard für den 10. November angekündigten Klassenanpassungen sind nicht darin.",
-      "source_summary": "Der Client vom 10. November. Er enthält die Server-Hotfixes vom 7. bis 9. November und eine Änderung, die Spieler sehen: Furchtzauberschutz kann jetzt in Schattengestalt gewirkt werden. Die von Blizzard für den 10. November angekündigten Klassenanpassungen sind nicht darin.",
-      "translated": false,
-      "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes/page/3#1.60.1.70888",
-      "changes": []
     }
   ],
-  "fetched_at": "2026-12-10T04:06:32+00:00"
+  "fetched_at": "2026-12-12T03:19:04+00:00"
 }
