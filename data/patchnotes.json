@@ -1,8 +1,32 @@
 {
   "source": "https://foreverchanges.pro/de/patch-notes",
   "feed": "https://foreverchanges.pro/de/patch-notes/feed.xml",
-  "last_build": "Fri, 11 Dec 2026 12:00:00 GMT",
+  "last_build": "Mon, 14 Dec 2026 12:00:00 GMT",
   "items": [
+    {
+      "id": "foreverchanges-hotfix-2026-12-14",
+      "title": "Hotfix, 14. Dezember 2026",
+      "date": "2026-12-14",
+      "kind": "hotfix",
+      "summary": "Blizzards Update der Schlachtzugsgegenstände, live um 21:12 UTC am 14. Dezember: 377 Schlachtzugsgegenstände ändern sich, 303 davon steigen in der Gegenstandsstufe (92 von 65 auf 68, 150 von 65 auf 70, 61 von 65 auf 72), mit entsprechend erhöhten Werten, und 74 behalten ihre Gegenstandsstufe und ändern ihre Werte oder Effekte. Jedes Tier-1-Teil steigt. Blizzards Notizen, veröffentlicht um 01:09 UTC am 15. Dezember, ergänzen Winterkälte nach der Zauberzeit von Frostblitz, eine Korrektur beim Brunnen des Kummers, schwächere Underdusk Frenzies im Hyjalgipfel und Überwältigende Macht, die in Schlachtzügen bleibt.",
+      "source_summary": "Blizzards Update der Schlachtzugsgegenstände, live um 21:12 UTC am 14. Dezember: 377 Schlachtzugsgegenstände ändern sich, 303 davon steigen in der Gegenstandsstufe (92 von 65 auf 68, 150 von 65 auf 70, 61 von 65 auf 72), mit entsprechend erhöhten Werten, und 74 behalten ihre Gegenstandsstufe und ändern ihre Werte oder Effekte. Jedes Tier-1-Teil steigt. Blizzards Notizen, veröffentlicht um 01:09 UTC am 15. Dezember, ergänzen Winterkälte nach der Zauberzeit von Frostblitz, eine Korrektur beim Brunnen des Kummers, schwächere Underdusk Frenzies im Hyjalgipfel und Überwältigende Macht, die in Schlachtzügen bleibt.",
+      "translated": false,
+      "engine": null,
+      "link": "https://foreverchanges.pro/de/patch-notes#hotfix-2026-12-14",
+      "changes": []
+    },
+    {
+      "id": "foreverchanges-1.60.1.71427",
+      "title": "Build 1.60.1.71427, 14. Dezember 2026",
+      "date": "2026-12-14",
+      "kind": "build",
+      "summary": "Der Client vom 14. Dezember, aus seinen Dateien gelesen: Blizzard hat keine Notizen dazu veröffentlicht. Er schreibt die Hotfixes des Servers vom 8. bis 13. Dezember in den Client selbst, etwa die zweiten 4-Teile-Boni der Tier-1-Sets, die Handwerksverfügungen auf Stufe 20 und 35 und die Rezeptänderungen. Kein Talent, kein Klassenzauber, kein Volksbonus und kein Gegenstand ändert seine Zahlen gegenüber den Hotfixes, die schon auf der Seite sind. Die Klassenabstimmung, die Blizzard für den 15. Dezember angekündigt hat, ist nicht darin.",
+      "source_summary": "Der Client vom 14. Dezember, aus seinen Dateien gelesen: Blizzard hat keine Notizen dazu veröffentlicht. Er schreibt die Hotfixes des Servers vom 8. bis 13. Dezember in den Client selbst, etwa die zweiten 4-Teile-Boni der Tier-1-Sets, die Handwerksverfügungen auf Stufe 20 und 35 und die Rezeptänderungen. Kein Talent, kein Klassenzauber, kein Volksbonus und kein Gegenstand ändert seine Zahlen gegenüber den Hotfixes, die schon auf der Seite sind. Die Klassenabstimmung, die Blizzard für den 15. Dezember angekündigt hat, ist nicht darin.",
+      "translated": false,
+      "engine": null,
+      "link": "https://foreverchanges.pro/de/patch-notes#1.60.1.71427",
+      "changes": []
+    },
     {
       "id": "foreverchanges-hotfix-2026-12-11",
       "title": "Hotfix, 11. Dezember 2026",
@@ -160,7 +184,7 @@
       "source_summary": "Blizzards Notizen vom 3. Dezember, veröffentlicht am 4. Dezember um 00:06 Uhr UTC: Die Tribut-Stärkungseffekte von Düsterbruch enden, wenn du stirbst, der Diskombobulatorstrahl wirft sein Ziel vom Reittier, und es gibt Korrekturen für Paladine, Schurken und Hexenmeister. Die Spieldaten hatten die ersten Änderungen am 3. Dezember um 20:51 Uhr UTC.",
       "translated": false,
       "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes#hotfix-2026-12-03",
+      "link": "https://foreverchanges.pro/de/patch-notes/page/2#hotfix-2026-12-03",
       "changes": []
     },
     {
@@ -172,7 +196,7 @@
       "source_summary": "Blizzards Notizen vom 1. Dezember, um 21:58 Uhr UTC veröffentlicht: Ausdauer gibt 15 Gesundheit pro Punkt statt 10, Verbände, Essen und Heiltränke heilen 25 % mehr und Getränke geben 25 % mehr Mana, und Gegner verursachen im Freien 20 % mehr Schaden und in hochstufigen Dungeons 10 % mehr. Die Spieldaten hatten das schon um 21:43 Uhr UTC.",
       "translated": false,
       "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes#hotfix-2026-12-01",
+      "link": "https://foreverchanges.pro/de/patch-notes/page/2#hotfix-2026-12-01",
       "changes": []
     },
     {
@@ -292,7 +316,7 @@
       "source_summary": "Blizzards Notizen vom 19. November, veröffentlicht am 20. November um 04:00 Uhr UTC: Der Saatenkreuzer ist wieder aktiv, mit einer Chance auf Fehlschlag, Zweihandwaffen-Spezialisierung erhöht allen Heiligschaden, Vitrix’ Giftschock verursacht weniger Schaden, Instabile Magiepartikel sind seelengebunden, und es gibt Korrekturen für Grüner Daumen, den Reitrabatt der Himmelsgeborenen und mehrere Quests. Die Spieldaten zeigen außerdem, dass Entbeinen Effekte auslöst, Ti'iks Kopf für die ganze Gruppe fällt und Squall-breakers Potion nach 5 Minuten verschwindet.",
       "translated": false,
       "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes/page/2#hotfix-2026-11-19",
+      "link": "https://foreverchanges.pro/de/patch-notes/page/3#hotfix-2026-11-19",
       "changes": []
     },
     {
@@ -304,7 +328,7 @@
       "source_summary": "Hotfixes für den Client vom 17. November, zuerst am 18. November zwischen 20:47 und 20:54 Uhr UTC in den Caches gesehen, die die Realms zum Start senden. Blizzard hat dazu keine Notizen veröffentlicht. Ruzzgots Lieferung für „The Big Payback“ fällt jetzt für jedes Gruppenmitglied.",
       "translated": false,
       "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes/page/2#hotfix-2026-11-18",
+      "link": "https://foreverchanges.pro/de/patch-notes/page/3#hotfix-2026-11-18",
       "changes": []
     },
     {
@@ -390,31 +414,7 @@
       "engine": null,
       "link": "https://foreverchanges.pro/de/patch-notes/page/3#hotfix-2026-11-12",
       "changes": []
-    },
-    {
-      "id": "foreverchanges-hotfix-2026-11-11",
-      "title": "Hotfix, 11. November 2026",
-      "date": "2026-11-11",
-      "kind": "hotfix",
-      "summary": "Hotfixes für den Client vom 10. November, gesendet am 11. November. Blizzards Notizen vom 11. November, veröffentlicht am 12. November um 00:48 Uhr UTC, beschreiben die meisten davon: Korrekturen für fünf Klassen, Richturteil als Distanzangriff, fünf größere Schneiderei-Taschen und leichtere Gegner im Gebiet Flusslande. Die Hotfix-Daten zeigen mehr, als die Notizen nennen, zum ersten Mal am 11. und 12. November gesehen: Zwei Zauberstäbe erhalten ihren Schaden, Siegel der Dämmerung und Rune der Dämmerung ermöglichen das Einsammeln von Geißelsteinen, und Lagerrezepte bringen früher keine Fertigkeitspunkte mehr.",
-      "source_summary": "Hotfixes für den Client vom 10. November, gesendet am 11. November. Blizzards Notizen vom 11. November, veröffentlicht am 12. November um 00:48 Uhr UTC, beschreiben die meisten davon: Korrekturen für fünf Klassen, Richturteil als Distanzangriff, fünf größere Schneiderei-Taschen und leichtere Gegner im Gebiet Flusslande. Die Hotfix-Daten zeigen mehr, als die Notizen nennen, zum ersten Mal am 11. und 12. November gesehen: Zwei Zauberstäbe erhalten ihren Schaden, Siegel der Dämmerung und Rune der Dämmerung ermöglichen das Einsammeln von Geißelsteinen, und Lagerrezepte bringen früher keine Fertigkeitspunkte mehr.",
-      "translated": false,
-      "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes/page/3#hotfix-2026-11-11",
-      "changes": []
-    },
-    {
-      "id": "foreverchanges-hotfix-2026-11-10",
-      "title": "Hotfix, 10. November 2026",
-      "date": "2026-11-10",
-      "kind": "hotfix",
-      "summary": "Hotfixes für den Client vom 10. November, gesendet ab 16:51 Uhr UTC am 10. November bis in die Nacht. Blizzards Notes vom 10. November, veröffentlicht am 11. November um 03:27 Uhr UTC, beschreiben sie. Wut des Sturms gibt jetzt Stärke, Zermürben beschleunigt jetzt Verderbnis, Lebensentzug und Omen der Pein, solange du es kanalisierst, Begleiter von Jägern sinken auf 115 % Gesundheit, während Dämonen von Hexenmeistern etwa 15 % mehr bekommen, und die meisten Quests ab Stufe 48 geben jetzt Gold. Die Notes kündigen außerdem Änderungen an, die noch nicht im Spiel sind: Verstärkungsschamanen rücken wieder näher an Windzorn (Sturmschlag, Geistige Gewandtheit und Waffe des Mahlstroms geben weniger), und die Änderungen am Auktionshaus kommen mit den Wartungsarbeiten am 17. November.",
-      "source_summary": "Hotfixes für den Client vom 10. November, gesendet ab 16:51 Uhr UTC am 10. November bis in die Nacht. Blizzards Notes vom 10. November, veröffentlicht am 11. November um 03:27 Uhr UTC, beschreiben sie. Wut des Sturms gibt jetzt Stärke, Zermürben beschleunigt jetzt Verderbnis, Lebensentzug und Omen der Pein, solange du es kanalisierst, Begleiter von Jägern sinken auf 115 % Gesundheit, während Dämonen von Hexenmeistern etwa 15 % mehr bekommen, und die meisten Quests ab Stufe 48 geben jetzt Gold. Die Notes kündigen außerdem Änderungen an, die noch nicht im Spiel sind: Verstärkungsschamanen rücken wieder näher an Windzorn (Sturmschlag, Geistige Gewandtheit und Waffe des Mahlstroms geben weniger), und die Änderungen am Auktionshaus kommen mit den Wartungsarbeiten am 17. November.",
-      "translated": false,
-      "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes/page/3#hotfix-2026-11-10",
-      "changes": []
     }
   ],
-  "fetched_at": "2026-12-12T19:33:57+00:00"
+  "fetched_at": "2026-12-15T12:38:23+00:00"
 }
