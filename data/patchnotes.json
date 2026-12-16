@@ -1,8 +1,31 @@
 {
   "source": "https://foreverchanges.pro/de/patch-notes",
   "feed": "https://foreverchanges.pro/de/patch-notes/feed.xml",
-  "last_build": "Tue, 15 Dec 2026 12:00:00 GMT",
+  "last_build": "Wed, 16 Dec 2026 12:00:00 GMT",
   "items": [
+    {
+      "id": "foreverchanges-hotfix-2026-12-16",
+      "title": "Hotfix, 16. Dezember 2026",
+      "date": "2026-12-16",
+      "kind": "hotfix",
+      "summary": "Hotfixes zum Client vom 14. Dezember, zuerst am 16. Dezember in den Caches gesehen, die die EU-, US- und taiwanischen Realms senden. Blizzard hat dazu keine Notizen veröffentlicht. Der erste, um 03:39 Uhr UTC, macht Hyjalbeeren billiger: 4 Silber bei Händlern (vorher 7 Silber 50 Kupfer), und sie bringen beim Verkauf 1 Silber (vorher 1 Silber 50 Kupfer). Süßtatzenmarmelade braucht 3 davon. Der zweite, um 17:49 Uhr UTC, ändert das Kriegertalent Wutanfall: Dort stehen jetzt je nach Rang 5, 10, 15, 20 und 25 % mehr körperlicher Schaden nach einem kritischen Treffer gegen dich (vorher 0 % auf jedem Rang), die Werte, die Blizzard am 15. Dezember genannt hat.",
+      "source_summary": "Hotfixes zum Client vom 14. Dezember, zuerst am 16. Dezember in den Caches gesehen, die die EU-, US- und taiwanischen Realms senden. Blizzard hat dazu keine Notizen veröffentlicht. Der erste, um 03:39 Uhr UTC, macht Hyjalbeeren billiger: 4 Silber bei Händlern (vorher 7 Silber 50 Kupfer), und sie bringen beim Verkauf 1 Silber (vorher 1 Silber 50 Kupfer). Süßtatzenmarmelade braucht 3 davon. Der zweite, um 17:49 Uhr UTC, ändert das Kriegertalent Wutanfall: Dort stehen jetzt je nach Rang 5, 10, 15, 20 und 25 % mehr körperlicher Schaden nach einem kritischen Treffer gegen dich (vorher 0 % auf jedem Rang), die Werte, die Blizzard am 15. Dezember genannt hat.",
+      "translated": false,
+      "engine": null,
+      "link": "https://foreverchanges.pro/de/patch-notes#hotfix-2026-12-16",
+      "changes": [
+        {
+          "group": "warrior",
+          "group_de": "Krieger",
+          "spec": "Furor",
+          "type": "buff",
+          "spell": "Wutanfall",
+          "source": "Nach einem kritischen Treffer gegen dich stehen im Tooltip jetzt je nach Rang 5, 10, 15, 20 und 25 % mehr körperlicher Schaden statt 0 % auf jedem Rang. Der Rest ist unverändert: eine Chance von 100 % nach einem kritischen Treffer, eine Chance von 30 % auf 2, 4, 6, 8 und 10 % nach jedem schädlichen Angriff, und 12 Sek.",
+          "text": "Nach einem kritischen Treffer gegen dich stehen im Tooltip jetzt je nach Rang 5, 10, 15, 20 und 25 % mehr körperlicher Schaden statt 0 % auf jedem Rang. Der Rest ist unverändert: eine Chance von 100 % nach einem kritischen Treffer, eine Chance von 30 % auf 2, 4, 6, 8 und 10 % nach jedem schädlichen Angriff, und 12 Sek.",
+          "translated": false
+        }
+      ]
+    },
     {
       "id": "foreverchanges-hotfix-2026-12-15-4",
       "title": "Hotfix, 15. Dezember 2026, Update 4",
@@ -885,7 +908,7 @@
       "source_summary": "Der Client vom 5. Dezember, aus seinen Dateien gelesen: Blizzard hat keine Patchnotes dazu veröffentlicht. Er schreibt einen Teil der jüngsten Server-Hotfixes in den Client selbst, etwa die Setboni der Tier-1-Sets, und kein Talent, Klassenzauber, Volksbonus oder Gegenstand liest sich anders.",
       "translated": false,
       "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes#1.60.1.71309",
+      "link": "https://foreverchanges.pro/de/patch-notes/page/2#1.60.1.71309",
       "changes": []
     },
     {
@@ -1017,7 +1040,7 @@
       "source_summary": "Blizzards Notizen vom 20. November, veröffentlicht am 21. November um 00:18 Uhr UTC: Klingenwirbel lässt Entbeinen jetzt ein weiteres Ziel treffen, Dämonische Ägide bleibt nicht mehr bestehen, wenn du sie verlernst, jeder Dungeon kann 5-mal pro Stunde betreten werden (vorher 10), der 3-Teile-Bonus von Sturmschleier stellt weniger Energie wieder her, und es gibt Korrekturen an der Blackrockspitze, an Toron Rockhoofs Schmiede und an mehreren Quests. Die Spieldaten zeigen außerdem, dass Züchtigung in Schattengestalt funktioniert, dass die Energierückgabe von Ungezähmtes Herz wirklich Energie wiederherstellt, dass Filcher’s Cowl nicht mehr Stufe 50 erfordert und dass 10 Teile der hergestellten Tier-1-Sets für Schamanen und Druiden neue Werte haben.",
       "translated": false,
       "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes/page/2#hotfix-2026-11-20",
+      "link": "https://foreverchanges.pro/de/patch-notes/page/3#hotfix-2026-11-20",
       "changes": []
     },
     {
@@ -1103,19 +1126,7 @@
       "engine": null,
       "link": "https://foreverchanges.pro/de/patch-notes/page/3#hotfix-2026-11-14",
       "changes": []
-    },
-    {
-      "id": "foreverchanges-hotfix-2026-11-13",
-      "title": "Hotfix, 13. November 2026",
-      "date": "2026-11-13",
-      "kind": "hotfix",
-      "summary": "Blizzards Patchnotes vom 13. November, veröffentlicht am 14. November um 1:54 Uhr UTC, beschreiben die Hotfixes dieses Tages: Fehlerbehebungen für acht Klassen, abnehmende Wirkung bei Betäubungen zwischen Spielern und Kreaturen, Richturteil des Befehls wieder als Nahkampfangriff, korrigierte Gegenstandswerte, keine Erfahrung mehr für triviale Gegner in Dungeons und viele Questkorrekturen. Die Hotfix-Daten zeigen zwei weitere Änderungen, die in den Patchnotes fehlen: Die drei Ränge von Wildwuchs teilen sich eine Abklingzeit, und der Bonus der Rüstung des Wildpirschers wirkt jetzt auf Mehrfachschuss.",
-      "source_summary": "Blizzards Patchnotes vom 13. November, veröffentlicht am 14. November um 1:54 Uhr UTC, beschreiben die Hotfixes dieses Tages: Fehlerbehebungen für acht Klassen, abnehmende Wirkung bei Betäubungen zwischen Spielern und Kreaturen, Richturteil des Befehls wieder als Nahkampfangriff, korrigierte Gegenstandswerte, keine Erfahrung mehr für triviale Gegner in Dungeons und viele Questkorrekturen. Die Hotfix-Daten zeigen zwei weitere Änderungen, die in den Patchnotes fehlen: Die drei Ränge von Wildwuchs teilen sich eine Abklingzeit, und der Bonus der Rüstung des Wildpirschers wirkt jetzt auf Mehrfachschuss.",
-      "translated": false,
-      "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes/page/3#hotfix-2026-11-13",
-      "changes": []
     }
   ],
-  "fetched_at": "2026-12-16T17:55:51+00:00"
+  "fetched_at": "2026-12-16T23:59:18+00:00"
 }
