@@ -1,8 +1,560 @@
 {
   "source": "https://foreverchanges.pro/de/patch-notes",
   "feed": "https://foreverchanges.pro/de/patch-notes/feed.xml",
-  "last_build": "Mon, 14 Dec 2026 12:00:00 GMT",
+  "last_build": "Tue, 15 Dec 2026 12:00:00 GMT",
   "items": [
+    {
+      "id": "foreverchanges-hotfix-2026-12-15-3",
+      "title": "Hotfix, 15. Dezember 2026, Update 3",
+      "date": "2026-12-15",
+      "kind": "hotfix",
+      "summary": "Blizzard hat die Notizen zu den Hotfixes vom 15. Dezember veröffentlicht. Neben dem Klassen-Tuning und den schon aufgeführten Änderungen an Schlachtzugsbossen haben Gegner außer Bossen in den Tiefengrabhügeln und auf dem Hyjalgipfel 15 % weniger Gesundheit, vier Bosse der Terrasse des Formers lassen Angelaufene Reals aus Undermine fallen, drei 4-Teile-Boni werden jetzt aktiv, und „The Wild King Must Die“ gibt jetzt eine Belohnung.",
+      "source_summary": "Blizzard hat die Notizen zu den Hotfixes vom 15. Dezember veröffentlicht. Neben dem Klassen-Tuning und den schon aufgeführten Änderungen an Schlachtzugsbossen haben Gegner außer Bossen in den Tiefengrabhügeln und auf dem Hyjalgipfel 15 % weniger Gesundheit, vier Bosse der Terrasse des Formers lassen Angelaufene Reals aus Undermine fallen, drei 4-Teile-Boni werden jetzt aktiv, und „The Wild King Must Die“ gibt jetzt eine Belohnung.",
+      "translated": false,
+      "engine": null,
+      "link": "https://foreverchanges.pro/de/patch-notes#hotfix-2026-12-15",
+      "changes": [
+        {
+          "group": "warrior",
+          "group_de": "Krieger",
+          "spec": "Waffen",
+          "type": "buff",
+          "spell": "Tödlicher Stoß",
+          "source": "Verursacht 150 % Waffenschaden statt 100 %, plus wie bisher 85, 110, 135 und 160 je nach Rang.",
+          "text": "Verursacht 150 % Waffenschaden statt 100 %, plus wie bisher 85, 110, 135 und 160 je nach Rang.",
+          "translated": false
+        },
+        {
+          "group": "warrior",
+          "group_de": "Krieger",
+          "spec": "Waffen",
+          "type": "buff",
+          "spell": "Aufspießender Stoß",
+          "source": "Erzeugt 15 Wut, statt 15 zu kosten, und hat 15 Sek. Abklingzeit statt 20. Die zusätzlichen 75 % Waffenschaden gegen Riesen, Drachkin und berittene Ziele gelten jetzt auch für Ziele mit einem aktiven Absorptionseffekt gegen körperlichen Schaden.",
+          "text": "Erzeugt 15 Wut, statt 15 zu kosten, und hat 15 Sek. Abklingzeit statt 20. Die zusätzlichen 75 % Waffenschaden gegen Riesen, Drachkin und berittene Ziele gelten jetzt auch für Ziele mit einem aktiven Absorptionseffekt gegen körperlichen Schaden.",
+          "translated": false
+        },
+        {
+          "group": "warrior",
+          "group_de": "Krieger",
+          "spec": "Furor",
+          "type": "buff",
+          "spell": "Wutanfall",
+          "source": "Hat jetzt eine Chance von 100 %, nach einem kritischen Treffer gegen dich auszulösen, statt 30 % bei jedem schädlichen Angriff. Blizzard hat dafür je nach Rang 5, 10, 15, 20 und 25 % mehr körperlichen Schaden angekündigt; der Tooltip in den Spieldaten zeigt vorerst 0 %. Nach jedem anderen schädlichen Angriff hat es weiterhin eine Chance von 30 %, 2, 4, 6, 8 und 10 % zu gewähren.",
+          "text": "Hat jetzt eine Chance von 100 %, nach einem kritischen Treffer gegen dich auszulösen, statt 30 % bei jedem schädlichen Angriff. Blizzard hat dafür je nach Rang 5, 10, 15, 20 und 25 % mehr körperlichen Schaden angekündigt; der Tooltip in den Spieldaten zeigt vorerst 0 %. Nach jedem anderen schädlichen Angriff hat es weiterhin eine Chance von 30 %, 2, 4, 6, 8 und 10 % zu gewähren.",
+          "translated": false
+        },
+        {
+          "group": "warrior",
+          "group_de": "Krieger",
+          "spec": "Schutz",
+          "type": "buff",
+          "spell": "Eiserner Wille",
+          "source": "Hat 3 Ränge statt 5 bei gleichem Gesamtwert: Betäubungs- und Furchteffekte auf dir halten je nach Rang 5, 10 und 15 % kürzer statt 3, 6, 9, 12 und 15 %.",
+          "text": "Hat 3 Ränge statt 5 bei gleichem Gesamtwert: Betäubungs- und Furchteffekte auf dir halten je nach Rang 5, 10 und 15 % kürzer statt 3, 6, 9, 12 und 15 %.",
+          "translated": false
+        },
+        {
+          "group": "paladin",
+          "group_de": "Paladin",
+          "spec": "Heilig",
+          "type": "buff",
+          "spell": "Heiliger Schock",
+          "source": "Heilt einen Verbündeten um etwa doppelt so viel: 264 bis 284 auf Rang 1 statt 132 bis 142, 360 bis 388 auf Rang 2 statt 180 bis 194, 531 bis 573 auf Rang 3 statt 266 bis 286 und 738 bis 798 auf Rang 4 statt 369 bis 399. Der Schaden bleibt unverändert.",
+          "text": "Heilt einen Verbündeten um etwa doppelt so viel: 264 bis 284 auf Rang 1 statt 132 bis 142, 360 bis 388 auf Rang 2 statt 180 bis 194, 531 bis 573 auf Rang 3 statt 266 bis 286 und 738 bis 798 auf Rang 4 statt 369 bis 399. Der Schaden bleibt unverändert.",
+          "translated": false
+        },
+        {
+          "group": "paladin",
+          "group_de": "Paladin",
+          "spec": "Heilig",
+          "type": "buff",
+          "spell": "Eid des Lichts",
+          "source": "Kostet kein Mana statt 8 % des Grundmanas und fügt auf Stufe 60 Heiliger Schock bis zu 600 statt 345 und Lichtblitz bis zu 350 statt 175 hinzu.",
+          "text": "Kostet kein Mana statt 8 % des Grundmanas und fügt auf Stufe 60 Heiliger Schock bis zu 600 statt 345 und Lichtblitz bis zu 350 statt 175 hinzu.",
+          "translated": false
+        },
+        {
+          "group": "paladin",
+          "group_de": "Paladin",
+          "spec": "Heilig",
+          "type": "buff",
+          "spell": "Illumination",
+          "source": "Erstattet nach einer kritischen Heilung von Lichtblitz, Heiliges Licht, Lichtwacht oder Heiliger Schock 70 % der Grundmanakosten des Zaubers statt 50 %. Die Chance bleibt unverändert: je nach Rang 20, 40, 60, 80 und 100 %.",
+          "text": "Erstattet nach einer kritischen Heilung von Lichtblitz, Heiliges Licht, Lichtwacht oder Heiliger Schock 70 % der Grundmanakosten des Zaubers statt 50 %. Die Chance bleibt unverändert: je nach Rang 20, 40, 60, 80 und 100 %.",
+          "translated": false
+        },
+        {
+          "group": "paladin",
+          "group_de": "Paladin",
+          "spec": "Heilig",
+          "type": "buff",
+          "spell": "Lichtinfusion",
+          "source": "Beschleunigt jetzt 15 Sek. lang dein Heiliges Licht statt nur des nächsten, das du innerhalb von 15 Sek. wirkst. Die Verringerung der Zauberzeit bleibt unverändert: 0,5 Sek. auf Rang 1 und 1 Sek. auf Rang 2.",
+          "text": "Beschleunigt jetzt 15 Sek. lang dein Heiliges Licht statt nur des nächsten, das du innerhalb von 15 Sek. wirkst. Die Verringerung der Zauberzeit bleibt unverändert: 0,5 Sek. auf Rang 1 und 1 Sek. auf Rang 2.",
+          "translated": false
+        },
+        {
+          "group": "paladin",
+          "group_de": "Paladin",
+          "spec": "Heilig",
+          "type": "buff",
+          "spell": "Lichtwacht",
+          "source": "Kostet etwa 20 % weniger Mana: 585 auf Rang 1 statt 730, 800 auf Rang 2 statt 1000 und 1070 auf Rang 3 statt 1340.",
+          "text": "Kostet etwa 20 % weniger Mana: 585 auf Rang 1 statt 730, 800 auf Rang 2 statt 1000 und 1070 auf Rang 3 statt 1340.",
+          "translated": false
+        },
+        {
+          "group": "priest",
+          "group_de": "Priester",
+          "spec": "Disziplin",
+          "type": "buff",
+          "spell": "Sühne",
+          "source": "Heilt einen Verbündeten jedes Mal um etwa doppelt so viel: 260 auf Rang 1 statt 134, 409 auf Rang 2 statt 209, 547 auf Rang 3 statt 279 und 850 auf Rang 4 statt 425. Der Schaden bleibt unverändert.",
+          "text": "Heilt einen Verbündeten jedes Mal um etwa doppelt so viel: 260 auf Rang 1 statt 134, 409 auf Rang 2 statt 209, 547 auf Rang 3 statt 279 und 850 auf Rang 4 statt 425. Der Schaden bleibt unverändert.",
+          "translated": false
+        },
+        {
+          "group": "priest",
+          "group_de": "Priester",
+          "spec": "Disziplin",
+          "type": "buff",
+          "spell": "Seelenwehr",
+          "source": "Verringert die Manakosten von Machtwort: Schild um 60 % statt 15 %. Die Abklingzeit sinkt weiterhin um 4 Sek.",
+          "text": "Verringert die Manakosten von Machtwort: Schild um 60 % statt 15 %. Die Abklingzeit sinkt weiterhin um 4 Sek.",
+          "translated": false
+        },
+        {
+          "group": "priest",
+          "group_de": "Priester",
+          "spec": "Disziplin",
+          "type": "buff",
+          "spell": "Seele der Macht",
+          "source": "Wirkt jetzt auf den Priester und sein Ziel statt nur auf das Ziel. Der Effekt bleibt unverändert: 15 Sek. lang 20 % mehr Zauberschaden und Heilung.",
+          "text": "Wirkt jetzt auf den Priester und sein Ziel statt nur auf das Ziel. Der Effekt bleibt unverändert: 15 Sek. lang 20 % mehr Zauberschaden und Heilung.",
+          "translated": false
+        },
+        {
+          "group": "shaman",
+          "group_de": "Schamane",
+          "spec": "Wiederherst",
+          "type": "buff",
+          "spell": "Springflut",
+          "source": "Hat 8 Sek. Abklingzeit statt 12, erhält pro Tick 20 % deiner Zaubermacht statt 10 % und macht deine Kettenheilung, die direkt auf das Ziel gewirkt wird, um 50 % statt 25 % effektiver.",
+          "text": "Hat 8 Sek. Abklingzeit statt 12, erhält pro Tick 20 % deiner Zaubermacht statt 10 % und macht deine Kettenheilung, die direkt auf das Ziel gewirkt wird, um 50 % statt 25 % effektiver.",
+          "translated": false
+        },
+        {
+          "group": "shaman",
+          "group_de": "Schamane",
+          "spec": "Wiederherst",
+          "type": "buff",
+          "spell": "Läuterung",
+          "source": "Verringert jetzt je nach Rang auch die Zauberzeit von Welle der Heilung und Kettenheilung um 0,1, 0,2, 0,3, 0,4 und 0,5 Sek., während es die Zauberzeiten vorher nicht veränderte. Der Bonus auf deine Heilzauber bleibt unverändert: 2, 4, 6, 8 und 10 %.",
+          "text": "Verringert jetzt je nach Rang auch die Zauberzeit von Welle der Heilung und Kettenheilung um 0,1, 0,2, 0,3, 0,4 und 0,5 Sek., während es die Zauberzeiten vorher nicht veränderte. Der Bonus auf deine Heilzauber bleibt unverändert: 2, 4, 6, 8 und 10 %.",
+          "translated": false
+        },
+        {
+          "group": "shaman",
+          "group_de": "Schamane",
+          "spec": "Wiederherst",
+          "type": "buff",
+          "spell": "Gezeitenfokus",
+          "source": "Verringert die Manakosten deiner Heilzauber je nach Rang um 2, 4, 6, 8 und 10 % statt 1, 2, 3, 4 und 5 %. Der Effekt auf die Trefferchance bleibt unverändert.",
+          "text": "Verringert die Manakosten deiner Heilzauber je nach Rang um 2, 4, 6, 8 und 10 % statt 1, 2, 3, 4 und 5 %. Der Effekt auf die Trefferchance bleibt unverändert.",
+          "translated": false
+        },
+        {
+          "group": "shaman",
+          "group_de": "Schamane",
+          "spec": "Wiederherst",
+          "type": "buff",
+          "spell": "Totem der Manaflut",
+          "source": "Stellt alle 3 Sekunden etwa 25 % mehr Mana wieder her: 110 auf Rang 1 statt 88, 166 auf Rang 2 statt 133, 246 auf Rang 3 statt 197 und 363 auf Rang 4 statt 290.",
+          "text": "Stellt alle 3 Sekunden etwa 25 % mehr Mana wieder her: 110 auf Rang 1 statt 88, 166 auf Rang 2 statt 133, 246 auf Rang 3 statt 197 und 363 auf Rang 4 statt 290.",
+          "translated": false
+        }
+      ]
+    },
+    {
+      "id": "foreverchanges-hotfix-2026-12-15-2",
+      "title": "Hotfix, 15. Dezember 2026, Update 2",
+      "date": "2026-12-15",
+      "kind": "hotfix",
+      "summary": "Das von Blizzard für den 15. Dezember angekündigte Klassen-Tuning ist auf den US-Realms in den Spieldaten, auf den EU-Realms noch nicht: Heiliger Schock und Sühne heilen etwa doppelt so viel, Springflut hat 8 Sek. Abklingzeit (vorher 12), Läuterung verringert die Zauberzeit von Welle der Heilung und Kettenheilung um bis zu 0,5 Sek., Tödlicher Stoß verursacht 150 % Waffenschaden (vorher 100 %), und Aufspießender Stoß erzeugt 15 Wut, statt 15 zu kosten.",
+      "source_summary": "Das von Blizzard für den 15. Dezember angekündigte Klassen-Tuning ist auf den US-Realms in den Spieldaten, auf den EU-Realms noch nicht: Heiliger Schock und Sühne heilen etwa doppelt so viel, Springflut hat 8 Sek. Abklingzeit (vorher 12), Läuterung verringert die Zauberzeit von Welle der Heilung und Kettenheilung um bis zu 0,5 Sek., Tödlicher Stoß verursacht 150 % Waffenschaden (vorher 100 %), und Aufspießender Stoß erzeugt 15 Wut, statt 15 zu kosten.",
+      "translated": false,
+      "engine": null,
+      "link": "https://foreverchanges.pro/de/patch-notes#hotfix-2026-12-15",
+      "changes": [
+        {
+          "group": "warrior",
+          "group_de": "Krieger",
+          "spec": "Waffen",
+          "type": "buff",
+          "spell": "Tödlicher Stoß",
+          "source": "Verursacht 150 % Waffenschaden statt 100 %, plus wie bisher 85, 110, 135 und 160 je nach Rang.",
+          "text": "Verursacht 150 % Waffenschaden statt 100 %, plus wie bisher 85, 110, 135 und 160 je nach Rang.",
+          "translated": false
+        },
+        {
+          "group": "warrior",
+          "group_de": "Krieger",
+          "spec": "Waffen",
+          "type": "buff",
+          "spell": "Aufspießender Stoß",
+          "source": "Erzeugt 15 Wut, statt 15 zu kosten, und hat 15 Sek. Abklingzeit statt 20. Die zusätzlichen 75 % Waffenschaden gegen Riesen, Drachkin und berittene Ziele gelten jetzt auch für Ziele mit einem aktiven Absorptionseffekt gegen körperlichen Schaden.",
+          "text": "Erzeugt 15 Wut, statt 15 zu kosten, und hat 15 Sek. Abklingzeit statt 20. Die zusätzlichen 75 % Waffenschaden gegen Riesen, Drachkin und berittene Ziele gelten jetzt auch für Ziele mit einem aktiven Absorptionseffekt gegen körperlichen Schaden.",
+          "translated": false
+        },
+        {
+          "group": "warrior",
+          "group_de": "Krieger",
+          "spec": "Furor",
+          "type": "buff",
+          "spell": "Wutanfall",
+          "source": "Hat jetzt eine Chance von 100 %, nach einem kritischen Treffer gegen dich auszulösen, statt 30 % bei jedem schädlichen Angriff. Blizzard hat dafür je nach Rang 5, 10, 15, 20 und 25 % mehr körperlichen Schaden angekündigt; der Tooltip in den Spieldaten zeigt vorerst 0 %. Nach jedem anderen schädlichen Angriff hat es weiterhin eine Chance von 30 %, 2, 4, 6, 8 und 10 % zu gewähren.",
+          "text": "Hat jetzt eine Chance von 100 %, nach einem kritischen Treffer gegen dich auszulösen, statt 30 % bei jedem schädlichen Angriff. Blizzard hat dafür je nach Rang 5, 10, 15, 20 und 25 % mehr körperlichen Schaden angekündigt; der Tooltip in den Spieldaten zeigt vorerst 0 %. Nach jedem anderen schädlichen Angriff hat es weiterhin eine Chance von 30 %, 2, 4, 6, 8 und 10 % zu gewähren.",
+          "translated": false
+        },
+        {
+          "group": "warrior",
+          "group_de": "Krieger",
+          "spec": "Schutz",
+          "type": "buff",
+          "spell": "Eiserner Wille",
+          "source": "Hat 3 Ränge statt 5 bei gleichem Gesamtwert: Betäubungs- und Furchteffekte auf dir halten je nach Rang 5, 10 und 15 % kürzer statt 3, 6, 9, 12 und 15 %.",
+          "text": "Hat 3 Ränge statt 5 bei gleichem Gesamtwert: Betäubungs- und Furchteffekte auf dir halten je nach Rang 5, 10 und 15 % kürzer statt 3, 6, 9, 12 und 15 %.",
+          "translated": false
+        },
+        {
+          "group": "paladin",
+          "group_de": "Paladin",
+          "spec": "Heilig",
+          "type": "buff",
+          "spell": "Heiliger Schock",
+          "source": "Heilt einen Verbündeten um etwa doppelt so viel: 264 bis 284 auf Rang 1 statt 132 bis 142, 360 bis 388 auf Rang 2 statt 180 bis 194, 531 bis 573 auf Rang 3 statt 266 bis 286 und 738 bis 798 auf Rang 4 statt 369 bis 399. Der Schaden bleibt unverändert.",
+          "text": "Heilt einen Verbündeten um etwa doppelt so viel: 264 bis 284 auf Rang 1 statt 132 bis 142, 360 bis 388 auf Rang 2 statt 180 bis 194, 531 bis 573 auf Rang 3 statt 266 bis 286 und 738 bis 798 auf Rang 4 statt 369 bis 399. Der Schaden bleibt unverändert.",
+          "translated": false
+        },
+        {
+          "group": "paladin",
+          "group_de": "Paladin",
+          "spec": "Heilig",
+          "type": "buff",
+          "spell": "Eid des Lichts",
+          "source": "Kostet kein Mana statt 8 % des Grundmanas und fügt auf Stufe 60 Heiliger Schock bis zu 600 statt 345 und Lichtblitz bis zu 350 statt 175 hinzu.",
+          "text": "Kostet kein Mana statt 8 % des Grundmanas und fügt auf Stufe 60 Heiliger Schock bis zu 600 statt 345 und Lichtblitz bis zu 350 statt 175 hinzu.",
+          "translated": false
+        },
+        {
+          "group": "paladin",
+          "group_de": "Paladin",
+          "spec": "Heilig",
+          "type": "buff",
+          "spell": "Illumination",
+          "source": "Erstattet nach einer kritischen Heilung von Lichtblitz, Heiliges Licht, Lichtwacht oder Heiliger Schock 70 % der Grundmanakosten des Zaubers statt 50 %. Die Chance bleibt unverändert: je nach Rang 20, 40, 60, 80 und 100 %.",
+          "text": "Erstattet nach einer kritischen Heilung von Lichtblitz, Heiliges Licht, Lichtwacht oder Heiliger Schock 70 % der Grundmanakosten des Zaubers statt 50 %. Die Chance bleibt unverändert: je nach Rang 20, 40, 60, 80 und 100 %.",
+          "translated": false
+        },
+        {
+          "group": "paladin",
+          "group_de": "Paladin",
+          "spec": "Heilig",
+          "type": "buff",
+          "spell": "Lichtinfusion",
+          "source": "Beschleunigt jetzt 15 Sek. lang dein Heiliges Licht statt nur des nächsten, das du innerhalb von 15 Sek. wirkst. Die Verringerung der Zauberzeit bleibt unverändert: 0,5 Sek. auf Rang 1 und 1 Sek. auf Rang 2.",
+          "text": "Beschleunigt jetzt 15 Sek. lang dein Heiliges Licht statt nur des nächsten, das du innerhalb von 15 Sek. wirkst. Die Verringerung der Zauberzeit bleibt unverändert: 0,5 Sek. auf Rang 1 und 1 Sek. auf Rang 2.",
+          "translated": false
+        },
+        {
+          "group": "paladin",
+          "group_de": "Paladin",
+          "spec": "Heilig",
+          "type": "buff",
+          "spell": "Lichtwacht",
+          "source": "Kostet etwa 20 % weniger Mana: 585 auf Rang 1 statt 730, 800 auf Rang 2 statt 1000 und 1070 auf Rang 3 statt 1340.",
+          "text": "Kostet etwa 20 % weniger Mana: 585 auf Rang 1 statt 730, 800 auf Rang 2 statt 1000 und 1070 auf Rang 3 statt 1340.",
+          "translated": false
+        },
+        {
+          "group": "priest",
+          "group_de": "Priester",
+          "spec": "Disziplin",
+          "type": "buff",
+          "spell": "Sühne",
+          "source": "Heilt einen Verbündeten jedes Mal um etwa doppelt so viel: 260 auf Rang 1 statt 134, 409 auf Rang 2 statt 209, 547 auf Rang 3 statt 279 und 850 auf Rang 4 statt 425. Der Schaden bleibt unverändert.",
+          "text": "Heilt einen Verbündeten jedes Mal um etwa doppelt so viel: 260 auf Rang 1 statt 134, 409 auf Rang 2 statt 209, 547 auf Rang 3 statt 279 und 850 auf Rang 4 statt 425. Der Schaden bleibt unverändert.",
+          "translated": false
+        },
+        {
+          "group": "priest",
+          "group_de": "Priester",
+          "spec": "Disziplin",
+          "type": "buff",
+          "spell": "Seelenwehr",
+          "source": "Verringert die Manakosten von Machtwort: Schild um 60 % statt 15 %. Die Abklingzeit sinkt weiterhin um 4 Sek.",
+          "text": "Verringert die Manakosten von Machtwort: Schild um 60 % statt 15 %. Die Abklingzeit sinkt weiterhin um 4 Sek.",
+          "translated": false
+        },
+        {
+          "group": "priest",
+          "group_de": "Priester",
+          "spec": "Disziplin",
+          "type": "buff",
+          "spell": "Seele der Macht",
+          "source": "Wirkt jetzt auf den Priester und sein Ziel statt nur auf das Ziel. Der Effekt bleibt unverändert: 15 Sek. lang 20 % mehr Zauberschaden und Heilung.",
+          "text": "Wirkt jetzt auf den Priester und sein Ziel statt nur auf das Ziel. Der Effekt bleibt unverändert: 15 Sek. lang 20 % mehr Zauberschaden und Heilung.",
+          "translated": false
+        },
+        {
+          "group": "shaman",
+          "group_de": "Schamane",
+          "spec": "Wiederherst",
+          "type": "buff",
+          "spell": "Springflut",
+          "source": "Hat 8 Sek. Abklingzeit statt 12, erhält pro Tick 20 % deiner Zaubermacht statt 10 % und macht deine Kettenheilung, die direkt auf das Ziel gewirkt wird, um 50 % statt 25 % effektiver.",
+          "text": "Hat 8 Sek. Abklingzeit statt 12, erhält pro Tick 20 % deiner Zaubermacht statt 10 % und macht deine Kettenheilung, die direkt auf das Ziel gewirkt wird, um 50 % statt 25 % effektiver.",
+          "translated": false
+        },
+        {
+          "group": "shaman",
+          "group_de": "Schamane",
+          "spec": "Wiederherst",
+          "type": "buff",
+          "spell": "Läuterung",
+          "source": "Verringert jetzt je nach Rang auch die Zauberzeit von Welle der Heilung und Kettenheilung um 0,1, 0,2, 0,3, 0,4 und 0,5 Sek., während es die Zauberzeiten vorher nicht veränderte. Der Bonus auf deine Heilzauber bleibt unverändert: 2, 4, 6, 8 und 10 %.",
+          "text": "Verringert jetzt je nach Rang auch die Zauberzeit von Welle der Heilung und Kettenheilung um 0,1, 0,2, 0,3, 0,4 und 0,5 Sek., während es die Zauberzeiten vorher nicht veränderte. Der Bonus auf deine Heilzauber bleibt unverändert: 2, 4, 6, 8 und 10 %.",
+          "translated": false
+        },
+        {
+          "group": "shaman",
+          "group_de": "Schamane",
+          "spec": "Wiederherst",
+          "type": "buff",
+          "spell": "Gezeitenfokus",
+          "source": "Verringert die Manakosten deiner Heilzauber je nach Rang um 2, 4, 6, 8 und 10 % statt 1, 2, 3, 4 und 5 %. Der Effekt auf die Trefferchance bleibt unverändert.",
+          "text": "Verringert die Manakosten deiner Heilzauber je nach Rang um 2, 4, 6, 8 und 10 % statt 1, 2, 3, 4 und 5 %. Der Effekt auf die Trefferchance bleibt unverändert.",
+          "translated": false
+        },
+        {
+          "group": "shaman",
+          "group_de": "Schamane",
+          "spec": "Wiederherst",
+          "type": "buff",
+          "spell": "Totem der Manaflut",
+          "source": "Stellt alle 3 Sekunden etwa 25 % mehr Mana wieder her: 110 auf Rang 1 statt 88, 166 auf Rang 2 statt 133, 246 auf Rang 3 statt 197 und 363 auf Rang 4 statt 290.",
+          "text": "Stellt alle 3 Sekunden etwa 25 % mehr Mana wieder her: 110 auf Rang 1 statt 88, 166 auf Rang 2 statt 133, 246 auf Rang 3 statt 197 und 363 auf Rang 4 statt 290.",
+          "translated": false
+        }
+      ]
+    },
+    {
+      "id": "foreverchanges-hotfix-2026-12-15",
+      "title": "Hotfix, 15. Dezember 2026",
+      "date": "2026-12-15",
+      "kind": "hotfix",
+      "summary": "Hotfixes für den Client vom 14. Dezember, zuerst am 15. Dezember zwischen 14:50 und 14:59 Uhr UTC in den Caches gesehen, die die US-Realms senden. Die Caches der EU-Realms hatten sie um 21:44 Uhr UTC noch nicht. Blizzard hat die Notizen dazu um 21:50 Uhr UTC veröffentlicht. Sie stärken Paladine, Priester, Schamanen und Krieger, mit Heiliger Schock und Sühne, die etwa doppelt so viel heilen, Springflut mit 8 Sek. Abklingzeit (vorher 12) und Tödlicher Stoß mit 150 % Waffenschaden (vorher 100 %). Gegner außer Bossen in den Tiefengrabhügeln und auf dem Hyjalgipfel haben 15 % weniger Gesundheit, und 12 Fähigkeiten von Schlachtzugsbossen verursachen weniger Schaden, von Nova der Leidenschaft mit halbem Schaden bis Flammennova mit 9 % weniger.",
+      "source_summary": "Hotfixes für den Client vom 14. Dezember, zuerst am 15. Dezember zwischen 14:50 und 14:59 Uhr UTC in den Caches gesehen, die die US-Realms senden. Die Caches der EU-Realms hatten sie um 21:44 Uhr UTC noch nicht. Blizzard hat die Notizen dazu um 21:50 Uhr UTC veröffentlicht. Sie stärken Paladine, Priester, Schamanen und Krieger, mit Heiliger Schock und Sühne, die etwa doppelt so viel heilen, Springflut mit 8 Sek. Abklingzeit (vorher 12) und Tödlicher Stoß mit 150 % Waffenschaden (vorher 100 %). Gegner außer Bossen in den Tiefengrabhügeln und auf dem Hyjalgipfel haben 15 % weniger Gesundheit, und 12 Fähigkeiten von Schlachtzugsbossen verursachen weniger Schaden, von Nova der Leidenschaft mit halbem Schaden bis Flammennova mit 9 % weniger.",
+      "translated": false,
+      "engine": null,
+      "link": "https://foreverchanges.pro/de/patch-notes#hotfix-2026-12-15",
+      "changes": [
+        {
+          "group": "warrior",
+          "group_de": "Krieger",
+          "spec": "Waffen",
+          "type": "buff",
+          "spell": "Tödlicher Stoß",
+          "source": "Verursacht 150 % Waffenschaden statt 100 %, plus wie bisher 85, 110, 135 und 160 je nach Rang.",
+          "text": "Verursacht 150 % Waffenschaden statt 100 %, plus wie bisher 85, 110, 135 und 160 je nach Rang.",
+          "translated": false
+        },
+        {
+          "group": "warrior",
+          "group_de": "Krieger",
+          "spec": "Waffen",
+          "type": "buff",
+          "spell": "Aufspießender Stoß",
+          "source": "Erzeugt 15 Wut, statt 15 zu kosten, und hat 15 Sek. Abklingzeit statt 20. Die zusätzlichen 75 % Waffenschaden gegen Riesen, Drachkin und berittene Ziele gelten jetzt auch für Ziele mit einem aktiven Absorptionseffekt gegen körperlichen Schaden.",
+          "text": "Erzeugt 15 Wut, statt 15 zu kosten, und hat 15 Sek. Abklingzeit statt 20. Die zusätzlichen 75 % Waffenschaden gegen Riesen, Drachkin und berittene Ziele gelten jetzt auch für Ziele mit einem aktiven Absorptionseffekt gegen körperlichen Schaden.",
+          "translated": false
+        },
+        {
+          "group": "warrior",
+          "group_de": "Krieger",
+          "spec": "Furor",
+          "type": "buff",
+          "spell": "Wutanfall",
+          "source": "Hat jetzt eine Chance von 100 %, nach einem kritischen Treffer gegen dich auszulösen, statt 30 % bei jedem schädlichen Angriff. Blizzard hat dafür je nach Rang 5, 10, 15, 20 und 25 % mehr körperlichen Schaden angekündigt; der Tooltip in den Spieldaten zeigt vorerst 0 %. Nach jedem anderen schädlichen Angriff hat es weiterhin eine Chance von 30 %, 2, 4, 6, 8 und 10 % zu gewähren.",
+          "text": "Hat jetzt eine Chance von 100 %, nach einem kritischen Treffer gegen dich auszulösen, statt 30 % bei jedem schädlichen Angriff. Blizzard hat dafür je nach Rang 5, 10, 15, 20 und 25 % mehr körperlichen Schaden angekündigt; der Tooltip in den Spieldaten zeigt vorerst 0 %. Nach jedem anderen schädlichen Angriff hat es weiterhin eine Chance von 30 %, 2, 4, 6, 8 und 10 % zu gewähren.",
+          "translated": false
+        },
+        {
+          "group": "warrior",
+          "group_de": "Krieger",
+          "spec": "Schutz",
+          "type": "buff",
+          "spell": "Eiserner Wille",
+          "source": "Hat 3 Ränge statt 5 bei gleichem Gesamtwert: Betäubungs- und Furchteffekte auf dir halten je nach Rang 5, 10 und 15 % kürzer statt 3, 6, 9, 12 und 15 %.",
+          "text": "Hat 3 Ränge statt 5 bei gleichem Gesamtwert: Betäubungs- und Furchteffekte auf dir halten je nach Rang 5, 10 und 15 % kürzer statt 3, 6, 9, 12 und 15 %.",
+          "translated": false
+        },
+        {
+          "group": "paladin",
+          "group_de": "Paladin",
+          "spec": "Heilig",
+          "type": "buff",
+          "spell": "Heiliger Schock",
+          "source": "Heilt einen Verbündeten um etwa doppelt so viel: 264 bis 284 auf Rang 1 statt 132 bis 142, 360 bis 388 auf Rang 2 statt 180 bis 194, 531 bis 573 auf Rang 3 statt 266 bis 286 und 738 bis 798 auf Rang 4 statt 369 bis 399. Der Schaden bleibt unverändert.",
+          "text": "Heilt einen Verbündeten um etwa doppelt so viel: 264 bis 284 auf Rang 1 statt 132 bis 142, 360 bis 388 auf Rang 2 statt 180 bis 194, 531 bis 573 auf Rang 3 statt 266 bis 286 und 738 bis 798 auf Rang 4 statt 369 bis 399. Der Schaden bleibt unverändert.",
+          "translated": false
+        },
+        {
+          "group": "paladin",
+          "group_de": "Paladin",
+          "spec": "Heilig",
+          "type": "buff",
+          "spell": "Eid des Lichts",
+          "source": "Kostet kein Mana statt 8 % des Grundmanas und fügt auf Stufe 60 Heiliger Schock bis zu 600 statt 345 und Lichtblitz bis zu 350 statt 175 hinzu.",
+          "text": "Kostet kein Mana statt 8 % des Grundmanas und fügt auf Stufe 60 Heiliger Schock bis zu 600 statt 345 und Lichtblitz bis zu 350 statt 175 hinzu.",
+          "translated": false
+        },
+        {
+          "group": "paladin",
+          "group_de": "Paladin",
+          "spec": "Heilig",
+          "type": "buff",
+          "spell": "Illumination",
+          "source": "Erstattet nach einer kritischen Heilung von Lichtblitz, Heiliges Licht, Lichtwacht oder Heiliger Schock 70 % der Grundmanakosten des Zaubers statt 50 %. Die Chance bleibt unverändert: je nach Rang 20, 40, 60, 80 und 100 %.",
+          "text": "Erstattet nach einer kritischen Heilung von Lichtblitz, Heiliges Licht, Lichtwacht oder Heiliger Schock 70 % der Grundmanakosten des Zaubers statt 50 %. Die Chance bleibt unverändert: je nach Rang 20, 40, 60, 80 und 100 %.",
+          "translated": false
+        },
+        {
+          "group": "paladin",
+          "group_de": "Paladin",
+          "spec": "Heilig",
+          "type": "buff",
+          "spell": "Lichtinfusion",
+          "source": "Beschleunigt jetzt 15 Sek. lang dein Heiliges Licht statt nur des nächsten, das du innerhalb von 15 Sek. wirkst. Die Verringerung der Zauberzeit bleibt unverändert: 0,5 Sek. auf Rang 1 und 1 Sek. auf Rang 2.",
+          "text": "Beschleunigt jetzt 15 Sek. lang dein Heiliges Licht statt nur des nächsten, das du innerhalb von 15 Sek. wirkst. Die Verringerung der Zauberzeit bleibt unverändert: 0,5 Sek. auf Rang 1 und 1 Sek. auf Rang 2.",
+          "translated": false
+        },
+        {
+          "group": "paladin",
+          "group_de": "Paladin",
+          "spec": "Heilig",
+          "type": "buff",
+          "spell": "Lichtwacht",
+          "source": "Kostet etwa 20 % weniger Mana: 585 auf Rang 1 statt 730, 800 auf Rang 2 statt 1000 und 1070 auf Rang 3 statt 1340.",
+          "text": "Kostet etwa 20 % weniger Mana: 585 auf Rang 1 statt 730, 800 auf Rang 2 statt 1000 und 1070 auf Rang 3 statt 1340.",
+          "translated": false
+        },
+        {
+          "group": "priest",
+          "group_de": "Priester",
+          "spec": "Disziplin",
+          "type": "buff",
+          "spell": "Sühne",
+          "source": "Heilt einen Verbündeten jedes Mal um etwa doppelt so viel: 260 auf Rang 1 statt 134, 409 auf Rang 2 statt 209, 547 auf Rang 3 statt 279 und 850 auf Rang 4 statt 425. Der Schaden bleibt unverändert.",
+          "text": "Heilt einen Verbündeten jedes Mal um etwa doppelt so viel: 260 auf Rang 1 statt 134, 409 auf Rang 2 statt 209, 547 auf Rang 3 statt 279 und 850 auf Rang 4 statt 425. Der Schaden bleibt unverändert.",
+          "translated": false
+        },
+        {
+          "group": "priest",
+          "group_de": "Priester",
+          "spec": "Disziplin",
+          "type": "buff",
+          "spell": "Seelenwehr",
+          "source": "Verringert die Manakosten von Machtwort: Schild um 60 % statt 15 %. Die Abklingzeit sinkt weiterhin um 4 Sek.",
+          "text": "Verringert die Manakosten von Machtwort: Schild um 60 % statt 15 %. Die Abklingzeit sinkt weiterhin um 4 Sek.",
+          "translated": false
+        },
+        {
+          "group": "priest",
+          "group_de": "Priester",
+          "spec": "Disziplin",
+          "type": "buff",
+          "spell": "Seele der Macht",
+          "source": "Wirkt jetzt auf den Priester und sein Ziel statt nur auf das Ziel. Der Effekt bleibt unverändert: 15 Sek. lang 20 % mehr Zauberschaden und Heilung.",
+          "text": "Wirkt jetzt auf den Priester und sein Ziel statt nur auf das Ziel. Der Effekt bleibt unverändert: 15 Sek. lang 20 % mehr Zauberschaden und Heilung.",
+          "translated": false
+        },
+        {
+          "group": "shaman",
+          "group_de": "Schamane",
+          "spec": "Wiederherst",
+          "type": "buff",
+          "spell": "Springflut",
+          "source": "Hat 8 Sek. Abklingzeit statt 12, erhält pro Tick 20 % deiner Zaubermacht statt 10 % und macht deine Kettenheilung, die direkt auf das Ziel gewirkt wird, um 50 % statt 25 % effektiver.",
+          "text": "Hat 8 Sek. Abklingzeit statt 12, erhält pro Tick 20 % deiner Zaubermacht statt 10 % und macht deine Kettenheilung, die direkt auf das Ziel gewirkt wird, um 50 % statt 25 % effektiver.",
+          "translated": false
+        },
+        {
+          "group": "shaman",
+          "group_de": "Schamane",
+          "spec": "Wiederherst",
+          "type": "buff",
+          "spell": "Läuterung",
+          "source": "Verringert jetzt je nach Rang auch die Zauberzeit von Welle der Heilung und Kettenheilung um 0,1, 0,2, 0,3, 0,4 und 0,5 Sek., während es die Zauberzeiten vorher nicht veränderte. Der Bonus auf deine Heilzauber bleibt unverändert: 2, 4, 6, 8 und 10 %.",
+          "text": "Verringert jetzt je nach Rang auch die Zauberzeit von Welle der Heilung und Kettenheilung um 0,1, 0,2, 0,3, 0,4 und 0,5 Sek., während es die Zauberzeiten vorher nicht veränderte. Der Bonus auf deine Heilzauber bleibt unverändert: 2, 4, 6, 8 und 10 %.",
+          "translated": false
+        },
+        {
+          "group": "shaman",
+          "group_de": "Schamane",
+          "spec": "Wiederherst",
+          "type": "buff",
+          "spell": "Gezeitenfokus",
+          "source": "Verringert die Manakosten deiner Heilzauber je nach Rang um 2, 4, 6, 8 und 10 % statt 1, 2, 3, 4 und 5 %. Der Effekt auf die Trefferchance bleibt unverändert.",
+          "text": "Verringert die Manakosten deiner Heilzauber je nach Rang um 2, 4, 6, 8 und 10 % statt 1, 2, 3, 4 und 5 %. Der Effekt auf die Trefferchance bleibt unverändert.",
+          "translated": false
+        },
+        {
+          "group": "shaman",
+          "group_de": "Schamane",
+          "spec": "Wiederherst",
+          "type": "buff",
+          "spell": "Totem der Manaflut",
+          "source": "Stellt alle 3 Sekunden etwa 25 % mehr Mana wieder her: 110 auf Rang 1 statt 88, 166 auf Rang 2 statt 133, 246 auf Rang 3 statt 197 und 363 auf Rang 4 statt 290.",
+          "text": "Stellt alle 3 Sekunden etwa 25 % mehr Mana wieder her: 110 auf Rang 1 statt 88, 166 auf Rang 2 statt 133, 246 auf Rang 3 statt 197 und 363 auf Rang 4 statt 290.",
+          "translated": false
+        }
+      ]
+    },
+    {
+      "id": "foreverchanges-ptr-1.60.2.71347",
+      "title": "PTR: Build 1.60.2.71347, 15. Dezember 2026",
+      "date": "2026-12-15",
+      "kind": "build",
+      "summary": "Der erste 1.60.2-Client des PTR, aus seinen Dateien gelesen: Blizzard hat keine Notizen dazu veröffentlicht. Rüstung zerreißen und Rüstung schwächen wirken jetzt denselben Effekt, Zerrissene Rüstung. Der Client enthält außerdem Hardcore-Erfolge, ein Hardcore-Vermächtnis, freiberufliches Handwerk für Self-Found, acht Titel und einen Streamer Mode, die der Live-Client nicht hat. Die Klassen-Hotfixes der Live-Realms vom 15. Dezember hat er nicht: Die Talente von Paladin, Priester, Schamane und Krieger lesen sich dort wie auf Live vor diesem Tag.",
+      "source_summary": "Der erste 1.60.2-Client des PTR, aus seinen Dateien gelesen: Blizzard hat keine Notizen dazu veröffentlicht. Rüstung zerreißen und Rüstung schwächen wirken jetzt denselben Effekt, Zerrissene Rüstung. Der Client enthält außerdem Hardcore-Erfolge, ein Hardcore-Vermächtnis, freiberufliches Handwerk für Self-Found, acht Titel und einen Streamer Mode, die der Live-Client nicht hat. Die Klassen-Hotfixes der Live-Realms vom 15. Dezember hat er nicht: Die Talente von Paladin, Priester, Schamane und Krieger lesen sich dort wie auf Live vor diesem Tag.",
+      "translated": false,
+      "engine": null,
+      "link": "https://foreverchanges.pro/de/patch-notes#ptr-1.60.2.71347",
+      "changes": [
+        {
+          "group": "warrior",
+          "group_de": "Krieger",
+          "spec": "Schutz",
+          "type": "change",
+          "spell": "Rüstung zerreißen",
+          "source": "Wirkt jetzt einen Effekt namens Zerrissene Rüstung, den auch Rüstung schwächen des Schurken setzt, statt eines eigenen Effekts. Die Werte sind gleich geblieben: 90, 180, 270, 360 und 450 Rüstung pro Anwendung je nach Rang, bis zu 5 Anwendungen, 30 Sek. lang.",
+          "text": "Wirkt jetzt einen Effekt namens Zerrissene Rüstung, den auch Rüstung schwächen des Schurken setzt, statt eines eigenen Effekts. Die Werte sind gleich geblieben: 90, 180, 270, 360 und 450 Rüstung pro Anwendung je nach Rang, bis zu 5 Anwendungen, 30 Sek. lang.",
+          "translated": false
+        },
+        {
+          "group": "rogue",
+          "group_de": "Schurke",
+          "spec": "Meucheln",
+          "type": "change",
+          "spell": "Rüstung schwächen",
+          "source": "Legt jetzt die Zahl der Anwendungen von Zerrissene Rüstung auf dem Ziel fest, 1 pro Combopunkt bis zu 5, statt die Rüstung mit einem eigenen Effekt zu verringern. Zerrissene Rüstung ist der Effekt, den auch Rüstung zerreißen des Kriegers wirkt. Die entfernte Rüstung ist auf jedem Rang gleich geblieben: 450 bis 2250 auf Rang 5, 30 Sek. lang.",
+          "text": "Legt jetzt die Zahl der Anwendungen von Zerrissene Rüstung auf dem Ziel fest, 1 pro Combopunkt bis zu 5, statt die Rüstung mit einem eigenen Effekt zu verringern. Zerrissene Rüstung ist der Effekt, den auch Rüstung zerreißen des Kriegers wirkt. Die entfernte Rüstung ist auf jedem Rang gleich geblieben: 450 bis 2250 auf Rang 5, 30 Sek. lang.",
+          "translated": false
+        }
+      ]
+    },
     {
       "id": "foreverchanges-hotfix-2026-12-14",
       "title": "Hotfix, 14. Dezember 2026",
@@ -172,7 +724,7 @@
       "source_summary": "Blizzards Beitrag zum Klassen-Tuning vom 4. Dezember, 19:36 Uhr UTC: Hotfixes am 4. Dezember und am Montag, dem 7. Dezember, bringen die Klassen, die am weitesten von den anderen entfernt sind, näher an sie heran. Die Änderungen am Jäger waren am 4. Dezember um 18:57 Uhr UTC in den Spieldaten, die an Druide, Paladin, Priester, Schurke und Schamane am 5. Dezember bis 05:17 Uhr UTC. Außerdem wurden neun Tier-1-Setboni neu gestaltet, in Raidbots’ Kopie der Hotfixes der Realms von 01:13 Uhr UTC.",
       "translated": false,
       "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes#hotfix-2026-12-04",
+      "link": "https://foreverchanges.pro/de/patch-notes/page/2#hotfix-2026-12-04",
       "changes": []
     },
     {
@@ -304,7 +856,7 @@
       "source_summary": "Der Client vom 20. November, aus seinen Dateien gelesen: Blizzard hat keine Patchnotes dazu veröffentlicht. Er schreibt die Server-Hotfixes bis zum 17. November in den Client selbst, und kein Talent, Klassenzauber, Volksbonus oder Gegenstand liest sich anders.",
       "translated": false,
       "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes/page/2#1.60.1.71037",
+      "link": "https://foreverchanges.pro/de/patch-notes/page/3#1.60.1.71037",
       "changes": []
     },
     {
@@ -390,31 +942,7 @@
       "engine": null,
       "link": "https://foreverchanges.pro/de/patch-notes/page/3#hotfix-2026-11-13",
       "changes": []
-    },
-    {
-      "id": "foreverchanges-1.60.1.70938",
-      "title": "Build 1.60.1.70938, 13. November 2026",
-      "date": "2026-11-13",
-      "kind": "build",
-      "summary": "Der Client vom 13. November, aus seinen Dateien gelesen: Blizzard hat keine Notizen dazu veröffentlicht. Er schreibt die Hotfixes des Servers vom 10. und 11. November in den Client selbst, und kein Talent, Klassenzauber, Volksfähigkeit oder Gegenstand liest sich anders. Eine Zahl unterscheidet sich zwischen Client und Server: der Heilungsbonus von Wildwuchs.",
-      "source_summary": "Der Client vom 13. November, aus seinen Dateien gelesen: Blizzard hat keine Notizen dazu veröffentlicht. Er schreibt die Hotfixes des Servers vom 10. und 11. November in den Client selbst, und kein Talent, Klassenzauber, Volksfähigkeit oder Gegenstand liest sich anders. Eine Zahl unterscheidet sich zwischen Client und Server: der Heilungsbonus von Wildwuchs.",
-      "translated": false,
-      "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes/page/3#1.60.1.70938",
-      "changes": []
-    },
-    {
-      "id": "foreverchanges-hotfix-2026-11-12",
-      "title": "Hotfix, 12. November 2026",
-      "date": "2026-11-12",
-      "kind": "hotfix",
-      "summary": "Die Schamanen-Änderungen aus Blizzards Patchnotes vom 10. November kamen verspätet. Laut Blizzard sind sie seit dem 12. November um 18:45 UTC in allen Regionen live.",
-      "source_summary": "Die Schamanen-Änderungen aus Blizzards Patchnotes vom 10. November kamen verspätet. Laut Blizzard sind sie seit dem 12. November um 18:45 UTC in allen Regionen live.",
-      "translated": false,
-      "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes/page/3#hotfix-2026-11-12",
-      "changes": []
     }
   ],
-  "fetched_at": "2026-12-15T12:38:23+00:00"
+  "fetched_at": "2026-12-16T06:31:23+00:00"
 }
