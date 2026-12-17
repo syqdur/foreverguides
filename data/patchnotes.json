@@ -4,12 +4,35 @@
   "last_build": "Wed, 16 Dec 2026 12:00:00 GMT",
   "items": [
     {
+      "id": "foreverchanges-hotfix-2026-12-16-2",
+      "title": "Hotfix, 16. Dezember 2026, Update 2",
+      "date": "2026-12-17",
+      "kind": "hotfix",
+      "summary": "Blizzard hat die Notizen zu den Hotfixes vom 16. Dezember veröffentlicht: Fast alle Bosse in den Tiefengrabhügeln und auf dem Hyjalgipfel haben deutlich weniger Gesundheit und verursachen weniger Schaden, der Wildniskönig hat 60 % weniger Gesundheit, Onyxia hat 33 % weniger Gesundheit, und andere Gegner in beiden Schlachtzügen haben 15 % weniger Gesundheit und verursachen 10 % weniger Nahkampfschaden. Hyjal Bears und Deadwood Furbolgs lassen jetzt auch Hyjalbeeren fallen, und die Quest „In Dreams“ funktioniert zuverlässiger.",
+      "source_summary": "Blizzard hat die Notizen zu den Hotfixes vom 16. Dezember veröffentlicht: Fast alle Bosse in den Tiefengrabhügeln und auf dem Hyjalgipfel haben deutlich weniger Gesundheit und verursachen weniger Schaden, der Wildniskönig hat 60 % weniger Gesundheit, Onyxia hat 33 % weniger Gesundheit, und andere Gegner in beiden Schlachtzügen haben 15 % weniger Gesundheit und verursachen 10 % weniger Nahkampfschaden. Hyjal Bears und Deadwood Furbolgs lassen jetzt auch Hyjalbeeren fallen, und die Quest „In Dreams“ funktioniert zuverlässiger.",
+      "translated": false,
+      "engine": null,
+      "link": "https://foreverchanges.pro/de/patch-notes#hotfix-2026-12-16",
+      "changes": [
+        {
+          "group": "warrior",
+          "group_de": "Krieger",
+          "spec": "Furor",
+          "type": "buff",
+          "spell": "Wutanfall",
+          "source": "Nach einem kritischen Treffer gegen dich stehen im Tooltip jetzt je nach Rang 5, 10, 15, 20 und 25 % mehr körperlicher Schaden statt 0 % auf jedem Rang. Der Rest ist unverändert: eine Chance von 100 % nach einem kritischen Treffer, eine Chance von 30 % auf 2, 4, 6, 8 und 10 % nach jedem schädlichen Angriff, und 12 Sek.",
+          "text": "Nach einem kritischen Treffer gegen dich stehen im Tooltip jetzt je nach Rang 5, 10, 15, 20 und 25 % mehr körperlicher Schaden statt 0 % auf jedem Rang. Der Rest ist unverändert: eine Chance von 100 % nach einem kritischen Treffer, eine Chance von 30 % auf 2, 4, 6, 8 und 10 % nach jedem schädlichen Angriff, und 12 Sek.",
+          "translated": false
+        }
+      ]
+    },
+    {
       "id": "foreverchanges-hotfix-2026-12-16",
       "title": "Hotfix, 16. Dezember 2026",
       "date": "2026-12-16",
       "kind": "hotfix",
-      "summary": "Hotfixes zum Client vom 14. Dezember, zuerst am 16. Dezember in den Caches gesehen, die die EU-, US- und taiwanischen Realms senden. Blizzard hat dazu keine Notizen veröffentlicht. Der erste, um 03:39 Uhr UTC, macht Hyjalbeeren billiger: 4 Silber bei Händlern (vorher 7 Silber 50 Kupfer), und sie bringen beim Verkauf 1 Silber (vorher 1 Silber 50 Kupfer). Süßtatzenmarmelade braucht 3 davon. Der zweite, um 17:49 Uhr UTC, ändert das Kriegertalent Wutanfall: Dort stehen jetzt je nach Rang 5, 10, 15, 20 und 25 % mehr körperlicher Schaden nach einem kritischen Treffer gegen dich (vorher 0 % auf jedem Rang), die Werte, die Blizzard am 15. Dezember genannt hat.",
-      "source_summary": "Hotfixes zum Client vom 14. Dezember, zuerst am 16. Dezember in den Caches gesehen, die die EU-, US- und taiwanischen Realms senden. Blizzard hat dazu keine Notizen veröffentlicht. Der erste, um 03:39 Uhr UTC, macht Hyjalbeeren billiger: 4 Silber bei Händlern (vorher 7 Silber 50 Kupfer), und sie bringen beim Verkauf 1 Silber (vorher 1 Silber 50 Kupfer). Süßtatzenmarmelade braucht 3 davon. Der zweite, um 17:49 Uhr UTC, ändert das Kriegertalent Wutanfall: Dort stehen jetzt je nach Rang 5, 10, 15, 20 und 25 % mehr körperlicher Schaden nach einem kritischen Treffer gegen dich (vorher 0 % auf jedem Rang), die Werte, die Blizzard am 15. Dezember genannt hat.",
+      "summary": "Hotfixes für den Client vom 14. Dezember, zuerst am 16. Dezember in den Caches gesehen, die die EU-, US- und taiwanischen Realms senden. Blizzard hat die Notizen dazu am 17. Dezember um 01:45 Uhr UTC veröffentlicht. Sie verringern Gesundheit und Schaden fast aller Bosse in den Tiefengrabhügeln und auf dem Hyjalgipfel, von Onyxia und von anderen Gegnern in beiden neuen Schlachtzügen: Änderungen auf Blizzards Servern, die die Spieldaten nicht zeigen. Die Daten zeigen zwei: Hyjalbeeren kosten bei Händlern 4 Silber (vorher 7 Silber 50 Kupfer) und bringen beim Verkauf 1 Silber (vorher 1 Silber 50 Kupfer), und beim Kriegertalent Wutanfall stehen jetzt je nach Rang 5, 10, 15, 20 und 25 % mehr körperlicher Schaden nach einem kritischen Treffer gegen dich (vorher 0 % auf jedem Rang).",
+      "source_summary": "Hotfixes für den Client vom 14. Dezember, zuerst am 16. Dezember in den Caches gesehen, die die EU-, US- und taiwanischen Realms senden. Blizzard hat die Notizen dazu am 17. Dezember um 01:45 Uhr UTC veröffentlicht. Sie verringern Gesundheit und Schaden fast aller Bosse in den Tiefengrabhügeln und auf dem Hyjalgipfel, von Onyxia und von anderen Gegnern in beiden neuen Schlachtzügen: Änderungen auf Blizzards Servern, die die Spieldaten nicht zeigen. Die Daten zeigen zwei: Hyjalbeeren kosten bei Händlern 4 Silber (vorher 7 Silber 50 Kupfer) und bringen beim Verkauf 1 Silber (vorher 1 Silber 50 Kupfer), und beim Kriegertalent Wutanfall stehen jetzt je nach Rang 5, 10, 15, 20 und 25 % mehr körperlicher Schaden nach einem kritischen Treffer gegen dich (vorher 0 % auf jedem Rang).",
       "translated": false,
       "engine": null,
       "link": "https://foreverchanges.pro/de/patch-notes#hotfix-2026-12-16",
@@ -723,8 +746,8 @@
       "title": "PTR: Build 1.60.2.71347, 15. Dezember 2026",
       "date": "2026-12-15",
       "kind": "build",
-      "summary": "Der erste 1.60.2-Client des PTR, aus seinen Dateien gelesen: Blizzard hat keine Notizen dazu veröffentlicht. Rüstung zerreißen und Rüstung schwächen wirken jetzt denselben Effekt, Zerrissene Rüstung. Der Client enthält außerdem Hardcore-Erfolge, ein Hardcore-Vermächtnis, freiberufliches Handwerk für Self-Found, acht Titel und einen Streamer Mode, die der Live-Client nicht hat. Die Klassen-Hotfixes der Live-Realms vom 15. Dezember hat er nicht: Die Talente von Paladin, Priester, Schamane und Krieger lesen sich dort wie auf Live vor diesem Tag.",
-      "source_summary": "Der erste 1.60.2-Client des PTR, aus seinen Dateien gelesen: Blizzard hat keine Notizen dazu veröffentlicht. Rüstung zerreißen und Rüstung schwächen wirken jetzt denselben Effekt, Zerrissene Rüstung. Der Client enthält außerdem Hardcore-Erfolge, ein Hardcore-Vermächtnis, freiberufliches Handwerk für Self-Found, acht Titel und einen Streamer Mode, die der Live-Client nicht hat. Die Klassen-Hotfixes der Live-Realms vom 15. Dezember hat er nicht: Die Talente von Paladin, Priester, Schamane und Krieger lesen sich dort wie auf Live vor diesem Tag.",
+      "summary": "Der erste 1.60.2-Client des PTR, aus seinen Dateien gelesen. Blizzards bisher einzige Notiz, am 16. Dezember um 21:18 Uhr UTC, besagt, dass das Hardcore-Regelwerk jetzt zum ersten Testen auf dem PTR ist. Rüstung zerreißen und Rüstung schwächen wirken jetzt denselben Effekt, Zerrissene Rüstung. Der Client enthält außerdem Hardcore-Erfolge, ein Hardcore-Vermächtnis, freiberufliches Handwerk für Self-Found, acht Titel und einen Streamer Mode, die der Live-Client nicht hat. Die Klassen-Hotfixes der Live-Realms vom 15. Dezember hat er nicht: Die Talente von Paladin, Priester, Schamane und Krieger lesen sich dort wie auf Live vor diesem Tag.",
+      "source_summary": "Der erste 1.60.2-Client des PTR, aus seinen Dateien gelesen. Blizzards bisher einzige Notiz, am 16. Dezember um 21:18 Uhr UTC, besagt, dass das Hardcore-Regelwerk jetzt zum ersten Testen auf dem PTR ist. Rüstung zerreißen und Rüstung schwächen wirken jetzt denselben Effekt, Zerrissene Rüstung. Der Client enthält außerdem Hardcore-Erfolge, ein Hardcore-Vermächtnis, freiberufliches Handwerk für Self-Found, acht Titel und einen Streamer Mode, die der Live-Client nicht hat. Die Klassen-Hotfixes der Live-Realms vom 15. Dezember hat er nicht: Die Talente von Paladin, Priester, Schamane und Krieger lesen sich dort wie auf Live vor diesem Tag.",
       "translated": false,
       "engine": null,
       "link": "https://foreverchanges.pro/de/patch-notes#ptr-1.60.2.71347",
@@ -1128,5 +1151,5 @@
       "changes": []
     }
   ],
-  "fetched_at": "2026-12-16T23:59:18+00:00"
+  "fetched_at": "2026-12-17T05:44:25+00:00"
 }
