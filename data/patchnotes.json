@@ -4,6 +4,18 @@
   "last_build": "Fri, 18 Dec 2026 12:00:00 GMT",
   "items": [
     {
+      "id": "foreverchanges-hotfix-2026-12-18",
+      "title": "Hotfix, 18. Dezember 2026",
+      "date": "2026-12-18",
+      "kind": "hotfix",
+      "summary": "Ein Hotfix für den Client vom 18. Dezember, den Blizzard am 18. Dezember um 18:30 Uhr UTC in einem Forenthema über Lager-Stärkungseffekte angekündigt hat. Lager-Stärkungseffekte gehen nicht mehr verloren, wenn ein Spieler einen ähnlichen Stärkungseffekt erhält: eine Änderung auf Blizzards Servern, die die Spieldaten nicht zeigen. Die Hotfix-Caches vom 18. Dezember enthalten außerdem neun weitere epische Gegenstände für die Tiefengrabhügel.",
+      "source_summary": "Ein Hotfix für den Client vom 18. Dezember, den Blizzard am 18. Dezember um 18:30 Uhr UTC in einem Forenthema über Lager-Stärkungseffekte angekündigt hat. Lager-Stärkungseffekte gehen nicht mehr verloren, wenn ein Spieler einen ähnlichen Stärkungseffekt erhält: eine Änderung auf Blizzards Servern, die die Spieldaten nicht zeigen. Die Hotfix-Caches vom 18. Dezember enthalten außerdem neun weitere epische Gegenstände für die Tiefengrabhügel.",
+      "translated": false,
+      "engine": null,
+      "link": "https://foreverchanges.pro/de/patch-notes#hotfix-2026-12-18",
+      "changes": []
+    },
+    {
       "id": "foreverchanges-1.60.1.71542",
       "title": "Build 1.60.1.71542, 18. Dezember 2026",
       "date": "2026-12-18",
@@ -878,7 +890,7 @@
       "source_summary": "Der Client vom 9. Dezember, aus seinen Dateien gelesen: Blizzard hat keine Notizen dazu veröffentlicht. Er schreibt die Hotfixes des Servers vom 4. bis 8. Dezember in den Client selbst, etwa die Klassenabstimmung, Tier heilen, Lebenslinie und die Gesundheitssteine, und kein Talent, kein Klassenzauber, kein Volksbonus und kein Gegenstand liest sich anders als in den Hotfixes, die schon auf der Seite sind.",
       "translated": false,
       "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes#1.60.1.71346",
+      "link": "https://foreverchanges.pro/de/patch-notes/page/2#1.60.1.71346",
       "changes": []
     },
     {
@@ -1010,7 +1022,7 @@
       "source_summary": "Blizzards Notizen vom 23. November, veröffentlicht am 24. November um 02:06 Uhr UTC: Welt-Stärkungseffekte verschwinden beim Gebietswechsel nicht mehr, Fengus' Wildheit und die Stärkungseffekte des Dunkelmond-Jahrmarkts geben nicht mehr doppelt so viel wie vorgesehen, Krieger können Tödlicher Stoß ohne das Talent nicht mehr einsetzen, Obsidian Sentinel lässt wieder Beute fallen, die Muschelgerichte und Murlocflossensuppe geben bessere Satt-Boni, und es gibt Korrekturen für Priester, das Set Ungezähmtes Herz, Ingenieurskunst, Lederverarbeitung und Quests im Sumpfland. Die Korrekturen an Ungezähmtes Herz, Züchtigung, Intensität und Filcher’s Cowl waren schon am 20. November in den Spieldaten. Die Spieldaten zeigen außerdem, dass die blauen Gegenstände von Obsidian Sentinel nur noch die Hälfte bringen und Explosiver Runensplitter das Angriffstempo um 1 % verlangsamt (vorher 100 %).",
       "translated": false,
       "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes/page/2#hotfix-2026-11-23",
+      "link": "https://foreverchanges.pro/de/patch-notes/page/3#hotfix-2026-11-23",
       "changes": []
     },
     {
@@ -1096,19 +1108,7 @@
       "engine": null,
       "link": "https://foreverchanges.pro/de/patch-notes/page/3#hotfix-2026-11-17",
       "changes": []
-    },
-    {
-      "id": "foreverchanges-1.60.1.70959",
-      "title": "Build 1.60.1.70959, 17. November 2026",
-      "date": "2026-11-17",
-      "kind": "build",
-      "summary": "Der Client vom 17. November, aus seinen Dateien gelesen: Blizzard hat keine Patchnotes dazu veröffentlicht. Er schreibt die Server-Hotfixes vom 13. und 16. November in den Client selbst, und kein Talent, Klassenzauber, Volksbonus oder Gegenstand liest sich anders.",
-      "source_summary": "Der Client vom 17. November, aus seinen Dateien gelesen: Blizzard hat keine Patchnotes dazu veröffentlicht. Er schreibt die Server-Hotfixes vom 13. und 16. November in den Client selbst, und kein Talent, Klassenzauber, Volksbonus oder Gegenstand liest sich anders.",
-      "translated": false,
-      "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes/page/3#1.60.1.70959",
-      "changes": []
     }
   ],
-  "fetched_at": "2026-12-18T08:15:28+00:00"
+  "fetched_at": "2026-12-18T19:43:44+00:00"
 }
