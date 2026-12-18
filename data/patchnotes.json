@@ -1,15 +1,27 @@
 {
   "source": "https://foreverchanges.pro/de/patch-notes",
   "feed": "https://foreverchanges.pro/de/patch-notes/feed.xml",
-  "last_build": "Wed, 16 Dec 2026 12:00:00 GMT",
+  "last_build": "Thu, 17 Dec 2026 12:00:00 GMT",
   "items": [
+    {
+      "id": "foreverchanges-hotfix-2026-12-17",
+      "title": "Hotfix, 17. Dezember 2026",
+      "date": "2026-12-17",
+      "kind": "hotfix",
+      "summary": "Hotfixes für den Client vom 14. Dezember am 17. Dezember. Blizzard hat die Notizen dazu am 18. Dezember um 01:04 Uhr UTC veröffentlicht, wenige Minuten nachdem der Client vom 18. Dezember die Patchserver erreicht hatte. Sie verdoppeln die Kräuter pro Vorkommen, geben hochstufigen Kräutern eine Chance auf einen zusätzlichen Schwarzen Lotus, lassen Manatränke doppelt so oft fallen, heben die Bindung beim Aufheben bei acht Kochrezepten und einer Verzauberungsformel für Armschienen auf und lassen Spieler, die in den Tiefengrabhügeln sterben, ihren Geist zum Eingang am Hyjal schicken. Außerdem korrigieren sie die Notizen vom 16. Dezember: Die Gesundheit des Wildniskönigs wurde um 40 % verringert, nicht um 60 %, und die Verringerung des Schadens von Erdrückende Dornenranken ist zurückgenommen. Die Spieldaten zeigen eine weitere Änderung, die Blizzards Notizen auslassen: Sechs 4-Teile-Boni der Tier-1-Sets gegen eine Gegnerart erhöhen jetzt auch die Distanzangriffskraft.",
+      "source_summary": "Hotfixes für den Client vom 14. Dezember am 17. Dezember. Blizzard hat die Notizen dazu am 18. Dezember um 01:04 Uhr UTC veröffentlicht, wenige Minuten nachdem der Client vom 18. Dezember die Patchserver erreicht hatte. Sie verdoppeln die Kräuter pro Vorkommen, geben hochstufigen Kräutern eine Chance auf einen zusätzlichen Schwarzen Lotus, lassen Manatränke doppelt so oft fallen, heben die Bindung beim Aufheben bei acht Kochrezepten und einer Verzauberungsformel für Armschienen auf und lassen Spieler, die in den Tiefengrabhügeln sterben, ihren Geist zum Eingang am Hyjal schicken. Außerdem korrigieren sie die Notizen vom 16. Dezember: Die Gesundheit des Wildniskönigs wurde um 40 % verringert, nicht um 60 %, und die Verringerung des Schadens von Erdrückende Dornenranken ist zurückgenommen. Die Spieldaten zeigen eine weitere Änderung, die Blizzards Notizen auslassen: Sechs 4-Teile-Boni der Tier-1-Sets gegen eine Gegnerart erhöhen jetzt auch die Distanzangriffskraft.",
+      "translated": false,
+      "engine": null,
+      "link": "https://foreverchanges.pro/de/patch-notes#hotfix-2026-12-17",
+      "changes": []
+    },
     {
       "id": "foreverchanges-hotfix-2026-12-16-2",
       "title": "Hotfix, 16. Dezember 2026, Update 2",
       "date": "2026-12-17",
       "kind": "hotfix",
-      "summary": "Blizzard hat die Notizen zu den Hotfixes vom 16. Dezember veröffentlicht: Fast alle Bosse in den Tiefengrabhügeln und auf dem Hyjalgipfel haben deutlich weniger Gesundheit und verursachen weniger Schaden, der Wildniskönig hat 60 % weniger Gesundheit, Onyxia hat 33 % weniger Gesundheit, und andere Gegner in beiden Schlachtzügen haben 15 % weniger Gesundheit und verursachen 10 % weniger Nahkampfschaden. Hyjal Bears und Deadwood Furbolgs lassen jetzt auch Hyjalbeeren fallen, und die Quest „In Dreams“ funktioniert zuverlässiger.",
-      "source_summary": "Blizzard hat die Notizen zu den Hotfixes vom 16. Dezember veröffentlicht: Fast alle Bosse in den Tiefengrabhügeln und auf dem Hyjalgipfel haben deutlich weniger Gesundheit und verursachen weniger Schaden, der Wildniskönig hat 60 % weniger Gesundheit, Onyxia hat 33 % weniger Gesundheit, und andere Gegner in beiden Schlachtzügen haben 15 % weniger Gesundheit und verursachen 10 % weniger Nahkampfschaden. Hyjal Bears und Deadwood Furbolgs lassen jetzt auch Hyjalbeeren fallen, und die Quest „In Dreams“ funktioniert zuverlässiger.",
+      "summary": "Blizzard hat die Notizen zu den Hotfixes vom 16. Dezember veröffentlicht: Fast alle Bosse in den Tiefengrabhügeln und auf dem Hyjalgipfel haben deutlich weniger Gesundheit und verursachen weniger Schaden, der Wildniskönig hat 40 % weniger Gesundheit, Onyxia hat 33 % weniger Gesundheit, und andere Gegner in beiden Schlachtzügen haben 15 % weniger Gesundheit und verursachen 10 % weniger Nahkampfschaden. Hyjal Bears und Deadwood Furbolgs lassen jetzt auch Hyjalbeeren fallen, und die Quest „In Dreams“ funktioniert zuverlässiger.",
+      "source_summary": "Blizzard hat die Notizen zu den Hotfixes vom 16. Dezember veröffentlicht: Fast alle Bosse in den Tiefengrabhügeln und auf dem Hyjalgipfel haben deutlich weniger Gesundheit und verursachen weniger Schaden, der Wildniskönig hat 40 % weniger Gesundheit, Onyxia hat 33 % weniger Gesundheit, und andere Gegner in beiden Schlachtzügen haben 15 % weniger Gesundheit und verursachen 10 % weniger Nahkampfschaden. Hyjal Bears und Deadwood Furbolgs lassen jetzt auch Hyjalbeeren fallen, und die Quest „In Dreams“ funktioniert zuverlässiger.",
       "translated": false,
       "engine": null,
       "link": "https://foreverchanges.pro/de/patch-notes#hotfix-2026-12-16",
@@ -919,7 +931,7 @@
       "source_summary": "Blizzards Notizen vom 7. Dezember, veröffentlicht am 8. Dezember um 01:19 Uhr UTC: Beim Aufheben gebundene Bossbeute geht jetzt nur an Spieler, die dabei waren, einige Priester- und Jägertalente aus der frühen Entwicklung wurden entfernt und erstattet, dazu Fehlerbehebungen für Gegenstände, ein Schneidereimuster und zwei Quests. Die Spieldaten hatten die ersten davon am 7. Dezember um 19:46 Uhr UTC. Außerdem bringen sechs Handwerksreagenzien beim Händler weniger ein, und fünf Schätze werden jetzt beim Aufheben gebunden. Außerdem wurde Onyxia in den Spieldaten neu abgestimmt und hat einen neuen Berserker-Timer von 10 Minuten; Blizzards Notizen erwähnen das nicht.",
       "translated": false,
       "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes#hotfix-2026-12-07",
+      "link": "https://foreverchanges.pro/de/patch-notes/page/2#hotfix-2026-12-07",
       "changes": []
     },
     {
@@ -1051,7 +1063,7 @@
       "source_summary": "Hotfixes für den Client vom 20. November, zuerst am 22. November um 03:29 Uhr UTC in den Caches gesehen, die die Realms zum Start senden. Blizzard hat dazu keine Notizen veröffentlicht. Böenbeerensaft kostet beim Händler jetzt 1 Silber 25 Kupfer (vorher 25 Kupfer).",
       "translated": false,
       "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes/page/2#hotfix-2026-11-21",
+      "link": "https://foreverchanges.pro/de/patch-notes/page/3#hotfix-2026-11-21",
       "changes": []
     },
     {
@@ -1137,19 +1149,7 @@
       "engine": null,
       "link": "https://foreverchanges.pro/de/patch-notes/page/3#hotfix-2026-11-16",
       "changes": []
-    },
-    {
-      "id": "foreverchanges-hotfix-2026-11-14",
-      "title": "Hotfix, 14. November 2026",
-      "date": "2026-11-14",
-      "kind": "hotfix",
-      "summary": "Blizzards Hotfix vom 14. November, veröffentlicht am 15. November um 1:18 Uhr UTC: Gegner in Dungeons geben erst dann keine Erfahrung mehr, wenn ein Gruppenmitglied mehr als 12 Stufen über ihnen ist, statt schon, wenn sie für eines trivial sind.",
-      "source_summary": "Blizzards Hotfix vom 14. November, veröffentlicht am 15. November um 1:18 Uhr UTC: Gegner in Dungeons geben erst dann keine Erfahrung mehr, wenn ein Gruppenmitglied mehr als 12 Stufen über ihnen ist, statt schon, wenn sie für eines trivial sind.",
-      "translated": false,
-      "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes/page/3#hotfix-2026-11-14",
-      "changes": []
     }
   ],
-  "fetched_at": "2026-12-17T05:44:25+00:00"
+  "fetched_at": "2026-12-18T02:15:01+00:00"
 }
