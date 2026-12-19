@@ -1,15 +1,70 @@
 {
   "source": "https://foreverchanges.pro/de/patch-notes",
   "feed": "https://foreverchanges.pro/de/patch-notes/feed.xml",
-  "last_build": "Fri, 18 Dec 2026 12:00:00 GMT",
+  "last_build": "Sat, 19 Dec 2026 12:00:00 GMT",
   "items": [
+    {
+      "id": "foreverchanges-ptr-1.60.2.71567",
+      "title": "PTR: Build 1.60.2.71567, 19. Dezember 2026",
+      "date": "2026-12-19",
+      "kind": "build",
+      "summary": "Der zweite 1.60.2-Client des PTR, aus seinen Dateien gelesen: Blizzard hat keine Notizen dazu veröffentlicht. Im Vergleich zu den Live-Realms erhöht Bastion des Kriegers nur körperlichen Schaden (vorher jeglichen Schaden), und Rüstung zerreißen und Rüstung schwächen wirken denselben Effekt, Zerrissene Rüstung. Fünf Herstellungen für Schmiedekunst, Verzauberkunst, Ingenieurskunst, Lederverarbeitung und Schneiderei brauchen weniger von einem Material. Die Änderung an Bastion und die günstigeren Herstellungen sind neu seit dem PTR-Build vom 15. Dezember, und die Klassen-Hotfixes der Live-Realms vom 15. Dezember, die diesem Build fehlten, sind jetzt im PTR-Client. Er enthält weiterhin die Hardcore-Erfolge, die Texte eines Hardcore-Vermächtnisses, freiberufliches Handwerk für Self-Found, acht Titel und einen Streamer Mode, die der Live-Client nicht hat.",
+      "source_summary": "Der zweite 1.60.2-Client des PTR, aus seinen Dateien gelesen: Blizzard hat keine Notizen dazu veröffentlicht. Im Vergleich zu den Live-Realms erhöht Bastion des Kriegers nur körperlichen Schaden (vorher jeglichen Schaden), und Rüstung zerreißen und Rüstung schwächen wirken denselben Effekt, Zerrissene Rüstung. Fünf Herstellungen für Schmiedekunst, Verzauberkunst, Ingenieurskunst, Lederverarbeitung und Schneiderei brauchen weniger von einem Material. Die Änderung an Bastion und die günstigeren Herstellungen sind neu seit dem PTR-Build vom 15. Dezember, und die Klassen-Hotfixes der Live-Realms vom 15. Dezember, die diesem Build fehlten, sind jetzt im PTR-Client. Er enthält weiterhin die Hardcore-Erfolge, die Texte eines Hardcore-Vermächtnisses, freiberufliches Handwerk für Self-Found, acht Titel und einen Streamer Mode, die der Live-Client nicht hat.",
+      "translated": false,
+      "engine": null,
+      "link": "https://foreverchanges.pro/de/patch-notes#ptr-1.60.2.71567",
+      "changes": [
+        {
+          "group": "warrior",
+          "group_de": "Krieger",
+          "spec": "Schutz",
+          "type": "nerf",
+          "spell": "Bastion",
+          "source": "Erhöht jetzt nur noch den körperlichen Schaden, den du mit angelegtem Schild verursachst (vorher jeglichen Schaden). Die Werte sind gleich: 2, 4, 6, 8 und 10 % je nach Rang.",
+          "text": "Erhöht jetzt nur noch den körperlichen Schaden, den du mit angelegtem Schild verursachst (vorher jeglichen Schaden). Die Werte sind gleich: 2, 4, 6, 8 und 10 % je nach Rang.",
+          "translated": false
+        },
+        {
+          "group": "warrior",
+          "group_de": "Krieger",
+          "spec": "Schutz",
+          "type": "change",
+          "spell": "Rüstung zerreißen",
+          "source": "Wirkt jetzt einen Effekt namens Zerrissene Rüstung, den auch Rüstung schwächen des Schurken setzt, statt eines eigenen Effekts. Die Werte sind gleich geblieben: 90, 180, 270, 360 und 450 Rüstung pro Anwendung je nach Rang, bis zu 5 Anwendungen, 30 Sek. lang.",
+          "text": "Wirkt jetzt einen Effekt namens Zerrissene Rüstung, den auch Rüstung schwächen des Schurken setzt, statt eines eigenen Effekts. Die Werte sind gleich geblieben: 90, 180, 270, 360 und 450 Rüstung pro Anwendung je nach Rang, bis zu 5 Anwendungen, 30 Sek. lang.",
+          "translated": false
+        },
+        {
+          "group": "rogue",
+          "group_de": "Schurke",
+          "spec": "Meucheln",
+          "type": "change",
+          "spell": "Rüstung schwächen",
+          "source": "Legt jetzt die Zahl der Anwendungen von Zerrissene Rüstung auf dem Ziel fest, 1 pro Combopunkt bis zu 5, statt die Rüstung mit einem eigenen Effekt zu verringern. Zerrissene Rüstung ist der Effekt, den auch Rüstung zerreißen des Kriegers wirkt. Die entfernte Rüstung ist auf jedem Rang gleich geblieben: 450 bis 2250 auf Rang 5, 30 Sek. lang.",
+          "text": "Legt jetzt die Zahl der Anwendungen von Zerrissene Rüstung auf dem Ziel fest, 1 pro Combopunkt bis zu 5, statt die Rüstung mit einem eigenen Effekt zu verringern. Zerrissene Rüstung ist der Effekt, den auch Rüstung zerreißen des Kriegers wirkt. Die entfernte Rüstung ist auf jedem Rang gleich geblieben: 450 bis 2250 auf Rang 5, 30 Sek. lang.",
+          "translated": false
+        }
+      ]
+    },
+    {
+      "id": "foreverchanges-hotfix-2026-12-18-2",
+      "title": "Hotfix, 18. Dezember 2026, Update 2",
+      "date": "2026-12-19",
+      "kind": "hotfix",
+      "summary": "Blizzard hat die Notizen zu den Hotfixes vom 18. Dezember veröffentlicht: Das Kriegertalent Eiserner Wille verringert wieder die Dauer von Betäubungen und Furcht, der Cache of the Wardens nach Sonya Darkhallow öffnet sich für den ganzen Schlachtzug, das Reliquiar von Tyr in der Schwarzschlundfeste und die Schattensplitter in Maraudon fallen für jedes Gruppenmitglied, der PX-238 Winterwundervolt funktioniert wieder, und Paladine und Hexenmeister, denen nach ihrer Klassenquest auf Stufe 40 Unerfahrenes Reiten fehlt, können es kostenlos erlernen.",
+      "source_summary": "Blizzard hat die Notizen zu den Hotfixes vom 18. Dezember veröffentlicht: Das Kriegertalent Eiserner Wille verringert wieder die Dauer von Betäubungen und Furcht, der Cache of the Wardens nach Sonya Darkhallow öffnet sich für den ganzen Schlachtzug, das Reliquiar von Tyr in der Schwarzschlundfeste und die Schattensplitter in Maraudon fallen für jedes Gruppenmitglied, der PX-238 Winterwundervolt funktioniert wieder, und Paladine und Hexenmeister, denen nach ihrer Klassenquest auf Stufe 40 Unerfahrenes Reiten fehlt, können es kostenlos erlernen.",
+      "translated": false,
+      "engine": null,
+      "link": "https://foreverchanges.pro/de/patch-notes#hotfix-2026-12-18",
+      "changes": []
+    },
     {
       "id": "foreverchanges-hotfix-2026-12-18",
       "title": "Hotfix, 18. Dezember 2026",
       "date": "2026-12-18",
       "kind": "hotfix",
-      "summary": "Ein Hotfix für den Client vom 18. Dezember, den Blizzard am 18. Dezember um 18:30 Uhr UTC in einem Forenthema über Lager-Stärkungseffekte angekündigt hat. Lager-Stärkungseffekte gehen nicht mehr verloren, wenn ein Spieler einen ähnlichen Stärkungseffekt erhält: eine Änderung auf Blizzards Servern, die die Spieldaten nicht zeigen. Die Hotfix-Caches vom 18. Dezember enthalten außerdem neun weitere epische Gegenstände für die Tiefengrabhügel.",
-      "source_summary": "Ein Hotfix für den Client vom 18. Dezember, den Blizzard am 18. Dezember um 18:30 Uhr UTC in einem Forenthema über Lager-Stärkungseffekte angekündigt hat. Lager-Stärkungseffekte gehen nicht mehr verloren, wenn ein Spieler einen ähnlichen Stärkungseffekt erhält: eine Änderung auf Blizzards Servern, die die Spieldaten nicht zeigen. Die Hotfix-Caches vom 18. Dezember enthalten außerdem neun weitere epische Gegenstände für die Tiefengrabhügel.",
+      "summary": "Hotfixes für den Client vom 18. Dezember am 18. Dezember. Blizzard hat den ersten um 18:30 Uhr UTC in einem Forenthema über Lager-Stärkungseffekte angekündigt und die Notizen des Tages am 19. Dezember um 01:17 Uhr UTC veröffentlicht. Lager-Stärkungseffekte gehen nicht mehr verloren, wenn ein Spieler einen ähnlichen Stärkungseffekt erhält, das Kriegertalent Eiserner Wille wirkt wieder, jedes Gruppenmitglied kann die Questgegenstände in der Schwarzschlundfeste und in Maraudon plündern, der Cache of the Wardens in den Tiefengrabhügeln öffnet sich für den ganzen Schlachtzug, und Paladine und Hexenmeister, denen nach ihrer Klassenquest auf Stufe 40 Unerfahrenes Reiten fehlt, können es kostenlos erlernen. Die meisten davon sind Änderungen auf Blizzards Servern, die die Spieldaten nicht zeigen. Die Hotfix-Caches vom 18. Dezember enthalten außerdem neun weitere epische Gegenstände für die Tiefengrabhügel.",
+      "source_summary": "Hotfixes für den Client vom 18. Dezember am 18. Dezember. Blizzard hat den ersten um 18:30 Uhr UTC in einem Forenthema über Lager-Stärkungseffekte angekündigt und die Notizen des Tages am 19. Dezember um 01:17 Uhr UTC veröffentlicht. Lager-Stärkungseffekte gehen nicht mehr verloren, wenn ein Spieler einen ähnlichen Stärkungseffekt erhält, das Kriegertalent Eiserner Wille wirkt wieder, jedes Gruppenmitglied kann die Questgegenstände in der Schwarzschlundfeste und in Maraudon plündern, der Cache of the Wardens in den Tiefengrabhügeln öffnet sich für den ganzen Schlachtzug, und Paladine und Hexenmeister, denen nach ihrer Klassenquest auf Stufe 40 Unerfahrenes Reiten fehlt, können es kostenlos erlernen. Die meisten davon sind Änderungen auf Blizzards Servern, die die Spieldaten nicht zeigen. Die Hotfix-Caches vom 18. Dezember enthalten außerdem neun weitere epische Gegenstände für die Tiefengrabhügel.",
       "translated": false,
       "engine": null,
       "link": "https://foreverchanges.pro/de/patch-notes#hotfix-2026-12-18",
@@ -878,7 +933,7 @@
       "source_summary": "Blizzards Notizen vom 9. Dezember, veröffentlicht um 21:48 Uhr UTC: Die Weltbuffs Segen des Kriegshäuptlings, Macht von Stormwind und Schlachtruf der Drachentöter wirken jetzt auf Spieler in allen sechs Hauptstädten und nicht mehr in den niedrigstufigen Gebieten der Orcs und Menschen, die Kartendecks des Dunkelmond-Jahrmarkts funktionieren, die Abwehr-Verzauberungen geben die angegebenen +5 Verteidigung, dazu Korrekturen für Stratholme und fünf Quests. Laut den Spieldaten wirkt außerdem der 5-Teile-Bonus des Tier-1-Sets der Priester, Gewandung der Überzeugung, jetzt auf Schattenwort: Tod statt auf Verschlingende Seuche; Blizzards Notizen erwähnen das nicht.",
       "translated": false,
       "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes#hotfix-2026-12-09",
+      "link": "https://foreverchanges.pro/de/patch-notes/page/2#hotfix-2026-12-09",
       "changes": []
     },
     {
@@ -1010,7 +1065,7 @@
       "source_summary": "Der Client vom 24. November, aus seinen Dateien gelesen: Blizzard hat keine Patchnotes dazu veröffentlicht. Er schreibt einen Teil der jüngsten Server-Hotfixes in den Client selbst, und kein Talent, Klassenzauber, Volksbonus oder Gegenstand liest sich anders.",
       "translated": false,
       "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes/page/2#1.60.1.71091",
+      "link": "https://foreverchanges.pro/de/patch-notes/page/3#1.60.1.71091",
       "changes": []
     },
     {
@@ -1096,19 +1151,7 @@
       "engine": null,
       "link": "https://foreverchanges.pro/de/patch-notes/page/3#hotfix-2026-11-18",
       "changes": []
-    },
-    {
-      "id": "foreverchanges-hotfix-2026-11-17",
-      "title": "Hotfix, 17. November 2026",
-      "date": "2026-11-17",
-      "kind": "hotfix",
-      "summary": "Blizzards Notizen vom 17. November, veröffentlicht am 18. November um 03:24 Uhr UTC: Die Obere Blackrockspitze hat wieder ihre vorgesehene Schwierigkeit, die Rüstung der Seelenschmiede hat Zaubermacht statt Stärke, die Quests der Schlacht um das Alteractal verlangen Stufe 58, Bronzener Streitkolben wird beim Anlegen gebunden, und es gibt Korrekturen am Gemütlichen Schlafsack, an Weltbuffs, Schlaghagel, Berufen und vielen Quests.",
-      "source_summary": "Blizzards Notizen vom 17. November, veröffentlicht am 18. November um 03:24 Uhr UTC: Die Obere Blackrockspitze hat wieder ihre vorgesehene Schwierigkeit, die Rüstung der Seelenschmiede hat Zaubermacht statt Stärke, die Quests der Schlacht um das Alteractal verlangen Stufe 58, Bronzener Streitkolben wird beim Anlegen gebunden, und es gibt Korrekturen am Gemütlichen Schlafsack, an Weltbuffs, Schlaghagel, Berufen und vielen Quests.",
-      "translated": false,
-      "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes/page/3#hotfix-2026-11-17",
-      "changes": []
     }
   ],
-  "fetched_at": "2026-12-18T19:43:44+00:00"
+  "fetched_at": "2026-12-19T05:01:26+00:00"
 }
