@@ -1,8 +1,31 @@
 {
   "source": "https://foreverchanges.pro/de/patch-notes",
   "feed": "https://foreverchanges.pro/de/patch-notes/feed.xml",
-  "last_build": "Sat, 19 Dec 2026 12:00:00 GMT",
+  "last_build": "Mon, 21 Dec 2026 12:00:00 GMT",
   "items": [
+    {
+      "id": "foreverchanges-hotfix-2026-12-21",
+      "title": "Hotfix, 21. Dezember 2026",
+      "date": "2026-12-21",
+      "kind": "hotfix",
+      "summary": "Ein Hotfix für den Client vom 18. Dezember, zuerst am 21. Dezember um 18:11 Uhr UTC in dem Cache gesehen, den die US-Realms senden. Blizzard hat keine Notizen dazu veröffentlicht. Tränke des traumlosen Schlafs, Lilienwurzel und Gesegnete Sonnenfrucht heilen jetzt 25 % mehr, wie Essen und Heiltränke seit dem 1. Dezember. Der Tooltip des Kriegertalents Bastion sagt jetzt, dass es den körperlichen Schaden mit angelegtem Schild je nach Rang um 2, 4, 6, 8 und 10 % erhöht (vorher jeglichen Schaden). Seine Wirkung in den Spieldaten ist unverändert und erhöhte schon vorher nur körperlichen Schaden.",
+      "source_summary": "Ein Hotfix für den Client vom 18. Dezember, zuerst am 21. Dezember um 18:11 Uhr UTC in dem Cache gesehen, den die US-Realms senden. Blizzard hat keine Notizen dazu veröffentlicht. Tränke des traumlosen Schlafs, Lilienwurzel und Gesegnete Sonnenfrucht heilen jetzt 25 % mehr, wie Essen und Heiltränke seit dem 1. Dezember. Der Tooltip des Kriegertalents Bastion sagt jetzt, dass es den körperlichen Schaden mit angelegtem Schild je nach Rang um 2, 4, 6, 8 und 10 % erhöht (vorher jeglichen Schaden). Seine Wirkung in den Spieldaten ist unverändert und erhöhte schon vorher nur körperlichen Schaden.",
+      "translated": false,
+      "engine": null,
+      "link": "https://foreverchanges.pro/de/patch-notes#hotfix-2026-12-21",
+      "changes": [
+        {
+          "group": "warrior",
+          "group_de": "Krieger",
+          "spec": "Schutz",
+          "type": "change",
+          "spell": "Bastion",
+          "source": "Sein Tooltip sagt jetzt, dass es den körperlichen Schaden mit angelegtem Schild je nach Rang um 2, 4, 6, 8 und 10 % erhöht, wo vorher jeglicher Schaden stand. Nur der Wortlaut hat sich geändert: Seine Wirkung in den Spieldaten erhöhte schon vorher nur körperlichen Schaden.",
+          "text": "Sein Tooltip sagt jetzt, dass es den körperlichen Schaden mit angelegtem Schild je nach Rang um 2, 4, 6, 8 und 10 % erhöht, wo vorher jeglicher Schaden stand. Nur der Wortlaut hat sich geändert: Seine Wirkung in den Spieldaten erhöhte schon vorher nur körperlichen Schaden.",
+          "translated": false
+        }
+      ]
+    },
     {
       "id": "foreverchanges-ptr-1.60.2.71567",
       "title": "PTR: Build 1.60.2.71567, 19. Dezember 2026",
@@ -898,19 +921,8 @@
       "source_summary": "Blizzards Notizen vom 11. Dezember, veröffentlicht am 12. Dezember um 01:07 UTC: Die niedrigeren Ränge von Eisbarriere, Manaschild, Feuerzauberschutz, Frostzauberschutz, Machtwort: Schild und Blutsauger absorbieren oder entziehen mehr, Singularity, Starfall und Lunar Venting von Anara Chillwind verursachen 35 % weniger Schaden, Werte-Elixiere, die 30 Minuten hielten, halten jetzt 1 Stunde, die vier Schlachtzugsfläschchen und 22 weitere Elixiere und Tränke brauchen weniger Kräuter oder eine Kristallphiole statt einer Magieerfüllten Phiole, die Beschädigte Vorratskiste aus Undermine gibt viel mehr Schlachtzugsmaterial, und das Entzaubern hergestellter Schlachtzugsgegenstände gibt keine Formbare Essenz der Natur mehr. Laut Spieldaten wenden die Ränge von Frostblitz mit kürzerer Zauberzeit außerdem seltener Winterkälte an.",
       "translated": false,
       "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes#hotfix-2026-12-11",
-      "changes": [
-        {
-          "group": "mage",
-          "group_de": "Magier",
-          "spec": "Frost",
-          "type": "nerf",
-          "spell": "Winterkälte",
-          "source": "Die Chance von Frostblitz, Winterkälte auszulösen, ist jetzt für Ränge mit kürzerer Grundzauberzeit verringert. Die Chance pro Talentrang bleibt unverändert: 20 % bis 100 %.",
-          "text": "Die Chance von Frostblitz, Winterkälte auszulösen, ist jetzt für Ränge mit kürzerer Grundzauberzeit verringert. Die Chance pro Talentrang bleibt unverändert: 20 % bis 100 %.",
-          "translated": false
-        }
-      ]
+      "link": "https://foreverchanges.pro/de/patch-notes/page/2#hotfix-2026-12-11",
+      "changes": []
     },
     {
       "id": "foreverchanges-hotfix-2026-12-10",
@@ -921,7 +933,7 @@
       "source_summary": "Blizzards Notizen vom 10. Dezember, veröffentlicht am 11. Dezember um 02:13 Uhr UTC: Alle Gegner in den Tiefengrabhügeln und auf dem Hyjalgipfel verursachen 25 % weniger Nahkampfschaden, und viele ihrer Bosse haben weniger Gesundheit oder verursachen weniger Schaden, Rend Blackhand, Feuerwache Glutseher und Lord Valthalak sind jetzt Elite, die Chromatic Elite Guards erscheinen mit General Drakkisath neu, Sprengfalle und Frostfalle sind behoben, und eine Flaggeneroberung in der Warsongschlucht bringt 180 Ehre. Laut den Spieldaten erhalten außerdem elf Tier-1-Sets einen zweiten 4-Teile-Bonus, die Werte von 108 weiteren Tier-1-Teilen werden sichtbar, der Schaden automatischer Angriffe von Begleitern sinkt um 17 % statt um 20 %, und Onyxias Berserker-Timer beträgt 12 Minuten.",
       "translated": false,
       "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes#hotfix-2026-12-10",
+      "link": "https://foreverchanges.pro/de/patch-notes/page/2#hotfix-2026-12-10",
       "changes": []
     },
     {
@@ -1041,7 +1053,7 @@
       "source_summary": "Blizzards Notizen vom 25. November, um 23:25 Uhr UTC veröffentlicht: Gleichgewichtsdruiden brauchen weniger Talentpunkte für Sternenfeuer, das Alteractal belohnt seine Ziele mehr als das Töten des feindlichen Generals, Begleiter von Jägern und Hexenmeistern können im Nahkampf wieder kritisch treffen, und Paladine und Hexenmeister erhalten Geübtes Reiten über ihre Reittierquests. Das meiste war schon im Lauf des Tages live, und die Fackel des Nachtwächters kann wieder auf einem Reittier benutzt werden.",
       "translated": false,
       "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes/page/2#hotfix-2026-11-25",
+      "link": "https://foreverchanges.pro/de/patch-notes/page/3#hotfix-2026-11-25",
       "changes": []
     },
     {
@@ -1053,7 +1065,7 @@
       "source_summary": "Hotfixes für den Client vom 24. November, zuerst am 24. November um 20:30 Uhr UTC in den Caches gesehen, die die Realms zum Start senden. Blizzard hat dazu keine Notizen veröffentlicht. Die epischen Klassenreittiere von Hexenmeister und Paladin bringen dir jetzt beim Erlernen auch Geübtes Reiten bei.",
       "translated": false,
       "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes/page/2#hotfix-2026-11-24",
+      "link": "https://foreverchanges.pro/de/patch-notes/page/3#hotfix-2026-11-24",
       "changes": []
     },
     {
@@ -1139,19 +1151,7 @@
       "engine": null,
       "link": "https://foreverchanges.pro/de/patch-notes/page/3#hotfix-2026-11-19",
       "changes": []
-    },
-    {
-      "id": "foreverchanges-hotfix-2026-11-18",
-      "title": "Hotfix, 18. November 2026",
-      "date": "2026-11-18",
-      "kind": "hotfix",
-      "summary": "Hotfixes für den Client vom 17. November, zuerst am 18. November zwischen 20:47 und 20:54 Uhr UTC in den Caches gesehen, die die Realms zum Start senden. Blizzard hat dazu keine Notizen veröffentlicht. Ruzzgots Lieferung für „The Big Payback“ fällt jetzt für jedes Gruppenmitglied.",
-      "source_summary": "Hotfixes für den Client vom 17. November, zuerst am 18. November zwischen 20:47 und 20:54 Uhr UTC in den Caches gesehen, die die Realms zum Start senden. Blizzard hat dazu keine Notizen veröffentlicht. Ruzzgots Lieferung für „The Big Payback“ fällt jetzt für jedes Gruppenmitglied.",
-      "translated": false,
-      "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes/page/3#hotfix-2026-11-18",
-      "changes": []
     }
   ],
-  "fetched_at": "2026-12-19T05:01:26+00:00"
+  "fetched_at": "2026-12-21T22:35:20+00:00"
 }
