@@ -1,8 +1,54 @@
 {
   "source": "https://foreverchanges.pro/de/patch-notes",
   "feed": "https://foreverchanges.pro/de/patch-notes/feed.xml",
-  "last_build": "Mon, 21 Dec 2026 12:00:00 GMT",
+  "last_build": "Tue, 22 Dec 2026 12:00:00 GMT",
   "items": [
+    {
+      "id": "foreverchanges-hotfix-2026-12-22-2",
+      "title": "Hotfix, 22. Dezember 2026, Update 2",
+      "date": "2026-12-22",
+      "kind": "hotfix",
+      "summary": "Der Schaden von Salve des Jägers und Blizzard des Magiers trifft jetzt nur noch Gegner in Sichtlinie zur Mitte des Gebiets, wie es bei Weihe und Feuernova schon der Fall ist. Zuerst am 22. Dezember um 02:04 Uhr UTC in dem Cache gesehen, den die US-Realms senden.",
+      "source_summary": "Der Schaden von Salve des Jägers und Blizzard des Magiers trifft jetzt nur noch Gegner in Sichtlinie zur Mitte des Gebiets, wie es bei Weihe und Feuernova schon der Fall ist. Zuerst am 22. Dezember um 02:04 Uhr UTC in dem Cache gesehen, den die US-Realms senden.",
+      "translated": false,
+      "engine": null,
+      "link": "https://foreverchanges.pro/de/patch-notes#hotfix-2026-12-22",
+      "changes": [
+        {
+          "group": "hunter",
+          "group_de": "Jäger",
+          "spec": "Allgemein",
+          "type": "nerf",
+          "spell": "Heckenschützenschuss",
+          "source": "Seine drei Ränge teilen sich jetzt eine Abklingzeit von 15 Sek. Jeder Rang hatte seine eigene, sodass ein anderer Rang gewirkt werden konnte, während einer abklang.",
+          "text": "Seine drei Ränge teilen sich jetzt eine Abklingzeit von 15 Sek. Jeder Rang hatte seine eigene, sodass ein anderer Rang gewirkt werden konnte, während einer abklang.",
+          "translated": false
+        }
+      ]
+    },
+    {
+      "id": "foreverchanges-hotfix-2026-12-22",
+      "title": "Hotfix, 22. Dezember 2026",
+      "date": "2026-12-22",
+      "kind": "hotfix",
+      "summary": "Hotfixes für den Client vom 18. Dezember, zuerst am 22. Dezember in dem Cache gesehen, den die US-Realms senden. Blizzard hat keine Notizen dazu veröffentlicht. Die drei Ränge des Jägertalents Heckenschützenschuss teilen sich jetzt eine Abklingzeit von 15 Sek., wo jeder Rang seine eigene hatte. Der Schaden von Salve des Jägers und Blizzard des Magiers trifft jetzt nur noch Gegner in Sichtlinie zur Mitte des Gebiets.",
+      "source_summary": "Hotfixes für den Client vom 18. Dezember, zuerst am 22. Dezember in dem Cache gesehen, den die US-Realms senden. Blizzard hat keine Notizen dazu veröffentlicht. Die drei Ränge des Jägertalents Heckenschützenschuss teilen sich jetzt eine Abklingzeit von 15 Sek., wo jeder Rang seine eigene hatte. Der Schaden von Salve des Jägers und Blizzard des Magiers trifft jetzt nur noch Gegner in Sichtlinie zur Mitte des Gebiets.",
+      "translated": false,
+      "engine": null,
+      "link": "https://foreverchanges.pro/de/patch-notes#hotfix-2026-12-22",
+      "changes": [
+        {
+          "group": "hunter",
+          "group_de": "Jäger",
+          "spec": "Allgemein",
+          "type": "nerf",
+          "spell": "Heckenschützenschuss",
+          "source": "Seine drei Ränge teilen sich jetzt eine Abklingzeit von 15 Sek. Jeder Rang hatte seine eigene, sodass ein anderer Rang gewirkt werden konnte, während einer abklang.",
+          "text": "Seine drei Ränge teilen sich jetzt eine Abklingzeit von 15 Sek. Jeder Rang hatte seine eigene, sodass ein anderer Rang gewirkt werden konnte, während einer abklang.",
+          "translated": false
+        }
+      ]
+    },
     {
       "id": "foreverchanges-hotfix-2026-12-21",
       "title": "Hotfix, 21. Dezember 2026",
@@ -909,7 +955,7 @@
       "source_summary": "Der Client vom 14. Dezember, aus seinen Dateien gelesen: Blizzard hat keine Notizen dazu veröffentlicht. Er schreibt die Hotfixes des Servers vom 8. bis 13. Dezember in den Client selbst, etwa die zweiten 4-Teile-Boni der Tier-1-Sets, die Handwerksverfügungen auf Stufe 20 und 35 und die Rezeptänderungen. Kein Talent, kein Klassenzauber, kein Volksbonus und kein Gegenstand ändert seine Zahlen gegenüber den Hotfixes, die schon auf der Seite sind. Die Klassenabstimmung, die Blizzard für den 15. Dezember angekündigt hat, ist nicht darin.",
       "translated": false,
       "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes#1.60.1.71427",
+      "link": "https://foreverchanges.pro/de/patch-notes/page/2#1.60.1.71427",
       "changes": []
     },
     {
@@ -1041,7 +1087,7 @@
       "source_summary": "Der Client vom 25. November, aus seinen Dateien gelesen: Blizzard hat keine Patchnotes dazu veröffentlicht. Er schreibt einen Teil der jüngsten Server-Hotfixes in den Client selbst, und kein Talent, Klassenzauber, Volksbonus oder Gegenstand liest sich anders.",
       "translated": false,
       "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes/page/2#1.60.1.71139",
+      "link": "https://foreverchanges.pro/de/patch-notes/page/3#1.60.1.71139",
       "changes": []
     },
     {
@@ -1139,19 +1185,7 @@
       "engine": null,
       "link": "https://foreverchanges.pro/de/patch-notes/page/3#1.60.1.71037",
       "changes": []
-    },
-    {
-      "id": "foreverchanges-hotfix-2026-11-19",
-      "title": "Hotfix, 19. November 2026",
-      "date": "2026-11-19",
-      "kind": "hotfix",
-      "summary": "Blizzards Notizen vom 19. November, veröffentlicht am 20. November um 04:00 Uhr UTC: Der Saatenkreuzer ist wieder aktiv, mit einer Chance auf Fehlschlag, Zweihandwaffen-Spezialisierung erhöht allen Heiligschaden, Vitrix’ Giftschock verursacht weniger Schaden, Instabile Magiepartikel sind seelengebunden, und es gibt Korrekturen für Grüner Daumen, den Reitrabatt der Himmelsgeborenen und mehrere Quests. Die Spieldaten zeigen außerdem, dass Entbeinen Effekte auslöst, Ti'iks Kopf für die ganze Gruppe fällt und Squall-breakers Potion nach 5 Minuten verschwindet.",
-      "source_summary": "Blizzards Notizen vom 19. November, veröffentlicht am 20. November um 04:00 Uhr UTC: Der Saatenkreuzer ist wieder aktiv, mit einer Chance auf Fehlschlag, Zweihandwaffen-Spezialisierung erhöht allen Heiligschaden, Vitrix’ Giftschock verursacht weniger Schaden, Instabile Magiepartikel sind seelengebunden, und es gibt Korrekturen für Grüner Daumen, den Reitrabatt der Himmelsgeborenen und mehrere Quests. Die Spieldaten zeigen außerdem, dass Entbeinen Effekte auslöst, Ti'iks Kopf für die ganze Gruppe fällt und Squall-breakers Potion nach 5 Minuten verschwindet.",
-      "translated": false,
-      "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes/page/3#hotfix-2026-11-19",
-      "changes": []
     }
   ],
-  "fetched_at": "2026-12-21T22:35:20+00:00"
+  "fetched_at": "2026-12-22T03:53:01+00:00"
 }
