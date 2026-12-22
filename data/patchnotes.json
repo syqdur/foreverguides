@@ -4,6 +4,192 @@
   "last_build": "Tue, 22 Dec 2026 12:00:00 GMT",
   "items": [
     {
+      "id": "foreverchanges-hotfix-2026-12-22-4",
+      "title": "Hotfix, 22. Dezember 2026, Update 4",
+      "date": "2026-12-22",
+      "kind": "hotfix",
+      "summary": "Arkanum der Schnelligkeit, die Verzauberung für Kopf und Beine, gibt jetzt Tempo +1%, das Zauber ebenso beschleunigt wie Angriffe, wo es Angriffstempo +1% gab. Gesegneter Sonnenfruchtsaft und Abgefülltes Alteracquellwasser stellen jetzt 919 Mana über 30 Sek. wieder her (vorher 735), der seelengebundene Trichterwindentau 611 (vorher 489): Die Erhöhung von Getränken um 25 % vom 1. Dezember hatte sie ausgelassen. Zuerst gesehen um 18:26 und 18:39 Uhr UTC am 22. Dezember, in den Caches der Realms in den USA, in Europa und in Taiwan.",
+      "source_summary": "Arkanum der Schnelligkeit, die Verzauberung für Kopf und Beine, gibt jetzt Tempo +1%, das Zauber ebenso beschleunigt wie Angriffe, wo es Angriffstempo +1% gab. Gesegneter Sonnenfruchtsaft und Abgefülltes Alteracquellwasser stellen jetzt 919 Mana über 30 Sek. wieder her (vorher 735), der seelengebundene Trichterwindentau 611 (vorher 489): Die Erhöhung von Getränken um 25 % vom 1. Dezember hatte sie ausgelassen. Zuerst gesehen um 18:26 und 18:39 Uhr UTC am 22. Dezember, in den Caches der Realms in den USA, in Europa und in Taiwan.",
+      "translated": false,
+      "engine": null,
+      "link": "https://foreverchanges.pro/de/patch-notes#hotfix-2026-12-22",
+      "changes": [
+        {
+          "group": "hunter",
+          "group_de": "Jäger",
+          "spec": "Treffsicherheit",
+          "type": "nerf",
+          "spell": "Heckenschützenschuss",
+          "source": "Seine drei Ränge teilen sich jetzt eine Abklingzeit von 15 Sek. Jeder Rang hatte seine eigene, sodass ein anderer Rang gewirkt werden konnte, während einer abklang.",
+          "text": "Seine drei Ränge teilen sich jetzt eine Abklingzeit von 15 Sek. Jeder Rang hatte seine eigene, sodass ein anderer Rang gewirkt werden konnte, während einer abklang.",
+          "translated": false
+        },
+        {
+          "group": "mage",
+          "group_de": "Magier",
+          "spec": "Arkan",
+          "type": "buff",
+          "spell": "Arkane Geschosse",
+          "source": "Verursacht etwa 13 % mehr Schaden: 236 Arkanschaden pro Sekunde für 5 Sek. auf Rang 8 statt 209, und jeder niedrigere Rang steigt ebenfalls.",
+          "text": "Verursacht etwa 13 % mehr Schaden: 236 Arkanschaden pro Sekunde für 5 Sek. auf Rang 8 statt 209, und jeder niedrigere Rang steigt ebenfalls.",
+          "translated": false
+        },
+        {
+          "group": "mage",
+          "group_de": "Magier",
+          "spec": "Arkan",
+          "type": "buff",
+          "spell": "Arkanschlag",
+          "source": "Verursacht etwa 14 % mehr Schaden: 38 bis 44 auf Rang 1 statt 34 bis 38 und 249 bis 289 auf Rang 5 statt 218 bis 254. Der Zauberschaden, den er stapelt, und seine steigenden Manakosten bleiben gleich.",
+          "text": "Verursacht etwa 14 % mehr Schaden: 38 bis 44 auf Rang 1 statt 34 bis 38 und 249 bis 289 auf Rang 5 statt 218 bis 254. Der Zauberschaden, den er stapelt, und seine steigenden Manakosten bleiben gleich.",
+          "translated": false
+        },
+        {
+          "group": "mage",
+          "group_de": "Magier",
+          "spec": "Arkan",
+          "type": "buff",
+          "spell": "Arkaner Zorn",
+          "source": "Verursacht etwa 19 % mehr Schaden: 146 bis 174 auf Rang 1 statt 122 bis 146 und 483 bis 591 auf Rang 4 statt 406 bis 496. Sein zusätzlicher Zauberschaden in Höhe von 5 % deines maximalen Manas und seine Abklingzeit von 6 Sek. bleiben gleich.",
+          "text": "Verursacht etwa 19 % mehr Schaden: 146 bis 174 auf Rang 1 statt 122 bis 146 und 483 bis 591 auf Rang 4 statt 406 bis 496. Sein zusätzlicher Zauberschaden in Höhe von 5 % deines maximalen Manas und seine Abklingzeit von 6 Sek. bleiben gleich.",
+          "translated": false
+        },
+        {
+          "group": "mage",
+          "group_de": "Magier",
+          "spec": "Feuer",
+          "type": "buff",
+          "spell": "Feuerball",
+          "source": "Verursacht beim Aufprall etwa 13 % mehr Schaden: 480 bis 612 auf Rang 12 statt 425 bis 541, und jeder niedrigere Rang steigt ebenfalls. Sein Schaden über Zeit bleibt gleich, 60 über 8 Sek. auf Rang 12.",
+          "text": "Verursacht beim Aufprall etwa 13 % mehr Schaden: 480 bis 612 auf Rang 12 statt 425 bis 541, und jeder niedrigere Rang steigt ebenfalls. Sein Schaden über Zeit bleibt gleich, 60 über 8 Sek. auf Rang 12.",
+          "translated": false
+        },
+        {
+          "group": "mage",
+          "group_de": "Magier",
+          "spec": "Feuer",
+          "type": "buff",
+          "spell": "Pyroschlag",
+          "source": "Verursacht beim Aufprall etwa 11 % mehr Schaden: 112 bis 146 auf Rang 1 statt 101 bis 131 und 577 bis 717 auf Rang 8 statt 520 bis 646. Sein Schaden über Zeit bleibt gleich, 44 über 12 Sek. auf Rang 1 und 212 auf Rang 8.",
+          "text": "Verursacht beim Aufprall etwa 11 % mehr Schaden: 112 bis 146 auf Rang 1 statt 101 bis 131 und 577 bis 717 auf Rang 8 statt 520 bis 646. Sein Schaden über Zeit bleibt gleich, 44 über 12 Sek. auf Rang 1 und 212 auf Rang 8.",
+          "translated": false
+        },
+        {
+          "group": "mage",
+          "group_de": "Magier",
+          "spec": "Feuer",
+          "type": "buff",
+          "spell": "Versengen",
+          "source": "Verursacht etwa 12 % mehr Schaden: 186 bis 219 auf Rang 7 statt 167 bis 196, und jeder niedrigere Rang steigt ebenfalls.",
+          "text": "Verursacht etwa 12 % mehr Schaden: 186 bis 219 auf Rang 7 statt 167 bis 196, und jeder niedrigere Rang steigt ebenfalls.",
+          "translated": false
+        },
+        {
+          "group": "mage",
+          "group_de": "Magier",
+          "spec": "Feuer",
+          "type": "buff",
+          "spell": "Feuerschlag",
+          "source": "Verursacht etwa 9 % mehr Schaden: 454 bis 533 auf Rang 7 statt 417 bis 489, und jeder niedrigere Rang steigt ebenfalls. Seine Kosten und seine Abklingzeit von 8 Sek. bleiben gleich.",
+          "text": "Verursacht etwa 9 % mehr Schaden: 454 bis 533 auf Rang 7 statt 417 bis 489, und jeder niedrigere Rang steigt ebenfalls. Seine Kosten und seine Abklingzeit von 8 Sek. bleiben gleich.",
+          "translated": false
+        }
+      ]
+    },
+    {
+      "id": "foreverchanges-hotfix-2026-12-22-3",
+      "title": "Hotfix, 22. Dezember 2026, Update 3",
+      "date": "2026-12-22",
+      "kind": "hotfix",
+      "summary": "Die Schadenserhöhungen für Magier, die Blizzard am 21. Dezember angekündigt hat, sind in den Spieldaten der US-Realms: Der Aufprallschaden von Feuerball steigt um etwa 13 %, der von Pyroschlag um 11 %, Versengen um 12 %, Feuerschlag um 9 %, Arkane Geschosse um 13 %, Arkanschlag um 14 % und Arkaner Zorn um 19 %. Zuerst am 22. Dezember um 15:26 Uhr UTC in dem Cache gesehen, den die US-Realms senden. Blizzard gibt jeder Region diese Änderungen mit ihrer eigenen wöchentlichen Wartung.",
+      "source_summary": "Die Schadenserhöhungen für Magier, die Blizzard am 21. Dezember angekündigt hat, sind in den Spieldaten der US-Realms: Der Aufprallschaden von Feuerball steigt um etwa 13 %, der von Pyroschlag um 11 %, Versengen um 12 %, Feuerschlag um 9 %, Arkane Geschosse um 13 %, Arkanschlag um 14 % und Arkaner Zorn um 19 %. Zuerst am 22. Dezember um 15:26 Uhr UTC in dem Cache gesehen, den die US-Realms senden. Blizzard gibt jeder Region diese Änderungen mit ihrer eigenen wöchentlichen Wartung.",
+      "translated": false,
+      "engine": null,
+      "link": "https://foreverchanges.pro/de/patch-notes#hotfix-2026-12-22",
+      "changes": [
+        {
+          "group": "hunter",
+          "group_de": "Jäger",
+          "spec": "Treffsicherheit",
+          "type": "nerf",
+          "spell": "Heckenschützenschuss",
+          "source": "Seine drei Ränge teilen sich jetzt eine Abklingzeit von 15 Sek. Jeder Rang hatte seine eigene, sodass ein anderer Rang gewirkt werden konnte, während einer abklang.",
+          "text": "Seine drei Ränge teilen sich jetzt eine Abklingzeit von 15 Sek. Jeder Rang hatte seine eigene, sodass ein anderer Rang gewirkt werden konnte, während einer abklang.",
+          "translated": false
+        },
+        {
+          "group": "mage",
+          "group_de": "Magier",
+          "spec": "Arkan",
+          "type": "buff",
+          "spell": "Arkane Geschosse",
+          "source": "Verursacht etwa 13 % mehr Schaden: 236 Arkanschaden pro Sekunde für 5 Sek. auf Rang 8 statt 209, und jeder niedrigere Rang steigt ebenfalls.",
+          "text": "Verursacht etwa 13 % mehr Schaden: 236 Arkanschaden pro Sekunde für 5 Sek. auf Rang 8 statt 209, und jeder niedrigere Rang steigt ebenfalls.",
+          "translated": false
+        },
+        {
+          "group": "mage",
+          "group_de": "Magier",
+          "spec": "Arkan",
+          "type": "buff",
+          "spell": "Arkanschlag",
+          "source": "Verursacht etwa 14 % mehr Schaden: 38 bis 44 auf Rang 1 statt 34 bis 38 und 249 bis 289 auf Rang 5 statt 218 bis 254. Der Zauberschaden, den er stapelt, und seine steigenden Manakosten bleiben gleich.",
+          "text": "Verursacht etwa 14 % mehr Schaden: 38 bis 44 auf Rang 1 statt 34 bis 38 und 249 bis 289 auf Rang 5 statt 218 bis 254. Der Zauberschaden, den er stapelt, und seine steigenden Manakosten bleiben gleich.",
+          "translated": false
+        },
+        {
+          "group": "mage",
+          "group_de": "Magier",
+          "spec": "Arkan",
+          "type": "buff",
+          "spell": "Arkaner Zorn",
+          "source": "Verursacht etwa 19 % mehr Schaden: 146 bis 174 auf Rang 1 statt 122 bis 146 und 483 bis 591 auf Rang 4 statt 406 bis 496. Sein zusätzlicher Zauberschaden in Höhe von 5 % deines maximalen Manas und seine Abklingzeit von 6 Sek. bleiben gleich.",
+          "text": "Verursacht etwa 19 % mehr Schaden: 146 bis 174 auf Rang 1 statt 122 bis 146 und 483 bis 591 auf Rang 4 statt 406 bis 496. Sein zusätzlicher Zauberschaden in Höhe von 5 % deines maximalen Manas und seine Abklingzeit von 6 Sek. bleiben gleich.",
+          "translated": false
+        },
+        {
+          "group": "mage",
+          "group_de": "Magier",
+          "spec": "Feuer",
+          "type": "buff",
+          "spell": "Feuerball",
+          "source": "Verursacht beim Aufprall etwa 13 % mehr Schaden: 480 bis 612 auf Rang 12 statt 425 bis 541, und jeder niedrigere Rang steigt ebenfalls. Sein Schaden über Zeit bleibt gleich, 60 über 8 Sek. auf Rang 12.",
+          "text": "Verursacht beim Aufprall etwa 13 % mehr Schaden: 480 bis 612 auf Rang 12 statt 425 bis 541, und jeder niedrigere Rang steigt ebenfalls. Sein Schaden über Zeit bleibt gleich, 60 über 8 Sek. auf Rang 12.",
+          "translated": false
+        },
+        {
+          "group": "mage",
+          "group_de": "Magier",
+          "spec": "Feuer",
+          "type": "buff",
+          "spell": "Pyroschlag",
+          "source": "Verursacht beim Aufprall etwa 11 % mehr Schaden: 112 bis 146 auf Rang 1 statt 101 bis 131 und 577 bis 717 auf Rang 8 statt 520 bis 646. Sein Schaden über Zeit bleibt gleich, 44 über 12 Sek. auf Rang 1 und 212 auf Rang 8.",
+          "text": "Verursacht beim Aufprall etwa 11 % mehr Schaden: 112 bis 146 auf Rang 1 statt 101 bis 131 und 577 bis 717 auf Rang 8 statt 520 bis 646. Sein Schaden über Zeit bleibt gleich, 44 über 12 Sek. auf Rang 1 und 212 auf Rang 8.",
+          "translated": false
+        },
+        {
+          "group": "mage",
+          "group_de": "Magier",
+          "spec": "Feuer",
+          "type": "buff",
+          "spell": "Versengen",
+          "source": "Verursacht etwa 12 % mehr Schaden: 186 bis 219 auf Rang 7 statt 167 bis 196, und jeder niedrigere Rang steigt ebenfalls.",
+          "text": "Verursacht etwa 12 % mehr Schaden: 186 bis 219 auf Rang 7 statt 167 bis 196, und jeder niedrigere Rang steigt ebenfalls.",
+          "translated": false
+        },
+        {
+          "group": "mage",
+          "group_de": "Magier",
+          "spec": "Feuer",
+          "type": "buff",
+          "spell": "Feuerschlag",
+          "source": "Verursacht etwa 9 % mehr Schaden: 454 bis 533 auf Rang 7 statt 417 bis 489, und jeder niedrigere Rang steigt ebenfalls. Seine Kosten und seine Abklingzeit von 8 Sek. bleiben gleich.",
+          "text": "Verursacht etwa 9 % mehr Schaden: 454 bis 533 auf Rang 7 statt 417 bis 489, und jeder niedrigere Rang steigt ebenfalls. Seine Kosten und seine Abklingzeit von 8 Sek. bleiben gleich.",
+          "translated": false
+        }
+      ]
+    },
+    {
       "id": "foreverchanges-hotfix-2026-12-22-2",
       "title": "Hotfix, 22. Dezember 2026, Update 2",
       "date": "2026-12-22",
@@ -17,11 +203,81 @@
         {
           "group": "hunter",
           "group_de": "Jäger",
-          "spec": "Allgemein",
+          "spec": "Treffsicherheit",
           "type": "nerf",
           "spell": "Heckenschützenschuss",
           "source": "Seine drei Ränge teilen sich jetzt eine Abklingzeit von 15 Sek. Jeder Rang hatte seine eigene, sodass ein anderer Rang gewirkt werden konnte, während einer abklang.",
           "text": "Seine drei Ränge teilen sich jetzt eine Abklingzeit von 15 Sek. Jeder Rang hatte seine eigene, sodass ein anderer Rang gewirkt werden konnte, während einer abklang.",
+          "translated": false
+        },
+        {
+          "group": "mage",
+          "group_de": "Magier",
+          "spec": "Arkan",
+          "type": "buff",
+          "spell": "Arkane Geschosse",
+          "source": "Verursacht etwa 13 % mehr Schaden: 236 Arkanschaden pro Sekunde für 5 Sek. auf Rang 8 statt 209, und jeder niedrigere Rang steigt ebenfalls.",
+          "text": "Verursacht etwa 13 % mehr Schaden: 236 Arkanschaden pro Sekunde für 5 Sek. auf Rang 8 statt 209, und jeder niedrigere Rang steigt ebenfalls.",
+          "translated": false
+        },
+        {
+          "group": "mage",
+          "group_de": "Magier",
+          "spec": "Arkan",
+          "type": "buff",
+          "spell": "Arkanschlag",
+          "source": "Verursacht etwa 14 % mehr Schaden: 38 bis 44 auf Rang 1 statt 34 bis 38 und 249 bis 289 auf Rang 5 statt 218 bis 254. Der Zauberschaden, den er stapelt, und seine steigenden Manakosten bleiben gleich.",
+          "text": "Verursacht etwa 14 % mehr Schaden: 38 bis 44 auf Rang 1 statt 34 bis 38 und 249 bis 289 auf Rang 5 statt 218 bis 254. Der Zauberschaden, den er stapelt, und seine steigenden Manakosten bleiben gleich.",
+          "translated": false
+        },
+        {
+          "group": "mage",
+          "group_de": "Magier",
+          "spec": "Arkan",
+          "type": "buff",
+          "spell": "Arkaner Zorn",
+          "source": "Verursacht etwa 19 % mehr Schaden: 146 bis 174 auf Rang 1 statt 122 bis 146 und 483 bis 591 auf Rang 4 statt 406 bis 496. Sein zusätzlicher Zauberschaden in Höhe von 5 % deines maximalen Manas und seine Abklingzeit von 6 Sek. bleiben gleich.",
+          "text": "Verursacht etwa 19 % mehr Schaden: 146 bis 174 auf Rang 1 statt 122 bis 146 und 483 bis 591 auf Rang 4 statt 406 bis 496. Sein zusätzlicher Zauberschaden in Höhe von 5 % deines maximalen Manas und seine Abklingzeit von 6 Sek. bleiben gleich.",
+          "translated": false
+        },
+        {
+          "group": "mage",
+          "group_de": "Magier",
+          "spec": "Feuer",
+          "type": "buff",
+          "spell": "Feuerball",
+          "source": "Verursacht beim Aufprall etwa 13 % mehr Schaden: 480 bis 612 auf Rang 12 statt 425 bis 541, und jeder niedrigere Rang steigt ebenfalls. Sein Schaden über Zeit bleibt gleich, 60 über 8 Sek. auf Rang 12.",
+          "text": "Verursacht beim Aufprall etwa 13 % mehr Schaden: 480 bis 612 auf Rang 12 statt 425 bis 541, und jeder niedrigere Rang steigt ebenfalls. Sein Schaden über Zeit bleibt gleich, 60 über 8 Sek. auf Rang 12.",
+          "translated": false
+        },
+        {
+          "group": "mage",
+          "group_de": "Magier",
+          "spec": "Feuer",
+          "type": "buff",
+          "spell": "Pyroschlag",
+          "source": "Verursacht beim Aufprall etwa 11 % mehr Schaden: 112 bis 146 auf Rang 1 statt 101 bis 131 und 577 bis 717 auf Rang 8 statt 520 bis 646. Sein Schaden über Zeit bleibt gleich, 44 über 12 Sek. auf Rang 1 und 212 auf Rang 8.",
+          "text": "Verursacht beim Aufprall etwa 11 % mehr Schaden: 112 bis 146 auf Rang 1 statt 101 bis 131 und 577 bis 717 auf Rang 8 statt 520 bis 646. Sein Schaden über Zeit bleibt gleich, 44 über 12 Sek. auf Rang 1 und 212 auf Rang 8.",
+          "translated": false
+        },
+        {
+          "group": "mage",
+          "group_de": "Magier",
+          "spec": "Feuer",
+          "type": "buff",
+          "spell": "Versengen",
+          "source": "Verursacht etwa 12 % mehr Schaden: 186 bis 219 auf Rang 7 statt 167 bis 196, und jeder niedrigere Rang steigt ebenfalls.",
+          "text": "Verursacht etwa 12 % mehr Schaden: 186 bis 219 auf Rang 7 statt 167 bis 196, und jeder niedrigere Rang steigt ebenfalls.",
+          "translated": false
+        },
+        {
+          "group": "mage",
+          "group_de": "Magier",
+          "spec": "Feuer",
+          "type": "buff",
+          "spell": "Feuerschlag",
+          "source": "Verursacht etwa 9 % mehr Schaden: 454 bis 533 auf Rang 7 statt 417 bis 489, und jeder niedrigere Rang steigt ebenfalls. Seine Kosten und seine Abklingzeit von 8 Sek. bleiben gleich.",
+          "text": "Verursacht etwa 9 % mehr Schaden: 454 bis 533 auf Rang 7 statt 417 bis 489, und jeder niedrigere Rang steigt ebenfalls. Seine Kosten und seine Abklingzeit von 8 Sek. bleiben gleich.",
           "translated": false
         }
       ]
@@ -31,8 +287,8 @@
       "title": "Hotfix, 22. Dezember 2026",
       "date": "2026-12-22",
       "kind": "hotfix",
-      "summary": "Hotfixes für den Client vom 18. Dezember, zuerst am 22. Dezember in dem Cache gesehen, den die US-Realms senden. Blizzard hat keine Notizen dazu veröffentlicht. Die drei Ränge des Jägertalents Heckenschützenschuss teilen sich jetzt eine Abklingzeit von 15 Sek., wo jeder Rang seine eigene hatte. Der Schaden von Salve des Jägers und Blizzard des Magiers trifft jetzt nur noch Gegner in Sichtlinie zur Mitte des Gebiets.",
-      "source_summary": "Hotfixes für den Client vom 18. Dezember, zuerst am 22. Dezember in dem Cache gesehen, den die US-Realms senden. Blizzard hat keine Notizen dazu veröffentlicht. Die drei Ränge des Jägertalents Heckenschützenschuss teilen sich jetzt eine Abklingzeit von 15 Sek., wo jeder Rang seine eigene hatte. Der Schaden von Salve des Jägers und Blizzard des Magiers trifft jetzt nur noch Gegner in Sichtlinie zur Mitte des Gebiets.",
+      "summary": "Hotfixes für den Client vom 18. Dezember, zuerst am 22. Dezember in dem Cache gesehen, den die US-Realms senden. Blizzard hat keine Notizen dazu veröffentlicht. Die drei Ränge des Jägertalents Heckenschützenschuss teilen sich jetzt eine Abklingzeit von 15 Sek., wo jeder Rang seine eigene hatte. Der Schaden von Salve des Jägers und Blizzard des Magiers trifft jetzt nur noch Gegner in Sichtlinie zur Mitte des Gebiets. Seit 15:26 Uhr UTC erhöht der Cache der US-Realms außerdem den Schaden von sieben Magierzaubern, wie Blizzard am 21. Dezember angekündigt hat: den Aufprallschaden von Feuerball und Pyroschlag um etwa 13 % und 11 %, Versengen um etwa 12 %, Feuerschlag um 9 %, Arkane Geschosse um 13 %, Arkanschlag um 14 % und Arkaner Zorn um 19 %. Blizzard gibt jeder Region diese Änderungen mit ihrer eigenen wöchentlichen Wartung. Seit 18:26 Uhr UTC gibt Arkanum der Schnelligkeit Tempo +1%, das Zauber ebenso beschleunigt wie Angriffe, wo es Angriffstempo +1% gab. Seit 18:39 Uhr UTC stellen Gesegneter Sonnenfruchtsaft, Abgefülltes Alteracquellwasser und der seelengebundene Trichterwindentau 25 % mehr Mana wieder her, wie andere Getränke seit dem 1. Dezember.",
+      "source_summary": "Hotfixes für den Client vom 18. Dezember, zuerst am 22. Dezember in dem Cache gesehen, den die US-Realms senden. Blizzard hat keine Notizen dazu veröffentlicht. Die drei Ränge des Jägertalents Heckenschützenschuss teilen sich jetzt eine Abklingzeit von 15 Sek., wo jeder Rang seine eigene hatte. Der Schaden von Salve des Jägers und Blizzard des Magiers trifft jetzt nur noch Gegner in Sichtlinie zur Mitte des Gebiets. Seit 15:26 Uhr UTC erhöht der Cache der US-Realms außerdem den Schaden von sieben Magierzaubern, wie Blizzard am 21. Dezember angekündigt hat: den Aufprallschaden von Feuerball und Pyroschlag um etwa 13 % und 11 %, Versengen um etwa 12 %, Feuerschlag um 9 %, Arkane Geschosse um 13 %, Arkanschlag um 14 % und Arkaner Zorn um 19 %. Blizzard gibt jeder Region diese Änderungen mit ihrer eigenen wöchentlichen Wartung. Seit 18:26 Uhr UTC gibt Arkanum der Schnelligkeit Tempo +1%, das Zauber ebenso beschleunigt wie Angriffe, wo es Angriffstempo +1% gab. Seit 18:39 Uhr UTC stellen Gesegneter Sonnenfruchtsaft, Abgefülltes Alteracquellwasser und der seelengebundene Trichterwindentau 25 % mehr Mana wieder her, wie andere Getränke seit dem 1. Dezember.",
       "translated": false,
       "engine": null,
       "link": "https://foreverchanges.pro/de/patch-notes#hotfix-2026-12-22",
@@ -40,11 +296,81 @@
         {
           "group": "hunter",
           "group_de": "Jäger",
-          "spec": "Allgemein",
+          "spec": "Treffsicherheit",
           "type": "nerf",
           "spell": "Heckenschützenschuss",
           "source": "Seine drei Ränge teilen sich jetzt eine Abklingzeit von 15 Sek. Jeder Rang hatte seine eigene, sodass ein anderer Rang gewirkt werden konnte, während einer abklang.",
           "text": "Seine drei Ränge teilen sich jetzt eine Abklingzeit von 15 Sek. Jeder Rang hatte seine eigene, sodass ein anderer Rang gewirkt werden konnte, während einer abklang.",
+          "translated": false
+        },
+        {
+          "group": "mage",
+          "group_de": "Magier",
+          "spec": "Arkan",
+          "type": "buff",
+          "spell": "Arkane Geschosse",
+          "source": "Verursacht etwa 13 % mehr Schaden: 236 Arkanschaden pro Sekunde für 5 Sek. auf Rang 8 statt 209, und jeder niedrigere Rang steigt ebenfalls.",
+          "text": "Verursacht etwa 13 % mehr Schaden: 236 Arkanschaden pro Sekunde für 5 Sek. auf Rang 8 statt 209, und jeder niedrigere Rang steigt ebenfalls.",
+          "translated": false
+        },
+        {
+          "group": "mage",
+          "group_de": "Magier",
+          "spec": "Arkan",
+          "type": "buff",
+          "spell": "Arkanschlag",
+          "source": "Verursacht etwa 14 % mehr Schaden: 38 bis 44 auf Rang 1 statt 34 bis 38 und 249 bis 289 auf Rang 5 statt 218 bis 254. Der Zauberschaden, den er stapelt, und seine steigenden Manakosten bleiben gleich.",
+          "text": "Verursacht etwa 14 % mehr Schaden: 38 bis 44 auf Rang 1 statt 34 bis 38 und 249 bis 289 auf Rang 5 statt 218 bis 254. Der Zauberschaden, den er stapelt, und seine steigenden Manakosten bleiben gleich.",
+          "translated": false
+        },
+        {
+          "group": "mage",
+          "group_de": "Magier",
+          "spec": "Arkan",
+          "type": "buff",
+          "spell": "Arkaner Zorn",
+          "source": "Verursacht etwa 19 % mehr Schaden: 146 bis 174 auf Rang 1 statt 122 bis 146 und 483 bis 591 auf Rang 4 statt 406 bis 496. Sein zusätzlicher Zauberschaden in Höhe von 5 % deines maximalen Manas und seine Abklingzeit von 6 Sek. bleiben gleich.",
+          "text": "Verursacht etwa 19 % mehr Schaden: 146 bis 174 auf Rang 1 statt 122 bis 146 und 483 bis 591 auf Rang 4 statt 406 bis 496. Sein zusätzlicher Zauberschaden in Höhe von 5 % deines maximalen Manas und seine Abklingzeit von 6 Sek. bleiben gleich.",
+          "translated": false
+        },
+        {
+          "group": "mage",
+          "group_de": "Magier",
+          "spec": "Feuer",
+          "type": "buff",
+          "spell": "Feuerball",
+          "source": "Verursacht beim Aufprall etwa 13 % mehr Schaden: 480 bis 612 auf Rang 12 statt 425 bis 541, und jeder niedrigere Rang steigt ebenfalls. Sein Schaden über Zeit bleibt gleich, 60 über 8 Sek. auf Rang 12.",
+          "text": "Verursacht beim Aufprall etwa 13 % mehr Schaden: 480 bis 612 auf Rang 12 statt 425 bis 541, und jeder niedrigere Rang steigt ebenfalls. Sein Schaden über Zeit bleibt gleich, 60 über 8 Sek. auf Rang 12.",
+          "translated": false
+        },
+        {
+          "group": "mage",
+          "group_de": "Magier",
+          "spec": "Feuer",
+          "type": "buff",
+          "spell": "Pyroschlag",
+          "source": "Verursacht beim Aufprall etwa 11 % mehr Schaden: 112 bis 146 auf Rang 1 statt 101 bis 131 und 577 bis 717 auf Rang 8 statt 520 bis 646. Sein Schaden über Zeit bleibt gleich, 44 über 12 Sek. auf Rang 1 und 212 auf Rang 8.",
+          "text": "Verursacht beim Aufprall etwa 11 % mehr Schaden: 112 bis 146 auf Rang 1 statt 101 bis 131 und 577 bis 717 auf Rang 8 statt 520 bis 646. Sein Schaden über Zeit bleibt gleich, 44 über 12 Sek. auf Rang 1 und 212 auf Rang 8.",
+          "translated": false
+        },
+        {
+          "group": "mage",
+          "group_de": "Magier",
+          "spec": "Feuer",
+          "type": "buff",
+          "spell": "Versengen",
+          "source": "Verursacht etwa 12 % mehr Schaden: 186 bis 219 auf Rang 7 statt 167 bis 196, und jeder niedrigere Rang steigt ebenfalls.",
+          "text": "Verursacht etwa 12 % mehr Schaden: 186 bis 219 auf Rang 7 statt 167 bis 196, und jeder niedrigere Rang steigt ebenfalls.",
+          "translated": false
+        },
+        {
+          "group": "mage",
+          "group_de": "Magier",
+          "spec": "Feuer",
+          "type": "buff",
+          "spell": "Feuerschlag",
+          "source": "Verursacht etwa 9 % mehr Schaden: 454 bis 533 auf Rang 7 statt 417 bis 489, und jeder niedrigere Rang steigt ebenfalls. Seine Kosten und seine Abklingzeit von 8 Sek. bleiben gleich.",
+          "text": "Verursacht etwa 9 % mehr Schaden: 454 bis 533 auf Rang 7 statt 417 bis 489, und jeder niedrigere Rang steigt ebenfalls. Seine Kosten und seine Abklingzeit von 8 Sek. bleiben gleich.",
           "translated": false
         }
       ]
@@ -955,7 +1281,7 @@
       "source_summary": "Der Client vom 14. Dezember, aus seinen Dateien gelesen: Blizzard hat keine Notizen dazu veröffentlicht. Er schreibt die Hotfixes des Servers vom 8. bis 13. Dezember in den Client selbst, etwa die zweiten 4-Teile-Boni der Tier-1-Sets, die Handwerksverfügungen auf Stufe 20 und 35 und die Rezeptänderungen. Kein Talent, kein Klassenzauber, kein Volksbonus und kein Gegenstand ändert seine Zahlen gegenüber den Hotfixes, die schon auf der Seite sind. Die Klassenabstimmung, die Blizzard für den 15. Dezember angekündigt hat, ist nicht darin.",
       "translated": false,
       "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes/page/2#1.60.1.71427",
+      "link": "https://foreverchanges.pro/de/patch-notes#1.60.1.71427",
       "changes": []
     },
     {
@@ -1087,7 +1413,7 @@
       "source_summary": "Der Client vom 25. November, aus seinen Dateien gelesen: Blizzard hat keine Patchnotes dazu veröffentlicht. Er schreibt einen Teil der jüngsten Server-Hotfixes in den Client selbst, und kein Talent, Klassenzauber, Volksbonus oder Gegenstand liest sich anders.",
       "translated": false,
       "engine": null,
-      "link": "https://foreverchanges.pro/de/patch-notes/page/3#1.60.1.71139",
+      "link": "https://foreverchanges.pro/de/patch-notes/page/2#1.60.1.71139",
       "changes": []
     },
     {
@@ -1187,5 +1513,5 @@
       "changes": []
     }
   ],
-  "fetched_at": "2026-12-22T03:53:01+00:00"
+  "fetched_at": "2026-12-22T19:14:46+00:00"
 }
