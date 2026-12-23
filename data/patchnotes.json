@@ -8,8 +8,8 @@
       "title": "Hotfix, 23. Dezember 2026",
       "date": "2026-12-23",
       "kind": "hotfix",
-      "summary": "A hotfix to the December 22 client, first seen at 01:15 UTC on December 23 in the cache US realms send, which Blizzard has posted no notes for. Hunter and warlock pets, and the hawk of the hunter talent Summon Hawk, now share their master’s attack power against a type of creature, such as Beastslayer’s against Beasts or Argent Avenger’s against Undead. Warlock pets also share their master’s spell damage against a type of creature, such as Blessed Wizard Oil’s against Undead. EU realms have it since 04:48 UTC the same day.",
-      "source_summary": "A hotfix to the December 22 client, first seen at 01:15 UTC on December 23 in the cache US realms send, which Blizzard has posted no notes for. Hunter and warlock pets, and the hawk of the hunter talent Summon Hawk, now share their master’s attack power against a type of creature, such as Beastslayer’s against Beasts or Argent Avenger’s against Undead. Warlock pets also share their master’s spell damage against a type of creature, such as Blessed Wizard Oil’s against Undead. EU realms have it since 04:48 UTC the same day.",
+      "summary": "Ein Hotfix für den Client vom 22. Dezember, zuerst am 23. Dezember um 01:15 Uhr UTC in dem Cache gesehen, den die US-Realms senden. Blizzard hat keine Notizen dazu veröffentlicht. Die Begleiter von Jägern und Hexenmeistern sowie der Falke des Jägertalents Falke beschwören teilen jetzt die Angriffskraft ihres Meisters gegen eine Kreaturenart, etwa die von Wildtiertöter gegen Wildtiere oder von Argentumrächer gegen Untote. Die Begleiter von Hexenmeistern teilen auch den Zauberschaden ihres Meisters gegen eine Kreaturenart, etwa den von Gesegnetes Zauberöl gegen Untote. Die EU-Realms haben ihn seit 04:48 UTC am selben Tag.",
+      "source_summary": "Ein Hotfix für den Client vom 22. Dezember, zuerst am 23. Dezember um 01:15 Uhr UTC in dem Cache gesehen, den die US-Realms senden. Blizzard hat keine Notizen dazu veröffentlicht. Die Begleiter von Jägern und Hexenmeistern sowie der Falke des Jägertalents Falke beschwören teilen jetzt die Angriffskraft ihres Meisters gegen eine Kreaturenart, etwa die von Wildtiertöter gegen Wildtiere oder von Argentumrächer gegen Untote. Die Begleiter von Hexenmeistern teilen auch den Zauberschaden ihres Meisters gegen eine Kreaturenart, etwa den von Gesegnetes Zauberöl gegen Untote. Die EU-Realms haben ihn seit 04:48 UTC am selben Tag.",
       "translated": false,
       "engine": null,
       "link": "https://foreverchanges.pro/de/patch-notes#hotfix-2026-12-23",
@@ -1699,5 +1699,5 @@
       "changes": []
     }
   ],
-  "fetched_at": "2026-12-23T13:38:31+00:00"
+  "fetched_at": "2026-12-23T19:55:53+00:00"
 }
